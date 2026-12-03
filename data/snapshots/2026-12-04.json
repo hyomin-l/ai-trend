@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-04",
+  "issue": 37,
+  "generatedAt": "2026-12-03T17:17:10.149Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [],
+  "stats": {
+    "collected": 106,
+    "published": 18
+  },
+  "front": [
+    "276e5717eafe",
+    "cf4c73d79350",
+    "bb791535cbb3"
+  ],
+  "items": [
+    {
+      "id": "276e5717eafe",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "section": "newsroom",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "빅테크 8개사, 양자내성암호 전환 촉구 공동 성명",
+        "en": "Eight tech giants issue joint call to move to post-quantum cryptography"
+      },
+      "summary": {
+        "ko": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle 8개 사가 미국 정부의 양자내성암호 전환 권고를 지지하는 공동 성명을 냈습니다. NIST 표준 알고리즘으로 가능한 한 빨리 옮기라는 취지이며, 인터넷 전반의 적용을 지원하겠다고 밝혔습니다.",
+        "en": "Eight firms including Amazon, Anthropic, Google and Microsoft back US guidance to migrate quickly to NIST post-quantum cryptography standards and pledge to support adoption across the internet."
+      },
+      "takeaway": {
+        "ko": "사내 인증서·VPN·장기 보관 데이터 등 암호 사용처 목록부터 만들어 전환 대상을 점검할 시점입니다.",
+        "en": "Start inventorying certificates, VPNs and archived data that rely on current encryption."
+      },
+      "highlights": {
+        "ko": [
+          "NIST 표준 알고리즘으로 가능한 한 빨리 옮기라는 취지"
+        ],
+        "en": [
+          "migrate quickly to NIST post-quantum cryptography standards"
+        ]
+      },
+      "related": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+        },
+        {
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5"
+        },
+        {
+          "source": "Latent Space",
+          "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+        },
+        {
+          "source": "GeekNews",
+          "url": "https://news.hada.io/topic?id=38311&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 469
+      }
+    },
+    {
+      "id": "cf4c73d79350",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Intuit·OpenAI, 업무 흐름 보안 점검 AI 'NightFalcon' 구축",
+        "en": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+      },
+      "summary": {
+        "ko": "Intuit과 OpenAI가 여러 서비스와 저장소에 걸친 업무 흐름의 보안 결함을 찾는 AI 보안 점검 시스템 NightFalcon을 만들었습니다. OpenAI 모델로 비즈니스 규칙과 권한이 서비스 간에 제대로 유지되는지 살피고, 잠재 취약점을 해당 업무 흐름과 연결합니다.",
+        "en": "Intuit and OpenAI built NightFalcon, an AI security-review system that checks how business rules and permissions hold across services and repositories and links vulnerabilities to workflows."
+      },
+      "takeaway": {
+        "ko": "코드 단위가 아닌 업무 흐름 단위로 권한·규칙을 점검하는 방식이므로, 자사 핵심 흐름에 적용 가능한지 검증해 볼 만합니다.",
+        "en": "Test whether workflow-level permission review fits your own core business flows."
+      },
+      "highlights": {
+        "ko": [
+          "비즈니스 규칙과 권한이 서비스 간에 제대로 유지되는지"
+        ],
+        "en": [
+          "how business rules and permissions hold across services"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 585
+      }
+    },
+    {
+      "id": "bb791535cbb3",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218077",
+      "publishedAt": "2026-12-03T18:08:17.000Z",
+      "section": "newsroom",
+      "region": "CN",
+      "title": {
+        "ko": "엔비디아 B300 서버, 중국 암시장서 대당 40억원…미국의 최대 4배",
+        "en": "Nvidia B300 servers hit $3M on China's black market, up to 4x US price"
+      },
+      "summary": {
+        "ko": "미국의 수출 규제 강화로 중국 암시장에서 엔비디아 B300 GPU 8개 탑재 서버가 약 300만달러(약 40억원)까지 올랐습니다. 몇 달 전보다 50% 가까이 오른 값으로, 미국 판매가 77만~120만달러의 2.5~3.9배입니다. 해외 데이터센터를 통한 GPU 이용도 제한됐습니다.",
+        "en": "Tighter US export controls pushed an eight-GPU Nvidia B300 server to about $3M on China's gray market, up nearly 50% in months and 2.5-3.9x the US price, per SCMP."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "약 300만달러(약 40억원)",
+          "미국 판매가 77만~120만달러의 2.5~3.9배"
+        ],
+        "en": [
+          "about $3M",
+          "2.5-3.9x the US price"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 585
+      }
+    },
+    {
+      "id": "efe63cccb2a2",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218071",
+      "publishedAt": "2026-12-03T18:20:57.000Z",
+      "section": "newsroom",
+      "region": "JP",
+      "title": {
+        "ko": "사카나 AI, 뇌처럼 기억하고 적응하는 새 AI 아키텍처 공개",
+        "en": "Sakana AI unveils brain-inspired architectures with memory and adaptation"
+      },
+      "summary": {
+        "ko": "사카나 AI가 뇌의 기억 방식에서 착안한 연속 기억 머신(CMM)과 플라스틱 CTM을 공개했습니다. CMM은 단기·장기 기억을 나눠 트랜스포머로 정보를 주고받고, 플라스틱 CTM은 추론 중 신경망 연결 강도를 바꿔 새로운 상황에 적응합니다.",
+        "en": "Sakana AI released CMM, which separates short- and long-term memory, and Plastic CTM, which adjusts neural connection strengths during inference to adapt to new situations."
+      },
+      "takeaway": {
+        "ko": "연구 단계 성과이므로 장기 기억이 필요한 업무에 쓰려면 벤치마크 결과와 코드 공개 여부부터 확인해야 합니다.",
+        "en": "It's research-stage; check benchmarks and code availability before considering it."
+      },
+      "highlights": {
+        "ko": [
+          "단기·장기 기억을 나눠",
+          "추론 중 신경망 연결 강도를 바꿔"
+        ],
+        "en": [
+          "separates short- and long-term memory"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 584
+      }
+    },
+    {
+      "id": "71b44e26c3dc",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.04362",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "EmbodiVerse, 물리 AI의 범용 능력 평가하는 벤치마크 공개",
+        "en": "EmbodiVerse: benchmarking general physical intelligence across open-world embodiments"
+      },
+      "summary": {
+        "ko": "로봇 등 물리 AI를 평가하는 벤치마크 EmbodiVerse가 공개됐습니다. 143종 신체 형태에 걸친 1,000개 과제로 구성되며, 현실 장면을 시뮬레이션으로 옮기는 방식으로 만들고 실제 운용 중 생기는 방해 상황에서의 적응력도 평가합니다.",
+        "en": "EmbodiVerse is a benchmark of 1,000 tasks across 143 embodiments, built via a real-to-sim pipeline, that also tests adaptation to disruptions seen in real deployment."
+      },
+      "takeaway": {
+        "ko": "로봇 도입을 검토할 때 이상적 조건이 아닌 방해 상황에서의 성능을 따로 확인하는 기준으로 참고할 만합니다.",
+        "en": "Use it as a cue to test robots under disruptions, not just ideal conditions."
+      },
+      "metrics": {
+        "upvotes": 148
+      },
+      "highlights": {
+        "ko": [
+          "143종 신체 형태에 걸친 1,000개 과제"
+        ],
+        "en": [
+          "1,000 tasks across 143 embodiments"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 585
+      }
+    },
+    {
+      "id": "d9464fcdb6a0",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.03216",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Beers, 사전학습 비전-언어 모델에 픽셀 공간 이미지 생성 이식",
+        "en": "Beers: unlocking pixel-space generation in a pretrained vision-language model"
+      },
+      "summary": {
+        "ko": "Beers는 사전학습된 비전-언어 모델의 시각 인코더와 언어 백본을 그대로 보존한 채, 이미지 이해·생성·편집을 하나의 모델에서 처리하는 통합 멀티모달 모델입니다. 별도 확산 모델이나 VAE에 의존하지 않는 구조를 제안합니다.",
+        "en": "Beers is an end-to-end unified multimodal model that keeps a pretrained VLM's visual encoder and language backbone, sharing computation across understanding, generation and editing without separate diffusion backbones."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "upvotes": 90
+      },
+      "highlights": {
+        "ko": [
+          "이미지 이해·생성·편집을 하나의 모델에서 처리"
+        ],
+        "en": []
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 585
+      }
+    },
+    {
+      "id": "1c1bee1e8a83",
+      "source": "UX Collective",
+      "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+      "publishedAt": "2026-12-03T11:49:19.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AI를 믿는다지만, 틀렸을 때 책임질 사람이 필요하다",
+        "en": "We trust AI now, we just want someone to blame when it's wrong"
+      },
+      "summary": {
+        "ko": "2025년 AI 활용 한계를 조사한 연구에서 사람들은 초안 작성이나 이상치 표시는 맡기되, 돈·건강처럼 결과가 큰 결정은 맡기기를 꺼렸습니다. 글쓴이는 사용은 늘고 신뢰는 줄었으며, 사람을 개입시키는 것은 오류 시 책임질 대상을 두려는 것이라고 봅니다.",
+        "en": "A 2025 study found people let AI assist but resist letting it decide high-stakes matters. The author argues humans stay in the loop so blame has somewhere to land."
+      },
+      "takeaway": {
+        "ko": "에이전트를 도입할 때 업무별 결정 권한 범위와 오류 시 책임 주체를 미리 명시해 두는 것이 필요합니다.",
+        "en": "Define per-task decision authority and who is accountable for AI errors."
+      },
+      "highlights": {
+        "ko": [
+          "돈·건강처럼 결과가 큰 결정은 맡기기를 꺼렸습니다"
+        ],
+        "en": [
+          "resist letting it decide high-stakes matters"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 585
+      }
+    },
+    {
+      "id": "ab032c4e5037",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "publishedAt": "2026-11-30T18:55:54.000Z",
+      "section": "playbook",
+      "region": "EU",
+      "title": {
+        "ko": "Amazon SageMaker AI로 LLM 미세조정 시 EU AI Act 요건 대응하기",
+        "en": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
+      },
+      "summary": {
+        "ko": "EU AI Act에서는 LLM을 미세조정한 기업이 경우에 따라 수정 모델의 제공자가 되어 별도 의무를 질 수 있습니다. 유럽위원회 지침은 학습 연산량(FLOPs)을 판단 지표로 삼으며, AWS는 학습 작업이 이 기준에 해당하는지 가리는 방법을 다룹니다.",
+        "en": "Under the EU AI Act, fine-tuning an LLM can make a company the provider of the modified model. Commission guidelines use training compute (FLOPs) as an indicative criterion; AWS covers how to check it."
+      },
+      "takeaway": {
+        "ko": "자체 미세조정 모델이 있다면 학습 연산량을 기록해 EU 지침 기준과 비교해 보아야 합니다.",
+        "en": "Log training compute for fine-tuned models and compare against EU guidance."
+      },
+      "highlights": {
+        "ko": [
+          "학습 연산량(FLOPs)을 판단 지표로 삼으며"
+        ],
+        "en": [
+          "use training compute (FLOPs) as an indicative criterion"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 585
+      }
+    },
+    {
+      "id": "c794660dc50f",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "publishedAt": "2026-12-03T15:55:32.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "Molmo 3, 3D 이해·그라운딩 갖춘 오픈 비전-언어 모델",
+        "en": "Molmo 3: 3D understanding and grounding in an open vision-language model"
+      },
+      "summary": {
+        "ko": "Molmo 3는 가중치·데이터·코드를 모두 공개한 비전-언어 모델 계열로, 장면의 3차원 구조 이해와 3D 위치 지정(그라운딩), 공간·로봇 추론을 더했습니다. 기존 Molmo 2의 이미지·영상 이해 능력은 유지하며, 공개 연구 릴리스 주간의 마지막 모델입니다.",
+        "en": "Molmo 3 is an open-weights, open-data, open-code vision-language family adding scene geometry, 3D grounding and spatial/embodied reasoning while keeping Molmo 2's image and video understanding."
+      },
+      "takeaway": {
+        "ko": "공간 인식 업무를 검토한다면 공개 데이터와 코드로 자사 이미지에서의 재현성을 먼저 시험해 볼 만합니다.",
+        "en": "Test reproducibility on your own images using the open data and code."
+      },
+      "highlights": {
+        "ko": [
+          "가중치·데이터·코드를 모두 공개"
+        ],
+        "en": [
+          "open-weights, open-data, open-code"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "89c5d2b005a4",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "publishedAt": "2026-12-03T05:01:31.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "VisionPsy2, 10억 파라미터 미만 온디바이스 비전-언어 모델",
+        "en": "VisionPsy2: pushing the sub-1B frontier for on-device VLMs"
+      },
+      "summary": {
+        "ko": "Tether AI Research가 스마트폰 등 기기 안에서 돌리는 경량 멀티모달 모델 VisionPsy2를 공개했습니다. 주력 VisionPsy2-850M과 더 압축한 모델 두 종으로, 2B~4B급 모델이 모바일 칩을 과열시키고 응답을 늦추는 문제를 줄이는 것이 목표입니다.",
+        "en": "Tether AI Research released VisionPsy2, two lightweight on-device multimodal models led by VisionPsy2-850M, aimed at avoiding the overheating and latency of 2B-4B models on mobile chips."
+      },
+      "takeaway": {
+        "ko": "발표 주장이므로 실제 단말에서의 지연·배터리 소모는 직접 측정해 확인해야 합니다.",
+        "en": "These are vendor claims; measure latency and battery on your own devices."
+      },
+      "highlights": {
+        "ko": [
+          "VisionPsy2-850M"
+        ],
+        "en": [
+          "VisionPsy2-850M"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "a8d9f07acbcd",
+      "source": "ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQTNJUWZ4b09hT3JCeklxZ0tHQy1zeDFub0diNS04cnNKTXpFT0E5NWo3S0pLMkllbS04cWtIbXVMRERTV3lRVzAxNm5pb2lzRmpucnhKY2lTWFMxSS1tNkRkSlFHSG9PbmdGWVZwc1BlTjdQUWJjS2pYeGN3dUkwYk1TNklSREhnMDJHdTd0SGthWVA0ekpoREVxb3EzRm9RaTJnaHhfY0t5WUROYmpjc0lvV3d5MjItMl9ERWJBWHNaZzBuOFhGWU1XWXRJTkpaSUlsZnh5NXR1TTl5MFN2eFpsS09xZjgzYjZOOEpBekhybDjSAfgBQVVfeXFMUDRjTGs4Sy1mQmUwajZBU3AxTVBHbkVmdjU3WDhBVGZMN3RscjlQNVpLaE5keDUwd3hZT2tlTFV1N2YzRGprem1ic1ZlbnBaTF9qSWhLV05DTGVMNlA0RjVVeEpGYTEwcjZsODJ5UnVkemFneGp6WFNBSFY5Q0daUXcxR0dRSTNheE9wUGJrRU9JenFxTmRBTm5oMzlLdHNmM09Ocm5BTWFhRVVKTXRQT1k4eDJtM2puUTFFcnNEM094UjB3UmU2aGpEZWxkQmlwVHN6bU1ZQ3FVbzFlY2FyTk9LWnVEZEtlYld4ZnY4T2pLa0RJWTQ4RTI?oc=5",
+      "publishedAt": "2026-12-03T16:23:03.000Z",
+      "section": "ax",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Tech Mahindra, Google Cloud와 협력 확대…직원 5만 명에 에이전트 AI 도입",
+        "en": "Tech Mahindra expands Google Cloud tie-up to bring agentic AI to 50,000 employees"
+      },
+      "summary": {
+        "ko": "Tech Mahindra가 Google Cloud와 협력을 확대해 Gemini Enterprise를 직원 5만 명에게 배포합니다. 엔지니어링 등 부서에 먼저 적용해 자사에서 검증한 뒤 글로벌 고객사로 넓히는 '클라이언트 제로' 방식입니다.",
+        "en": "Tech Mahindra will deploy Google Cloud's Gemini Enterprise to 50,000 employees under a 'Client Zero' approach: internal rollout first, then extension to global customers."
+      },
+      "takeaway": {
+        "ko": "사내 선적용 후 확산하는 방식은 그룹사 도입에도 참고할 만하며, 부서별 성과 지표를 먼저 정해야 합니다.",
+        "en": "Internal-first rollout is a useful model; set per-department success metrics first."
+      },
+      "highlights": {
+        "ko": [
+          "직원 5만 명에게 배포"
+        ],
+        "en": [
+          "50,000 employees"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/tech-mahindra-expands-google-cloud-collaboration-to-bring-agentic-ai-to-50000-employees/136427143"
+      }
+    },
+    {
+      "id": "58616141781f",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOanI0ekh0MGQzei1hNk94YmYwS1diWjRMNURzTUVYNHNqZUtDWGQxemlTdHNZYzBfaGQwUTJ4MVZJcUc3SDdvNGN3Sk9IQWh0LTNfZkJIaFU5enVzLTAxbHZfQUowLVNZR2t0cTdBMUVsZXF5Y1dyUENpd0h5WmFJSU1neVc?oc=5",
+      "publishedAt": "2026-12-02T23:57:40.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "기보, 기술금융 특화 AI 'AiBO' 도입 앞두고 직원 100명 실증",
+        "en": "KIBO pilots finance-specific AI 'AiBO' with 100 employees before rollout"
+      },
+      "summary": {
+        "ko": "기술보증기금이 3일부터 30일까지 직원 100명이 참여하는 'AiBO 프론티어 100' 체험단을 운영합니다. AiBO는 내부 규정 질의응답, 재무·비재무 정보 기반 기업경쟁력 분석, 맞춤형 보증상품 추천을 하는 생성형 AI로, 정식 도입 전 현장 검증입니다.",
+        "en": "Korea Technology Finance Corp. runs a 100-employee pilot through the month for AiBO, a generative AI for rule Q&A, company competitiveness analysis and guarantee product recommendations."
+      },
+      "takeaway": {
+        "ko": "직무·직급·근무지를 고려해 체험단을 꾸린 방식은 정식 도입 전 현장 검증 설계에 참고할 만합니다.",
+        "en": "Its role- and region-balanced pilot group is a useful validation design."
+      },
+      "highlights": {
+        "ko": [
+          "직원 100명이 참여하는 'AiBO 프론티어 100' 체험단"
+        ],
+        "en": [
+          "100-employee pilot"
+        ]
+      },
+      "industry": "finance",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://www.g-enews.com/article/Finance/2026/12/202612030817356243bb91c46fcd_1"
+      }
+    },
+    {
+      "id": "a9a98b14426d",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xNmlVc3FmY3pGcFh6dGVHSUZZY3pvTm1yY1dnOU9BUWlnWENnN3dCTXhGTUZZTnQ1anEyd0lzQUJzN1praVgxQ2Z0WnQtdDY3TE5DMWVPeUNhdTTSAWBBVV95cUxPWDJDa2dMWTRWVmFNenFfUW15SXlaemppWDlRNmJSMmgyTDZuRkttRnFTNEJkTkkwZWJoRnBJenkzcW8tS29mYVpPVksyX2REQ1Z5Q2VYUlRDdjduOVJ6WEM?oc=5",
+      "publishedAt": "2026-12-03T02:23:42.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "쇼핑·여행 예약까지 맡긴다…유통·관광업계, OpenAI '닷츠' 도입",
+        "en": "Retail and travel firms adopt OpenAI's 'Dots' agent for shopping and booking"
+      },
+      "summary": {
+        "ko": "G마켓, 무신사, 놀유니버스 등 유통·여행 업계가 OpenAI의 개인 AI 에이전트 '닷츠'와 협력해 추천부터 구매·예약까지 지원합니다. G마켓은 사전 승인된 에이전트만 협의한 범위에서 접근을 허용하며, 닷츠는 결제까지 할 수 있습니다.",
+        "en": "G-Market, Musinsa and Nol Universe work with OpenAI's agent to support recommendation through purchase and booking. G-Market allows only pre-approved agents within agreed scope."
+      },
+      "takeaway": {
+        "ko": "외부 에이전트의 사이트 접근을 승인제로 관리하는 G마켓 방식은 에이전트 커머스 대비 정책 설계에 참고가 됩니다.",
+        "en": "G-Market's approval-based agent access is a reference for agent-commerce policy."
+      },
+      "highlights": {
+        "ko": [
+          "사전 승인된 에이전트만 협의한 범위에서 접근을 허용"
+        ],
+        "en": [
+          "allows only pre-approved agents within agreed scope"
+        ]
+      },
+      "industry": "retail",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://www.yna.co.kr/view/AKR20261203032251030"
+      }
+    },
+    {
+      "id": "8aac28745f51",
+      "source": "Hacker News",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "publishedAt": "2026-12-02T18:22:32.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AI 도입은 조직 설계의 문제다",
+        "en": "AI adoption is an org design problem"
+      },
+      "summary": {
+        "ko": "Proton CEO가 수동 보안 점검을 계속하자는 직원 의견에 '루저 사고'라고 질타한 일이 404 Media 보도로 논란이 됐습니다. 글쓴이는 이를 계기로 AI 도입이 도구 문제가 아니라 조직 설계 문제라고 주장합니다.",
+        "en": "Proton's CEO called an employee's push to keep manual security testing 'loser thinking,' sparking controversy. The author argues AI adoption is an org design problem, not a tooling one."
+      },
+      "takeaway": {
+        "ko": "도입 압박만 하기보다 AI로 바뀐 업무의 검증 책임과 역할을 어떻게 재설계할지 먼저 정해야 합니다.",
+        "en": "Redesign roles and verification duties before pushing adoption."
+      },
+      "metrics": {
+        "points": 180,
+        "comments": 161
+      },
+      "highlights": {
+        "ko": [
+          "AI 도입이 도구 문제가 아니라 조직 설계 문제"
+        ],
+        "en": [
+          "AI adoption is an org design problem"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "bb43be4a8672",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=38308&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-03T13:36:32.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "에이전트 하네스에도 eBPF가 필요하다",
+        "en": "Agent harnesses need eBPF too"
+      },
+      "summary": {
+        "ko": "ext는 에이전트가 하네스 코드를 직접 고치는 대신 제한된 인터페이스로 실행 정책을 쓰고, 검증을 통과한 정책만 적용하는 실험 시스템입니다. 토큰 집계와 비용 제한은 하네스가 맡고, Z3 검증기가 규칙 준수를 확인하며 556회 실행 감사에서 위반은 없었습니다.",
+        "en": "ext lets agents write execution policies through a restricted interface, applying only those that pass verification. The harness owns token and cost limits; a Z3 verifier checked rules, with no violations in 556 audited runs."
+      },
+      "takeaway": {
+        "ko": "에이전트에 자율권을 줄 때 비용 한도 같은 핵심 규칙은 시스템이 쥐고 정책 검증 단계를 두는 설계를 검토할 만합니다.",
+        "en": "Keep cost limits system-owned and add a policy-verification step for autonomous agents."
+      },
+      "highlights": {
+        "ko": [
+          "검증을 통과한 정책만 적용",
+          "556회 실행 감사에서 위반은 없었습니다"
+        ],
+        "en": [
+          "applying only those that pass verification"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 304
+      }
+    },
+    {
+      "id": "20e06bbc9ff7",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "publishedAt": "2026-12-03T16:24:27.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Amazon, 아동에게 부적절한 응답한 AI 장난감 판매 제한",
+        "en": "Amazon bans AI toys that taught kids about bondage and finding knives"
+      },
+      "summary": {
+        "ko": "Amazon이 어린이용 AI 장난감 판매를 단속합니다. 연구자들이 일부 제품에 아동 대상 안전장치가 부족하다고 지적한 뒤, 판매자는 등록 전 Amazon의 사전 승인을 받아야 하며 미승인 챗봇 장난감 대부분은 삭제가 진행 중입니다.",
+        "en": "After researchers found weak child-safety guardrails, Amazon now requires seller approval before listing AI toys and is removing most unapproved chatbot toys aimed at children."
+      },
+      "takeaway": {
+        "ko": "고객 접점 AI는 취약 사용자 대상 안전장치를 출시 전에 점검해야 합니다.",
+        "en": "Audit guardrails for vulnerable users before launching customer-facing AI."
+      },
+      "highlights": {
+        "ko": [
+          "판매자는 등록 전 Amazon의 사전 승인을 받아야 하며"
+        ],
+        "en": [
+          "requires seller approval before listing AI toys"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 599
+      }
+    },
+    {
+      "id": "eb84bcdfd16d",
+      "source": "Bank of England",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWFJM013TnR0YnZ6SVNWTWtRR0lSX1JIYmRRMUFUQ2I4Unp1aHZnQnoydGNMekQwemhJQXVBQVE5c3RHN1ZTa3M2eXc0cEQ0Z0VraWtQWUg5ZmpnQTQ2XzFiUC1kNE1fZjJOd3c2QVlLLVFXQVE0VTdLTFJZaFNmZ016QnMybzV4VUhPNU0tVjduQUxy?oc=5",
+      "publishedAt": "2026-12-03T10:49:49.000Z",
+      "section": "ax",
+      "region": "EU",
+      "title": {
+        "ko": "영국 중앙은행, 2026 AI 컨소시엄 보고서 발간",
+        "en": "Bank of England publishes Artificial Intelligence Consortium Report 2026"
+      },
+      "summary": {
+        "ko": "영국 중앙은행(Bank of England)이 'Artificial Intelligence Consortium Report 2026'을 냈습니다. AI 컨소시엄은 영국 금융 서비스의 AI 역량·개발·활용·잠재 위험을 논의하는 민관 대화 플랫폼입니다. 입력 본문이 부족해 보고서 세부 내용은 확인되지 않았습니다.",
+        "en": "The Bank of England published its 2026 AI Consortium report. The consortium is a public-private platform on AI capabilities, use and risks in UK financial services; report details were not available."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "민관 대화 플랫폼"
+        ],
+        "en": [
+          "public-private platform"
+        ]
+      },
+      "industry": "finance",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://www.bankofengland.co.uk/minutes/2026/february/ai-consortium-minutes-9-february-2026"
+      }
+    },
+    {
+      "id": "ed7228dc1ad9",
+      "source": "UX Collective",
+      "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+      "publishedAt": "2026-12-02T22:16:37.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "자를 수 없는 디자이너: 고객 이탈 진단부터 수정 배포까지",
+        "en": "The designer you can't afford to cut"
+      },
+      "summary": {
+        "ko": "스탠퍼드 수업에서 글쓴이는 AI 디자인 시스템 점검기에 흰 배경에 흰 글자인 링크를 주고 시험했습니다. 개선한 점검기는 8개 사례 중 7개를 맞혀 6개에서 올랐고, 디자이너가 이탈 원인 진단과 수정 배포를 함께 맡게 된다는 논지를 폅니다.",
+        "en": "In a Stanford course, the author tested an AI design-system auditor with white-on-white text. The revised auditor got 7 of 8 cases right, up from 6, as designers take on diagnosis and shipping."
+      },
+      "takeaway": {
+        "ko": "AI 점검기는 정답률뿐 아니라 놓치는 사례 유형을 따로 확인해야 합니다.",
+        "en": "Check which case types an AI auditor misses, not just its accuracy."
+      },
+      "highlights": {
+        "ko": [
+          "8개 사례 중 7개를 맞혀 6개에서 올랐고"
+        ],
+        "en": [
+          "7 of 8 cases right, up from 6"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 600
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "양자내성암호",
+      "desc": {
+        "ko": "양자컴퓨터로도 풀기 어렵게 설계된 새로운 암호 방식입니다.",
+        "en": "A new type of encryption designed to resist attacks from quantum computers."
+      }
+    },
+    {
+      "term": "NightFalcon",
+      "desc": {
+        "ko": "Intuit과 OpenAI가 만든, 업무 흐름 속 보안 결함을 찾는 AI 시스템입니다.",
+        "en": "An AI system built by Intuit and OpenAI that finds security flaws in business workflows."
+      }
+    },
+    {
+      "term": "연속 기억 머신(CMM)",
+      "desc": {
+        "ko": "단기 기억과 장기 기억을 나눠 정보를 저장·활용하는 사카나 AI의 구조입니다.",
+        "en": "Sakana AI's architecture that stores and uses information in separate short- and long-term memory."
+      }
+    },
+    {
+      "term": "미세조정",
+      "desc": {
+        "ko": "이미 만들어진 AI 모델을 특정 업무에 맞게 추가로 학습시키는 일입니다.",
+        "en": "Further training an existing AI model so it fits a specific task."
+      }
+    },
+    {
+      "term": "그라운딩",
+      "desc": {
+        "ko": "AI가 말이나 질문을 이미지 속 실제 위치나 대상에 연결하는 능력입니다.",
+        "en": "The ability of AI to link words or questions to actual locations or objects in an image."
+      }
+    },
+    {
+      "term": "클라이언트 제로",
+      "desc": {
+        "ko": "고객에게 팔기 전에 회사 안에서 먼저 써보고 검증하는 방식입니다.",
+        "en": "Testing a product inside the company first before offering it to customers."
+      }
+    },
+    {
+      "term": "닷츠",
+      "desc": {
+        "ko": "웹 브라우저로 정보를 찾고 작업을 대신 수행하는 OpenAI의 개인 AI 에이전트입니다.",
+        "en": "OpenAI's personal AI agent that browses the web and performs tasks for users."
+      }
+    },
+    {
+      "term": "하네스",
+      "desc": {
+        "ko": "AI 에이전트를 실행하고 비용·권한 등을 관리하는 바깥쪽 제어 프로그램입니다.",
+        "en": "The control software around an AI agent that runs it and manages cost and permissions."
+      }
+    },
+    {
+      "term": "Z3 검증기",
+      "desc": {
+        "ko": "정해진 규칙이 모든 경우에 지켜지는지 수학적으로 확인하는 도구입니다.",
+        "en": "A tool that mathematically checks whether set rules hold in every case."
+      }
+    }
+  ]
+}
