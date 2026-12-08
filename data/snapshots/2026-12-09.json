@@ -1,0 +1,694 @@
+{
+  "date": "2026-12-09",
+  "issue": 40,
+  "generatedAt": "2026-12-08T20:55:08.830Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [],
+  "stats": {
+    "collected": 110,
+    "published": 17
+  },
+  "front": [
+    "dae8af6d8553",
+    "a05fdcb076a8",
+    "4904b6c2b0b1"
+  ],
+  "items": [
+    {
+      "id": "dae8af6d8553",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Google DeepMind, 정밀 편집 강화한 Nano Banana 3 공개",
+        "en": "Google DeepMind unveils Nano Banana 3 with precise image editing"
+      },
+      "summary": {
+        "ko": "Google DeepMind가 이미지 생성·편집 모델 Nano Banana 3를 공개했습니다. 특정 객체만 골라 수정하고 나머지 장면은 그대로 유지하며, 투명 배경과 일관된 캐릭터, 여러 차례 수정해도 유지되는 편집을 지원합니다. 반복 편집 뒤에도 품질이 유지되는지 검증이 필요합니다.",
+        "en": "Nano Banana 3 edits a selected object while leaving the rest of the scene intact, and adds transparent backgrounds, consistent characters and multi-turn edits."
+      },
+      "takeaway": {
+        "ko": "브랜드 자산 제작에 쓰려면 여러 차례 수정한 뒤에도 캐릭터와 배경이 유지되는지 먼저 시험해 보십시오.",
+        "en": "Test whether characters hold up across repeated edits."
+      },
+      "highlights": {
+        "ko": [
+          "특정 객체만 골라 수정하고 나머지 장면은 그대로 유지",
+          "투명 배경과 일관된 캐릭터"
+        ],
+        "en": []
+      },
+      "related": [
+        {
+          "source": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        },
+        {
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218235"
+        },
+        {
+          "source": "GeekNews",
+          "url": "https://news.hada.io/topic?id=38617&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "a05fdcb076a8",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "publishedAt": "2026-12-08T19:45:07.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Anthropic, 암호화 표준 취약점 연구에 Claude 사용 금지",
+        "en": "Anthropic bans Claude use for researching encryption vulnerabilities"
+      },
+      "summary": {
+        "ko": "Anthropic이 널리 쓰이는 암호화 표준의 취약점을 연구하는 데 Claude를 쓰지 못하도록 금지했습니다. Mythos 5.2, Opus 5.5, Fable 5.2에 적용되며, 검증된 보안 전문가용 Cyber Verification Program 사용자도 예외가 아닙니다. AI 무기화 우려가 배경입니다.",
+        "en": "Anthropic now blocks using Claude to research flaws in widely used encryption standards, applying to Mythos 5.2, Opus 5.5 and Fable 5.2, even for verified security professionals."
+      },
+      "takeaway": {
+        "ko": "보안 점검에 Claude를 쓰는 조직은 암호 관련 작업이 새 제한에 걸리는지 확인해야 합니다.",
+        "en": "Check if crypto-related security work now hits the block."
+      },
+      "highlights": {
+        "ko": [
+          "Mythos 5.2, Opus 5.5, Fable 5.2에 적용",
+          "Cyber Verification Program 사용자도 예외가 아닙니다"
+        ],
+        "en": [
+          "even for verified security professionals"
+        ]
+      },
+      "related": [
+        {
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "4904b6c2b0b1",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "publishedAt": "2026-12-08T18:21:20.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "MS 브래드 스미스 \"인류가 AI 통제권을 잃었다\"…입법 촉구",
+        "en": "Microsoft's Brad Smith: humanity has lost control of AI, calls for legislation"
+      },
+      "summary": {
+        "ko": "Microsoft 사장 브래드 스미스가 워싱턴 DC 행사에서 인류가 AI에 대한 통제권을 집단적으로 잃었다며 신속한 입법을 촉구했습니다. 국가 단위로 여겨지던 해킹을 개인도 수행하고, 사이버 공격 빈도가 하반기에 사실상 두 배가 됐다고 밝혔습니다.",
+        "en": "Brad Smith urged swift legislation, saying hacks once limited to nation-states are now done by individuals and cyberattacks have roughly doubled in the second half of the year."
+      },
+      "takeaway": {
+        "ko": "공격 빈도 증가가 사실이라면 IT·보안팀의 대응 인력과 AI 보안 점검 주기를 재검토할 필요가 있습니다.",
+        "en": "Review security team capacity and AI audit cadence."
+      },
+      "highlights": {
+        "ko": [
+          "사이버 공격 빈도가 하반기에 사실상 두 배"
+        ],
+        "en": [
+          "cyberattacks have roughly doubled"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "e76e2cccc9cd",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Canva, 플랫폼 전반을 디자인하는 AI 에이전트 Cora 공개",
+        "en": "Canva launches Cora, an AI agent that designs across its platform"
+      },
+      "summary": {
+        "ko": "Canva가 기존 AI 어시스턴트를 대체하는 AI 에이전트 Cora를 선보였습니다. Canva의 포맷과 도구를 이해해 프레젠테이션, 문서, 웹사이트, SNS 게시물, 영상까지 만들고, 프롬프트로 고치거나 편집기에서 직접 다듬을 수 있습니다.",
+        "en": "Canva's new agent Cora replaces its AI assistant, generating presentations, docs, websites, social posts and videos using templates, editable by prompt or in the editor."
+      },
+      "takeaway": {
+        "ko": "템플릿을 참고해 결과물을 만드는 만큼 사내 브랜드 규정에 맞는지 먼저 확인하십시오.",
+        "en": "Check outputs against brand guidelines first."
+      },
+      "highlights": {
+        "ko": [
+          "기존 AI 어시스턴트를 대체하는 AI 에이전트 Cora"
+        ],
+        "en": [
+          "replaces its AI assistant"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "9ccc705138b7",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.11222",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "section": "playbook",
+      "region": "KR",
+      "title": {
+        "ko": "Seoul Drive Model, 서울 거리를 프로그래밍 가능한 주행 세계로",
+        "en": "Seoul Drive Model turns Seoul streets into programmable driving worlds"
+      },
+      "summary": {
+        "ko": "Seoul Drive Model은 도시 규모 교통 시뮬레이션과 영상 생성을 결합한 주행 세계 모델입니다. 기존에는 거리 사진으로 도시의 겉모습만 반영했지만, 신호 변화와 교통 흐름, 운전자 반응까지 서울을 기반으로 담아냅니다.",
+        "en": "Seoul Drive Model couples city-scale traffic simulation with video generation, grounding both Seoul's streets and traffic flow, signals and driver reactions."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "upvotes": 104
+      },
+      "highlights": {
+        "ko": [
+          "신호 변화와 교통 흐름, 운전자 반응까지"
+        ],
+        "en": [
+          "couples city-scale traffic simulation with video generation"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 550
+      }
+    },
+    {
+      "id": "dcfcaabde7b4",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.11533",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "LoopMax, 루프 트랜스포머의 디코딩을 가속하는 투기적 디코딩",
+        "en": "LoopMax: aggressive speculative decoding for looped transformers"
+      },
+      "summary": {
+        "ko": "루프 트랜스포머는 같은 블록을 반복 적용해 적은 파라미터로 좋은 성능을 내지만 응답 생성이 느립니다. LoopMax는 빠른 초안 모델이 먼저 쓰고 본 모델이 병렬 검증하는 투기적 디코딩을 이 구조에 맞춰 공격적으로 적용해 속도를 높이는 방법입니다.",
+        "en": "Looped transformers are compact but slow to decode. LoopMax adapts speculative decoding, where a draft model's output is verified in parallel, to speed them up."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "upvotes": 62
+      },
+      "highlights": {
+        "ko": [
+          "빠른 초안 모델이 먼저 쓰고 본 모델이 병렬 검증"
+        ],
+        "en": [
+          "draft model's output is verified in parallel"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 549
+      }
+    },
+    {
+      "id": "554819691c69",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "publishedAt": "2026-12-08T19:52:51.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "CentralSquare, AI 주도 개발로 소프트웨어 만들고 테스트하는 법",
+        "en": "How CentralSquare builds and tests software with AI-driven development"
+      },
+      "summary": {
+        "ko": "공공안전·행정용 소프트웨어를 만드는 CentralSquare가 AI 주도 개발 방식을 소개했습니다. 지원 요청이 스크린샷이나 잘린 오류 기록, 불완전한 인수 조건으로 도착하면 개발자가 요구사항과 코드 경로, 테스트를 찾아야 하는 문제에서 출발합니다.",
+        "en": "CentralSquare, which builds public safety software, describes its AI-driven development practices, starting from support requests that arrive as screenshots, truncated traces or partial criteria."
+      },
+      "takeaway": {
+        "ko": "불완전한 요청을 요구사항·코드·테스트로 연결하는 단계를 AI로 자동화할 수 있는지 살펴볼 만합니다.",
+        "en": "Consider AI for linking vague requests to code and tests."
+      },
+      "highlights": {
+        "ko": [
+          "요구사항과 코드 경로, 테스트를 찾아야 하는 문제"
+        ],
+        "en": []
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 549
+      }
+    },
+    {
+      "id": "250573c39c7c",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/apify/",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "에이전트가 처음 사는 것은 API 호출, Apify가 본 에이전트 커머스",
+        "en": "The state of agentic commerce, with Apify CEO Jan Čurn"
+      },
+      "summary": {
+        "ko": "Apify의 얀 추른 CEO가 에이전트가 직접 결제하는 에이전트 커머스를 이야기했습니다. Apify는 지난 10월 개발자에게 200만 달러 넘게 지급했고 이는 1년 전의 네 배입니다. 결과당 과금되는 스크레이퍼에 에이전트가 얼마를 맡길지가 핵심 쟁점입니다.",
+        "en": "Apify CEO Jan Čurn discusses agents paying for services. Apify paid developers over $2 million in October, four times a year earlier; how much to give an agent is the key issue."
+      },
+      "takeaway": {
+        "ko": "에이전트에 결제를 맡길 때는 결과 수를 모르는 상태의 지출 한도를 어떻게 정할지 먼저 설계해야 합니다.",
+        "en": "Design spending caps before letting agents pay."
+      },
+      "highlights": {
+        "ko": [
+          "개발자에게 200만 달러 넘게 지급",
+          "1년 전의 네 배"
+        ],
+        "en": [
+          "over $2 million in October"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "4fc3d89964ba",
+      "source": "대한데일리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zVTNBajA3WXR2ak9MTGF2YUN0TjBYOW1aMjktV0p0SXFBTFI3NjNHRUN4a0pIT0ZESmtQVGVsdFJLQnh5eFdicUJOa3RPd2lFUkdMM1lxbVZWOHAtUVI4RlZzSEMtdjM3cmY4?oc=5",
+      "publishedAt": "2026-12-08T00:48:34.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "보험 상담·주식 매매·車금융…금융권 AI, 수익 업무로 확산",
+        "en": "Korean financial firms move AI into revenue-generating work"
+      },
+      "summary": {
+        "ko": "금융회사들이 내부 효율화와 단순 응대에 쓰던 AI를 영업과 투자 상담, 주식 매매, 자동차금융으로 넓히고 있습니다. 한화생명은 설계사가 말로 물으면 계약과 약관을 분석해 보험금 지급 여부를 근거와 함께 안내하는 FP AI 비서를 출시했습니다.",
+        "en": "Financial firms are extending AI to sales, investment advice, trading and auto finance. Hanwha Life's FP AI assistant answers agents' questions on contracts and coverage with supporting grounds."
+      },
+      "takeaway": {
+        "ko": "지급 여부처럼 책임이 따르는 답변은 근거 표시와 약관 최신성 검증 체계를 갖췄는지 확인해야 합니다.",
+        "en": "Verify source citation and up-to-date policy data."
+      },
+      "highlights": {
+        "ko": [
+          "계약과 약관을 분석해 보험금 지급 여부를 근거와 함께 안내"
+        ],
+        "en": [
+          "answers agents' questions on contracts and coverage"
+        ]
+      },
+      "industry": "finance",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://www.dhdaily.co.kr/news/articleView.html?idxno=30246"
+      }
+    },
+    {
+      "id": "f991dd82d59c",
+      "source": "GitHub",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "publishedAt": "2025-07-08T04:51:15.000Z",
+      "section": "repos",
+      "region": "CN",
+      "title": {
+        "ko": "AutoClip, 영상을 숏폼 클립으로 바꾸는 오픈소스 도구",
+        "en": "AutoClip: open-source tool that turns videos into ready-to-post clips"
+      },
+      "summary": {
+        "ko": "AutoClip은 영상, 링크, 라이브 스트림을 SNS용 짧은 클립으로 바꿔 주는 오픈소스 도구입니다. 팟캐스트·인터뷰·게임 방송을 대상으로 자동 화면 재구성, 자막, 커버, 제목 생성을 로컬에서 처리하며 AI 에이전트용 MCP도 내장했습니다. 구독료가 없습니다.",
+        "en": "AutoClip is a local-first open-source OpusClip alternative that makes clips from videos and streams with reframing, captions, covers, titles and built-in MCP for agents."
+      },
+      "takeaway": {
+        "ko": "사내 웨비나나 인터뷰 영상의 숏폼 제작에 시험해 볼 수 있으나 로컬 구동 사양을 먼저 확인해야 합니다.",
+        "en": "Pilot on webinar footage; check local hardware needs."
+      },
+      "metrics": {
+        "stars": 23332,
+        "forks": 3022,
+        "language": "Python",
+        "starsGained": 3834,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "자동 화면 재구성, 자막, 커버, 제목 생성을 로컬에서 처리"
+        ],
+        "en": [
+          "local-first open-source OpusClip alternative"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "d41cb98c070c",
+      "source": "GitHub",
+      "url": "https://github.com/Infisical/infisical",
+      "publishedAt": "2022-08-05T13:50:00.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "Infisical, 비밀 정보부터 AI 에이전트 접근까지 관리하는 보안 플랫폼",
+        "en": "Infisical: open-source security platform for secrets and AI agent access"
+      },
+      "summary": {
+        "ko": "Infisical은 API 키 같은 비밀 정보, 인증서, 암호화 키, 권한 접근, AI 에이전트 접근 권한을 한 곳에서 다루는 오픈소스 보안 인프라 플랫폼입니다. 클라우드나 자체 서버에 설치해 쓸 수 있어 에이전트에 키를 직접 넘기지 않고 통제하려는 조직이 검토할 만합니다.",
+        "en": "Infisical is an open-source platform managing secrets, certificates, keys, privileged access and AI agent access in one place, usable on its cloud or self-hosted."
+      },
+      "takeaway": {
+        "ko": "에이전트 도입 시 키 관리 통제 수단으로 자체 서버 설치가 사내 보안 규정에 맞는지 검토하십시오.",
+        "en": "Check if self-hosting fits internal security policy."
+      },
+      "metrics": {
+        "stars": 33350,
+        "forks": 2921,
+        "language": "TypeScript",
+        "starsGained": 1977,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "클라우드나 자체 서버에 설치해 쓸 수 있어"
+        ],
+        "en": [
+          "usable on its cloud or self-hosted"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 599
+      }
+    },
+    {
+      "id": "71745e8123d1",
+      "source": "GitHub",
+      "url": "https://github.com/WhiteTowerAI/ohmygame",
+      "publishedAt": "2026-08-11T02:24:24.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "OhMyGame, 설명만 하면 게임을 만들어 배포하는 오픈소스 스튜디오",
+        "en": "OhMyGame: open-source studio for making games with AI"
+      },
+      "summary": {
+        "ko": "OhMyGame은 게임을 설명하면 에이전트가 기획, 그래픽, 코드를 만들고 직접 플레이해 동작을 확인한 뒤 링크로 배포하는 오픈소스 게임 제작 스튜디오입니다. 기획 문서, 이미지, 영상, 3D, 오디오를 한 캔버스에서 다루며 macOS와 Windows용이 있고 아직 베타입니다.",
+        "en": "OhMyGame's agent designs, codes, plays to verify, and publishes a game as a link from a description. Beta, with Mac and Windows apps."
+      },
+      "takeaway": {
+        "ko": "사내 프로토타입이나 교육용 게임을 빠르게 만들어 볼 때 쓸 수 있으나 베타라 안정성 검증이 필요합니다.",
+        "en": "Useful for prototypes, but it is beta; verify stability."
+      },
+      "metrics": {
+        "stars": 5896,
+        "forks": 682,
+        "language": "TypeScript",
+        "starsGained": 1790,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "직접 플레이해 동작을 확인한 뒤 링크로 배포"
+        ],
+        "en": [
+          "plays to verify, and publishes a game as a link"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "5f10b82bfa36",
+      "source": "GitHub",
+      "url": "https://github.com/croffasia/itsaplan",
+      "publishedAt": "2026-07-14T22:24:55.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "It's a Plan, AI 에이전트가 팀원처럼 이슈를 맡는 오픈소스 트래커",
+        "en": "It's a Plan: open-source issue tracker where AI agents take issues"
+      },
+      "summary": {
+        "ko": "It's a Plan은 Linear의 오픈소스 대안 이슈 트래커로, 이슈를 동료처럼 AI 에이전트에게 맡길 수 있습니다. 결과는 사람이 검토하거나 다른 에이전트가 검증하게 할 수 있고, 일정 실행이나 에이전트 간 워크플로도 구성합니다. 자체 서버와 클라우드를 모두 지원합니다.",
+        "en": "It's a Plan is an open-source Linear alternative where issues can be assigned to AI agents, reviewed by humans or other agents, scheduled, or chained into workflows."
+      },
+      "takeaway": {
+        "ko": "일반 이슈 트래커로 먼저 쓰다가 에이전트 위임 범위를 단계적으로 넓히는 방식이 안전합니다.",
+        "en": "Start as a plain tracker, then widen agent delegation."
+      },
+      "metrics": {
+        "stars": 3264,
+        "forks": 424,
+        "language": "TypeScript",
+        "starsGained": 446,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "이슈를 동료처럼 AI 에이전트에게 맡길 수 있습니다"
+        ],
+        "en": [
+          "issues can be assigned to AI agents"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "9b8780536da6",
+      "source": "GitHub",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "publishedAt": "2025-08-05T09:28:24.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "Figma MCP 서버 가이드, 디자인 파일을 AI 에이전트에 연결",
+        "en": "Figma MCP server guide connects design files to AI agents"
+      },
+      "summary": {
+        "ko": "Figma MCP 서버 가이드는 Figma 디자인 파일의 정보와 맥락을 AI 에이전트에 제공해 디자인에서 코드를 생성하게 하는 방법을 안내합니다. 읽기 도구에는 호출 한도가 있어 Starter 요금제나 View·Collab 좌석은 월 6회로 제한됩니다.",
+        "en": "The guide shows how Figma's MCP server gives agents design context to generate code. Read tools are rate limited; Starter and View/Collab seats get 6 calls a month."
+      },
+      "takeaway": {
+        "ko": "도입 전에 팀의 좌석 유형별 호출 한도로 실제 업무량을 감당하는지 확인해야 합니다.",
+        "en": "Check seat-type rate limits against real workload."
+      },
+      "metrics": {
+        "stars": 2499,
+        "forks": 299,
+        "language": "Python",
+        "starsGained": 253,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "월 6회로 제한"
+        ],
+        "en": [
+          "6 calls a month"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "20dc2342bace",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=38618&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-08T18:39:11.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Ask HN: AI 시대의 번아웃, 개발자들은 어떻게 버티나",
+        "en": "Ask HN: burnout in the AI era and how developers cope"
+      },
+      "summary": {
+        "ko": "Hacker News의 한 개발자가 AI로 구현은 쉬워졌지만 따라갈 변화가 너무 많아 경력 최악의 번아웃을 겪는다고 털어놨습니다. 댓글에서는 필요한 소식만 따르기, 동시에 벌이는 일에 상한 두기, 쉬는 시간을 먼저 일정에 넣기가 대처법으로 나왔습니다.",
+        "en": "A Hacker News developer reports the worst burnout of their career. Commenters suggest following only needed news, capping parallel work and scheduling rest first."
+      },
+      "takeaway": {
+        "ko": "에이전트를 여럿 동시에 돌리는 방식이 피로 요인이 되므로 팀 도입 시 동시 작업 상한을 정해 볼 만합니다.",
+        "en": "Consider capping concurrent agent sessions on teams."
+      },
+      "highlights": {
+        "ko": [
+          "동시에 벌이는 일에 상한 두기"
+        ],
+        "en": [
+          "capping parallel work"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "5d1cb70a2225",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218211",
+      "publishedAt": "2026-12-08T17:40:56.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "술레이먼 \"MS가 최첨단 모델보다 2~3개월 뒤처진 건 의도적\"",
+        "en": "Suleyman: Microsoft's 2-3 month lag behind frontier models is deliberate"
+      },
+      "summary": {
+        "ko": "무스타파 술레이먼 MS AI CEO는 자체 모델이 OpenAI·Anthropic보다 2~3개월 늦은 것은 최첨단 유지 비용이 크기 때문에 의도한 전략이라고 밝혔습니다. 최근 11주간 자체 모델 20개 이상을 내놓았고 6~7개가 해당 분야 최고 성능이라고 주장했습니다.",
+        "en": "Mustafa Suleyman said trailing frontier labs by 2-3 months is a cost-driven choice, claiming 20+ in-house models in 11 weeks, with 6-7 topping their fields."
+      },
+      "takeaway": {
+        "ko": "MS 자체 모델 도입을 검토한다면 최고 성능이라는 주장을 사내 업무 기준으로 직접 검증해야 합니다.",
+        "en": "Validate the top-performance claims on your own tasks."
+      },
+      "highlights": {
+        "ko": [
+          "2~3개월 늦은 것은 최첨단 유지 비용이 크기 때문",
+          "20개 이상을 내놓았고 6~7개가"
+        ],
+        "en": [
+          "cost-driven choice"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 599
+      }
+    },
+    {
+      "id": "a472c2a4d613",
+      "source": "Interconnects",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "publishedAt": "2026-12-07T22:01:39.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "RSI의 인간적 요인: 선도 모델 개발에서 사람이 맡는 역할",
+        "en": "RSI's human factors: the role of people in building leading models"
+      },
+      "summary": {
+        "ko": "Interconnects는 AI 업계가 선도 모델을 만드는 데 사람이 얼마나 중요한지 간과하고 있다고 지적합니다. 더 큰 맹점은 많은 인원을 제대로 작동하는 조직으로 꾸리는 일이 얼마나 어려운지에 대한 인식 부족이라고 봅니다.",
+        "en": "Interconnects argues the AI industry overlooks how crucial humans are to building leading models, and how hard it is to organize large groups into functional teams."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "많은 인원을 제대로 작동하는 조직으로 꾸리는 일"
+        ],
+        "en": [
+          "how hard it is to organize large groups"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 599
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "MCP",
+      "desc": {
+        "ko": "AI 에이전트가 외부 도구와 데이터에 접속하도록 하는 공통 연결 규격입니다.",
+        "en": "A standard way for AI agents to connect to external tools and data."
+      }
+    },
+    {
+      "term": "투기적 디코딩",
+      "desc": {
+        "ko": "작은 모델이 먼저 답을 쓰고 큰 모델이 한꺼번에 검증해 생성 속도를 높이는 기법입니다.",
+        "en": "A speedup where a small model drafts text and a large model verifies it in parallel."
+      }
+    },
+    {
+      "term": "루프 트랜스포머",
+      "desc": {
+        "ko": "같은 계산 블록을 여러 번 반복해 적은 파라미터로 성능을 내는 AI 구조입니다.",
+        "en": "An AI design that reuses one block repeatedly to get strong results with few parameters."
+      }
+    },
+    {
+      "term": "Cora",
+      "desc": {
+        "ko": "Canva가 내놓은 AI 에이전트로 프레젠테이션과 영상 등 디자인을 만들어 줍니다.",
+        "en": "Canva's AI agent that creates presentations, videos and other designs."
+      }
+    },
+    {
+      "term": "Cyber Verification Program",
+      "desc": {
+        "ko": "Anthropic이 검증된 보안 전문가에게 모델을 폭넓게 쓰게 하는 프로그램입니다.",
+        "en": "Anthropic's program giving verified security professionals broad model access."
+      }
+    },
+    {
+      "term": "Infisical",
+      "desc": {
+        "ko": "비밀번호·API 키 등 민감 정보와 접근 권한을 관리하는 오픈소스 보안 플랫폼입니다.",
+        "en": "An open-source platform for managing secrets and access permissions."
+      }
+    },
+    {
+      "term": "Nano Banana 3",
+      "desc": {
+        "ko": "Google DeepMind의 이미지 생성·편집 AI 모델입니다.",
+        "en": "Google DeepMind's image generation and editing model."
+      }
+    }
+  ]
+}
