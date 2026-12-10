@@ -1,0 +1,810 @@
+{
+  "date": "2026-12-10",
+  "issue": 41,
+  "generatedAt": "2026-12-10T05:42:44.600Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [],
+  "stats": {
+    "collected": 110,
+    "published": 20
+  },
+  "front": [
+    "550e879ddd76",
+    "2190c44de7ef",
+    "14fd495f21ac"
+  ],
+  "items": [
+    {
+      "id": "550e879ddd76",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "OpenAI, ChatGPT에 폭력 위험 대화 조기 차단 장치 도입",
+        "en": "OpenAI adds earlier interventions in ChatGPT to curb violence-related harm"
+      },
+      "summary": {
+        "ko": "OpenAI가 ChatGPT에서 해로운 대화를 더 일찍 끊는 새 안전장치를 공개했습니다. 대화 중 경고를 띄우고, 우려되는 대화를 종료하며, 경우에 따라 계정 접근을 일시 중지합니다. 대화의 맥락을 더 잘 반영해 위험 신호에 대응하겠다는 취지입니다.",
+        "en": "OpenAI detailed new ChatGPT interventions: in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing account access."
+      },
+      "takeaway": {
+        "ko": "사내에 챗봇을 배포한다면 경고·대화 종료·계정 제한 같은 단계별 대응 기준을 갖췄는지 점검할 만합니다.",
+        "en": "Check whether your chatbot has tiered responses: warn, end, restrict."
+      },
+      "highlights": {
+        "ko": [
+          "대화 중 경고를 띄우고",
+          "계정 접근을 일시 중지"
+        ],
+        "en": [
+          "in-chat warnings",
+          "temporarily pausing account access"
+        ]
+      },
+      "related": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "2190c44de7ef",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218285",
+      "publishedAt": "2026-12-10T13:21:52.000Z",
+      "section": "newsroom",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "오픈AI 이어 클로드도 밀레니엄 난제 '양-밀스 문제' 일부 증명",
+        "en": "After OpenAI, Claude team also proves part of Yang-Mills problem"
+      },
+      "summary": {
+        "ko": "오픈AI가 지난 10월 양-밀스 질량 간극 문제의 일부를 해결했다고 발표한 데 이어, 앤트로픽의 클로드를 활용한 연구팀도 별도 증명에 성공한 것으로 알려졌습니다. 두 팀은 1980년대 발라반의 연구를 발전시켰고, 수학자들은 AI로 증명을 분석하는 후속 검증에 나섰습니다.",
+        "en": "Following OpenAI's October claim, a team using Anthropic's Claude reportedly made a separate proof on the Yang-Mills mass gap; mathematicians are now verifying both."
+      },
+      "takeaway": {
+        "ko": "AI가 낸 연구 성과는 학계 검증이 진행 중이므로, 업무 활용 전에 사람의 교차 검증 절차를 두는 것이 안전합니다.",
+        "en": "AI-made results still need human cross-verification before use."
+      },
+      "highlights": {
+        "ko": [
+          "클로드를 활용한 연구팀도 별도 증명에 성공",
+          "AI로 증명을 분석하는 후속 검증"
+        ],
+        "en": [
+          "separate proof on the Yang-Mills mass gap"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "14fd495f21ac",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "구글, AI Ultra 구독자가 외부 코딩 에이전트에서 Gemini 4 쓰는 시범 서비스",
+        "en": "Google pilots Gemini 4 access for AI Ultra in third-party coding agents"
+      },
+      "summary": {
+        "ko": "구글이 AI Ultra 구독자에게 월별 별도 사용량을 주고 Gemini 4 모델을 외부 코딩 에이전트에서 직접 써 볼 수 있게 하는 시범 사업을 시작했습니다. Amp, Vercel의 fx, Hermes Agent, omp, OpenClaw, OpenCode, Pi가 대상입니다.",
+        "en": "Google AI Ultra subscribers get a separate monthly allowance to try Gemini 4 inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi."
+      },
+      "takeaway": {
+        "ko": "개인 구독을 여러 에이전트 도구에서 쓸 수 있는지 확인하되, 시범 사업이라 사용량 한도와 약관을 먼저 살펴야 합니다.",
+        "en": "Pilot only; check allowance limits and terms first."
+      },
+      "highlights": {
+        "ko": [
+          "월별 별도 사용량",
+          "시범 사업을 시작"
+        ],
+        "en": [
+          "separate monthly allowance"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "cb517d005a38",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "section": "newsroom",
+      "region": "JP",
+      "title": {
+        "ko": "마쓰다·OpenAI, 'Astra'로 자동차 설계 방식 재검토",
+        "en": "Mazda and OpenAI rethink automotive design with Astra"
+      },
+      "summary": {
+        "ko": "OpenAI의 현장 파견 엔지니어들이 마쓰다의 공기역학·충돌 안전 팀과 함께 일하며, 기존 도구와 업무 흐름, 설계 제약 안에서 AI를 어떻게 쓸 수 있을지 탐색했습니다. 물리 공학 분야에서 AI 모델 역량을 실제 문제에 적용한 협업 사례입니다.",
+        "en": "OpenAI's Forward Deployed Engineers worked with Mazda's aerodynamics and crash safety teams to apply AI within existing tools, workflows and design constraints."
+      },
+      "takeaway": {
+        "ko": "제조업 도입 시 기존 설계 도구와 제약 안에서 AI가 작동하는지부터 현업 팀과 함께 검증해야 합니다.",
+        "en": "Validate AI inside existing design tools and constraints first."
+      },
+      "highlights": {
+        "ko": [
+          "기존 도구와 업무 흐름, 설계 제약 안에서"
+        ],
+        "en": []
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "5f4904d937a4",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "publishedAt": "2026-12-09T17:59:42.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "AWS, 에이전트 안에서 결제까지 끝내는 AgentCore payments 소개",
+        "en": "AWS introduces AgentCore payments for safe agentic payments"
+      },
+      "summary": {
+        "ko": "대부분의 에이전트 쇼핑 서비스는 상품 탐색에서 멈추고 구매는 별도 화면에서 하게 합니다. AWS는 AgentCore payments로 같은 대화 안에서 결제까지 마무리하도록 돕는 방법을 소개했습니다. 판매자가 에이전트에 결제를 붙일 때 안전성이 핵심입니다.",
+        "en": "Most agentic shopping stops at discovery. AWS shows how AgentCore payments lets merchants complete transactions within the same agent conversation."
+      },
+      "takeaway": {
+        "ko": "에이전트에 결제를 붙인다면 승인 한도와 사용자 확인 단계를 어떻게 둘지 먼저 설계해야 합니다.",
+        "en": "Design approval limits and user confirmation first."
+      },
+      "highlights": {
+        "ko": [
+          "같은 대화 안에서 결제까지 마무리"
+        ],
+        "en": [
+          "complete transactions within the same agent conversation"
+        ]
+      },
+      "related": [
+        {
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "6b088646dc80",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.09310",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "ECOS, 불안정한 자기 증류 학습을 탐색 보정으로 안정화",
+        "en": "ECOS: Exploration-Calibrated On-Policy Self-Distillation"
+      },
+      "summary": {
+        "ko": "학생 모델이 직접 만든 답에 토큰 단위로 정답 신호를 주는 자기 증류는 보상 외삽을 쓰면 효과가 커지지만, 난수 시드에 따라 몇 단계 만에 학습이 무너지기도 합니다. 연구진은 실패 때 학생 모델의 출력 엔트로피에 공통 징후가 있음을 확인했습니다.",
+        "en": "On-policy self-distillation with reward extrapolation can collapse within a few steps across seeds; the authors find a consistent entropy signature in failures and propose ECOS."
+      },
+      "takeaway": {
+        "ko": "자체 모델을 후학습할 때는 시드별 학습 안정성을 함께 확인해야 합니다.",
+        "en": "Check training stability across seeds when post-training."
+      },
+      "metrics": {
+        "upvotes": 86
+      },
+      "highlights": {
+        "ko": [
+          "몇 단계 만에 학습이 무너지기도"
+        ],
+        "en": []
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 550
+      }
+    },
+    {
+      "id": "efeafa652f1e",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.00978",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Kairos3.2, 지시를 잘 따르는 로봇용 월드-액션 모델 사전학습",
+        "en": "Kairos3.2: steerability-centric world-action pretraining for embodied agents"
+      },
+      "summary": {
+        "ko": "범용 에이전트는 추론과 도구 사용에 뛰어나지만 물리 작업을 안정적으로 끝내기는 어렵습니다. 연구진은 월드-액션 모델에 현재 지시를 다양한 시간 단위와 지시 변경 상황에서도 정확히 수행하는 조종 가능성이 핵심이라고 보고, 이를 중심으로 대규모 사전학습을 설계했습니다.",
+        "en": "The paper argues steerability is core for world-action models in agentic systems and scales pretraining around it for reliable physical task completion."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "upvotes": 69
+      },
+      "highlights": {
+        "ko": [
+          "지시 변경 상황에서도 정확히 수행하는 조종 가능성"
+        ],
+        "en": []
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 550
+      }
+    },
+    {
+      "id": "ea9365aaf40a",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "publishedAt": "2026-12-09T17:04:49.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "스스로 깨어나 일하는 에이전트: CUGA 활용법",
+        "en": "Agents that wake up: how CUGA listens, acts and reports back"
+      },
+      "summary": {
+        "ko": "CUGA 에이전트가 사람의 요청 없이 주기적으로 깨어나 저장소를 읽고, 결과를 팀이 쓰는 채팅 앱으로 보내도록 만드는 방법을 소개합니다. 예시에서는 일일 리포트가 디스코드에 올라오고 새 이슈는 30분 안에 피드에 표시됩니다.",
+        "en": "Shows how a CUGA agent wakes periodically, reads repositories and reports to the team's chat app, with new issues in the feed within 30 minutes."
+      },
+      "takeaway": {
+        "ko": "반복 보고 업무를 에이전트에 맡길 때는 알림 채널과 실행 주기를 먼저 정해 두면 좋습니다.",
+        "en": "Define the report channel and schedule first."
+      },
+      "highlights": {
+        "ko": [
+          "주기적으로 깨어나 저장소를 읽고",
+          "30분 안에 피드에 표시"
+        ],
+        "en": [
+          "new issues in the feed within 30 minutes"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "88bb3f2e1967",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "publishedAt": "2026-12-09T23:56:27.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Datasette 안에서 로컬 LLM으로 데이터 분석과 앱 제작",
+        "en": "Running local LLMs like Qwen inside Datasette to analyze data"
+      },
+      "summary": {
+        "ko": "datasette-llama-server는 llama.cpp의 서버를 하위 프로세스로 띄워 로컬 모델을 Datasette Agent로 쓰게 해 주는 새 플러그인입니다. 영상에서 Qwen 3.5 4B와 Qwen 4 35B-A3B로 데이터 탐색, 질의응답, 맞춤 대시보드 제작을 시연합니다.",
+        "en": "A new Datasette plugin runs local models via llama-server; the video demos Qwen 3.5 4B and Qwen 4 35B-A3B exploring data and building a dashboard."
+      },
+      "takeaway": {
+        "ko": "민감 데이터는 로컬 모델로 분석하되, 큰 모델은 약 58.8GB가 필요해 장비 사양을 확인해야 합니다.",
+        "en": "Local keeps data in-house, but the large model needs ~58.8GB."
+      },
+      "highlights": {
+        "ko": [
+          "로컬 모델을 Datasette Agent로 쓰게"
+        ],
+        "en": []
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "5866ad885c22",
+      "source": "인공지능신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OSXYwUkI0T3FyY2h3cUJyNmkxR1NVUml1azBqNEdwTDZpdTVFZDNrblVuWTJBUXpTVmVieE85ckd3SDdxOXdWYmZkbWpWSFI3SVBucGNhZEluaHQ4RE1NaXlkLTd1SXM?oc=5",
+      "publishedAt": "2026-12-10T00:37:58.000Z",
+      "section": "ax",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "IBM·AWS, 에이전틱 AI와 양자 보안 결합한 공동 조직 출범",
+        "en": "IBM and AWS launch joint group for agentic AI and quantum security"
+      },
+      "summary": {
+        "ko": "IBM과 AWS가 기업 핵심 업무를 에이전틱 AI 기반으로 재설계하고 양자컴퓨팅 시대의 보안 인프라를 지원하는 IBM AWS 트랜스포메이션 그룹을 출범했습니다. IBM 컨설팅의 산업 전문성과 양자내성암호 기술에 AWS 클라우드를 결합합니다.",
+        "en": "IBM and AWS launched the IBM AWS Transformation Group to redesign business processes with agentic AI and support post-quantum security."
+      },
+      "takeaway": {
+        "ko": "AI 접근이 어려운 레거시 시스템의 데이터 분산 문제를 먼저 진단해야 에이전트 전환 계획을 세울 수 있습니다.",
+        "en": "Diagnose data scattered in legacy systems before agent plans."
+      },
+      "highlights": {
+        "ko": [
+          "IBM AWS 트랜스포메이션 그룹을 출범"
+        ],
+        "en": [
+          "IBM AWS Transformation Group"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550,
+        "url": "https://www.aitimes.kr/news/articleView.html?idxno=43127"
+      }
+    },
+    {
+      "id": "586ff6b6f6ca",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Z1A4b1VNVm1PNHp0LVU1V3hSdnBSRWdyTGgxS1hsSG05VU9XSUxfdGx6UkRtNmk4MXpQb2dzek1Ed1JsWk12QnVTVFNtUTZZb3V2cEc2WjN5NVMtUnhkckpBTng?oc=5",
+      "publishedAt": "2026-12-09T21:00:00.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "AI가 상담부터 카드 발급까지…제네시스 \"맥락 유지가 핵심\"",
+        "en": "Genesys: AI agents must keep context from inquiry to card reissue"
+      },
+      "summary": {
+        "ko": "이성훈 제네시스코리아 상무는 금융 IT 콘퍼런스에서 고객센터 AI가 답변에 그치지 않고 카드 정지·재발급까지 처리하려면 AI와 상담사, 업무 시스템을 연결해야 한다고 말했습니다. 상담사 연결 때 맥락이 끊기는 것을 릴레이 바통을 떨어뜨리는 격이라고 비유했습니다.",
+        "en": "At a finance IT conference, Genesys Korea's Lee said contact-center AI must link AI, agents and back-end systems to finish requests like card reissue without losing context."
+      },
+      "takeaway": {
+        "ko": "AI에서 상담사로 넘길 때 대화 맥락이 그대로 전달되는지를 도입 평가 항목에 넣어야 합니다.",
+        "en": "Test context handoff from AI to human agents."
+      },
+      "highlights": {
+        "ko": [
+          "AI와 상담사, 업무 시스템을 연결",
+          "맥락이 끊기는 것"
+        ],
+        "en": [
+          "without losing context"
+        ]
+      },
+      "industry": "finance",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550,
+        "url": "https://www.ddaily.co.kr/page/view/2026120917074441071"
+      }
+    },
+    {
+      "id": "a603c1317fb1",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95cHNIMTJfTzhobVFkREFDckp5dG1aMFBEZkhBS1Y3X3czZWdSZXU0VlVJeFFwR0toUXBZYUN3NU8zTEMzZ3UxUmFWNVpTczNWemhUanR1aThsZw?oc=5",
+      "publishedAt": "2026-12-10T01:57:32.000Z",
+      "section": "ax",
+      "region": "US",
+      "title": {
+        "ko": "美 지방정부, 주택 인허가 심사에 AI 도입",
+        "en": "US local governments adopt AI in housing permit reviews"
+      },
+      "summary": {
+        "ko": "LA 카운티는 AI 인허가 심사 도구 아키스타로 공무원이 4~6시간 걸리던 토지이용 규정 검토를 수 분 만에 처리합니다. 이튼 산불 이후 재건을 서두르려는 조치로, 서류 제출 전에 오류와 규정 위반을 미리 잡아 반복 수정과 재심사 지연을 줄이는 방식입니다.",
+        "en": "LA County uses the AI tool Archistar to cut land-use checks from 4-6 hours to minutes, catching errors before submission to reduce repeated revisions."
+      },
+      "takeaway": {
+        "ko": "규정 검토형 업무에 AI를 쓸 때는 사전 오류 점검 효과와 최종 판단 책임 구분을 함께 따져야 합니다.",
+        "en": "Separate pre-check gains from final accountability for decisions."
+      },
+      "highlights": {
+        "ko": [
+          "4~6시간",
+          "수 분 만에 처리"
+        ],
+        "en": [
+          "from 4-6 hours to minutes"
+        ]
+      },
+      "industry": "construction",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550,
+        "url": "https://www.hankyung.com/article/202612101037i"
+      }
+    },
+    {
+      "id": "01e478ba125a",
+      "source": "GitHub",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "publishedAt": "2026-01-23T20:37:37.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "last30days-skill: 최근 30일 소셜 반응을 모아주는 에이전트 검색 스킬",
+        "en": "last30days-skill: agentic social search over the last 30 days"
+      },
+      "summary": {
+        "ko": "Claude Code 등 코딩 에이전트에 붙이는 검색 스킬로, 편집자가 아니라 추천 수, 좋아요, 조회 수, 실제 거래 금액으로 점수를 매겨 최근 30일의 소셜 반응을 찾아 줍니다. Claude Code 마켓플레이스 명령으로 설치하며 현재 v4 파이프라인을 따릅니다.",
+        "en": "A search skill for coding agents like Claude Code that scores social content by upvotes, likes, views and real money; installed via the plugin marketplace."
+      },
+      "takeaway": {
+        "ko": "시장·트렌드 조사에 쓰기 전에 어떤 출처를 수집하는지와 점수 기준을 확인해야 합니다.",
+        "en": "Check sources covered and scoring before using for research."
+      },
+      "metrics": {
+        "stars": 82917,
+        "forks": 7532,
+        "language": "Python",
+        "starsGained": 3451,
+        "period": "week",
+        "starsDelta": 5530
+      },
+      "returning": true,
+      "highlights": {
+        "ko": [
+          "추천 수, 좋아요, 조회 수, 실제 거래 금액으로 점수"
+        ],
+        "en": []
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 599
+      }
+    },
+    {
+      "id": "b01295803dfe",
+      "source": "GitHub",
+      "url": "https://github.com/unslothai/unsloth",
+      "publishedAt": "2023-11-29T16:50:09.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "unsloth: 모델을 실행하고 학습하는 데스크톱 앱",
+        "en": "unsloth: desktop app to run and train models"
+      },
+      "summary": {
+        "ko": "Unsloth는 AI 모델을 로컬에서 실행하고 미세조정할 수 있는 데스크톱 앱입니다. Windows, macOS, Linux용 설치 파일을 내려받아 쓰거나 스크립트로 수동 설치할 수 있고, 학습용 노트북 예제와 문서도 제공합니다.",
+        "en": "Unsloth is a desktop app for running and training models locally, with installers for Windows, macOS and Linux plus notebooks and docs."
+      },
+      "takeaway": {
+        "ko": "사내 데이터로 소형 모델을 미세조정해 볼 때 GPU 사양과 라이선스를 먼저 확인해야 합니다.",
+        "en": "Check GPU specs and licenses before fine-tuning on internal data."
+      },
+      "metrics": {
+        "stars": 82967,
+        "forks": 7980,
+        "language": "Python",
+        "starsGained": 2189,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "로컬에서 실행하고 미세조정"
+        ],
+        "en": [
+          "running and training models locally"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "69b4ed6979d8",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "publishedAt": "2026-11-18T12:49:58.000Z",
+      "section": "repos",
+      "region": "CN",
+      "title": {
+        "ko": "MiniCPM5-15B-A2.5B: 온디바이스 에이전트용 희소 MoE 모델",
+        "en": "MiniCPM5-15B-A2.5B: sparse MoE model for on-device agents"
+      },
+      "summary": {
+        "ko": "OpenBMB의 MiniCPM5 시리즈 모델로, 필요한 전문가 일부만 활성화하는 희소 MoE 구조입니다. 휴대폰과 PC에서 효율적으로 추론하도록 설계됐고, Codex·Claude Code 같은 에이전트 도구와 호환되어 업무용·코딩용 에이전트에 쓸 수 있습니다.",
+        "en": "A sparse MoE model from OpenBMB's MiniCPM5 series for efficient local inference on phones and PCs, compatible with agent harnesses like Codex and Claude Code."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "likes": 1185,
+        "downloads": 28078
+      },
+      "highlights": {
+        "ko": [
+          "휴대폰과 PC에서 효율적으로 추론"
+        ],
+        "en": []
+      },
+      "reading": {
+        "status": "body",
+        "via": "model-card",
+        "chars": 600
+      }
+    },
+    {
+      "id": "0f97b5612814",
+      "source": "GitHub",
+      "url": "https://github.com/google-labs-code/design.md",
+      "publishedAt": "2026-04-10T17:54:59.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "design.md: 코딩 에이전트에 디자인 시스템을 알려주는 형식",
+        "en": "design.md: a format to describe visual identity to coding agents"
+      },
+      "summary": {
+        "ko": "DESIGN.md는 시각 정체성을 코딩 에이전트에 전달하는 형식 규격입니다. 색상 같은 기계가 읽는 디자인 토큰을 YAML로, 그 값이 왜 있고 어떻게 쓰는지는 마크다운 글로 함께 적어 에이전트가 디자인 시스템을 일관되게 이해하도록 돕습니다.",
+        "en": "A format spec combining YAML design tokens with markdown rationale so coding agents understand a design system persistently."
+      },
+      "takeaway": {
+        "ko": "사내 디자인 가이드를 이 형식으로 옮기면 에이전트가 만든 화면의 일관성이 개선되는지 시험해 볼 만합니다.",
+        "en": "Test whether it improves UI consistency from agents."
+      },
+      "metrics": {
+        "stars": 29849,
+        "forks": 2414,
+        "language": "TypeScript",
+        "starsGained": 560,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "디자인 토큰을 YAML로"
+        ],
+        "en": [
+          "YAML design tokens with markdown rationale"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "c17fe2203b28",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=38710&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-10T01:47:02.000Z",
+      "section": "pulse",
+      "region": "KR",
+      "title": {
+        "ko": "메타, 개인 AI 에이전트 '뮤즈(Muse)' 한국 출시",
+        "en": "Meta launches personal AI agent Muse in Korea"
+      },
+      "summary": {
+        "ko": "Meta가 개인 AI 에이전트 Muse를 한국에 출시했습니다. 채팅으로 이메일 작성, 양식 입력, 가격 비교, 여행 일정 정리를 맡길 수 있고 오래 걸리는 작업은 앱을 닫아도 계속됩니다. 11번가, 무신사, 쏘카 등이 파트너로 참여하며 기본 기능은 무료입니다.",
+        "en": "Meta launched its personal AI agent Muse in Korea; it handles emails, forms and price comparisons, with partners like 11st, Musinsa and SOCAR. Basic use is free."
+      },
+      "takeaway": {
+        "ko": "국내 서비스와 연동된 소비자용 에이전트가 늘어나므로 고객 접점 채널 영향을 점검할 만합니다.",
+        "en": "Consumer agents tied to Korean services may affect customer channels."
+      },
+      "highlights": {
+        "ko": [
+          "오래 걸리는 작업은 앱을 닫아도 계속"
+        ],
+        "en": [
+          "Basic use is free"
+        ]
+      },
+      "related": [
+        {
+          "source": "Latent Space",
+          "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 323
+      }
+    },
+    {
+      "id": "d7fcd886c3ab",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=38712&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-10T02:36:25.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AI는 물과 전기를 얼마나 쓸까: OpenAI 추산",
+        "en": "How much water and electricity does AI use? OpenAI's estimate"
+      },
+      "summary": {
+        "ko": "OpenAI가 ChatGPT와 Codex의 실제 요청과 데이터센터 기록으로 추산한 질의당 전력 소비는 중앙값 0.33Wh, 평균 2.9Wh입니다. 길고 복잡한 작업이 평균을 끌어올립니다. 각 중앙값은 서로 다른 질의일 수 있어 합산하면 안 됩니다.",
+        "en": "OpenAI estimates per-query power at a median 0.33Wh and mean 2.9Wh, with long complex tasks lifting the mean; medians shouldn't be summed."
+      },
+      "takeaway": {
+        "ko": "사내 AI 환경 영향 보고에는 평균과 중앙값 차이를 구분해 인용해야 합니다.",
+        "en": "Distinguish mean from median when citing."
+      },
+      "highlights": {
+        "ko": [
+          "중앙값 0.33Wh, 평균 2.9Wh",
+          "합산하면 안 됩니다"
+        ],
+        "en": [
+          "median 0.33Wh and mean 2.9Wh"
+        ]
+      },
+      "related": [
+        {
+          "source": "Hacker News",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 324
+      }
+    },
+    {
+      "id": "2ddc37b73a68",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=38708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-10T00:30:02.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "mirroir-mcp, AI 에이전트가 아이폰을 조작하는 MCP 서버",
+        "en": "mirroir-mcp: MCP server letting AI agents operate your iPhone"
+      },
+      "summary": {
+        "ko": "Claude Code, Codex, Cursor 같은 에이전트가 Mac의 아이폰 미러링으로 앱을 열고 화면을 읽고 탭하거나 입력하게 해 줍니다. 아이폰에 별도 앱이나 개발자 모드가 필요 없고, 수행 절차를 SKILL.md로 저장하면 LLM 호출 없이 반복 실행할 수 있습니다.",
+        "en": "Lets agents like Claude Code and Codex operate apps on a real iPhone via Mac mirroring; no extra iPhone app needed, and saved SKILL.md steps rerun without LLM calls."
+      },
+      "takeaway": {
+        "ko": "모바일 앱 테스트 자동화에 쓸 수 있으나 로그인된 실제 기기를 조작하므로 권한 범위를 먼저 제한해야 합니다.",
+        "en": "It drives logged-in devices, so limit permissions first."
+      },
+      "highlights": {
+        "ko": [
+          "별도 앱이나 개발자 모드가 필요 없고",
+          "LLM 호출 없이 반복 실행"
+        ],
+        "en": [
+          "without LLM calls"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 324
+      }
+    },
+    {
+      "id": "0e477e1e6987",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218293",
+      "publishedAt": "2026-12-10T13:02:59.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "구글, 비트코인 개인 키 해독을 21초로 줄이는 양자 알고리즘 공개",
+        "en": "Google details quantum algorithm cutting Bitcoin key recovery to 21 seconds"
+      },
+      "summary": {
+        "ko": "구글 퀀텀 AI와 KTH 연구진은 양자 컴퓨터를 최대 13대 연결하면 비트코인 개인 키 복구 시간을 약 5분에서 21초로 줄일 수 있다고 계산했습니다. 블록 기록 전에 키를 복구할 확률은 61.4%에서 96.6%로 올라가지만 현재 기술로는 구현할 수 없는 이론적 계산입니다.",
+        "en": "Google Quantum AI and KTH estimate up to 13 networked quantum computers could cut Bitcoin key recovery from ~5 minutes to 21 seconds; purely theoretical today."
+      },
+      "takeaway": {
+        "ko": "당장의 위협은 아니지만 장기 보관 데이터의 암호체계를 양자내성암호로 전환할 로드맵을 점검할 시점입니다.",
+        "en": "Not imminent, but review post-quantum migration plans."
+      },
+      "highlights": {
+        "ko": [
+          "약 5분에서 21초로",
+          "61.4%에서 96.6%로"
+        ],
+        "en": [
+          "to 21 seconds"
+        ]
+      },
+      "related": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "양-밀스 질량 간극 문제",
+      "desc": {
+        "ko": "원자핵 속 강한 힘을 수학적으로 엄밀하게 설명하는 7대 난제 중 하나입니다.",
+        "en": "One of seven Millennium Problems on rigorously describing the strong nuclear force."
+      }
+    },
+    {
+      "term": "에이전틱 AI",
+      "desc": {
+        "ko": "질문에 답하는 데 그치지 않고 업무를 스스로 계획해 끝까지 수행하는 AI입니다.",
+        "en": "AI that plans and carries out tasks end to end rather than just answering."
+      }
+    },
+    {
+      "term": "양자내성암호",
+      "desc": {
+        "ko": "미래 양자컴퓨터로도 쉽게 풀 수 없도록 설계한 암호 방식입니다.",
+        "en": "Encryption designed to resist attacks from future quantum computers."
+      }
+    },
+    {
+      "term": "MCP",
+      "desc": {
+        "ko": "AI 에이전트가 외부 도구와 앱에 연결되도록 하는 공통 규칙입니다.",
+        "en": "A common standard that connects AI agents to external tools and apps."
+      }
+    },
+    {
+      "term": "MoE",
+      "desc": {
+        "ko": "여러 전문가 부분 중 필요한 일부만 켜서 계산량을 줄이는 모델 구조입니다.",
+        "en": "A model design that activates only some expert parts to cut computation."
+      }
+    },
+    {
+      "term": "온디바이스",
+      "desc": {
+        "ko": "서버가 아니라 휴대폰이나 PC 안에서 직접 AI를 돌리는 방식입니다.",
+        "en": "Running AI directly on a phone or PC instead of a server."
+      }
+    },
+    {
+      "term": "AgentCore payments",
+      "desc": {
+        "ko": "AWS에서 AI 에이전트가 대화 중 결제까지 처리하게 하는 기능입니다.",
+        "en": "An AWS feature letting AI agents complete payments within a conversation."
+      }
+    },
+    {
+      "term": "자기 증류",
+      "desc": {
+        "ko": "모델이 스스로 만든 답을 학습 신호로 삼아 성능을 다듬는 학습법입니다.",
+        "en": "A training method where a model refines itself using its own outputs as signals."
+      }
+    },
+    {
+      "term": "DESIGN.md",
+      "desc": {
+        "ko": "색상 등 디자인 규칙을 코딩 에이전트가 읽도록 적어 두는 파일 형식입니다.",
+        "en": "A file format that records design rules so coding agents can read them."
+      }
+    }
+  ]
+}
