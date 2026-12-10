@@ -1,0 +1,829 @@
+{
+  "date": "2026-12-11",
+  "issue": 42,
+  "generatedAt": "2026-12-10T20:53:56.718Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [],
+  "stats": {
+    "collected": 110,
+    "published": 20
+  },
+  "front": [
+    "d02666a7309a",
+    "c8027bf89dea",
+    "309d0c9ecfc1"
+  ],
+  "items": [
+    {
+      "id": "d02666a7309a",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "publishedAt": "2026-12-10T19:29:32.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Google, Gemini 앱에 음성 받아쓰기 모델 2종 탑재",
+        "en": "Google builds two new transcription models into the Gemini app"
+      },
+      "summary": {
+        "ko": "Google이 음성을 글자로 옮기는 Gemini Transcribe 1과 Gemini Transcribe Live 1 모델을 Gemini 앱에 내놓았습니다. Live 1은 실시간 음성 에이전트와 8kHz 전화 통화용이며 짧고 잡음 섞인 답변과 영숫자 인식을 강화했습니다. 사용자 지정 용어는 최대 1,000개까지 추가할 수 있습니다.",
+        "en": "Google launched Gemini Transcribe 1 and Transcribe Live 1 in the Gemini app, with higher accuracy, up to 1,000 custom terms, and a live model tuned for 8kHz phone calls."
+      },
+      "takeaway": {
+        "ko": "전화 음성 업무라면 자사 전문 용어를 등록해 인식 정확도를 먼저 시험해 보시기 바랍니다.",
+        "en": "Test custom-term accuracy on your own call audio."
+      },
+      "highlights": {
+        "ko": [
+          "8kHz 전화 통화용",
+          "최대 1,000개까지 추가"
+        ],
+        "en": [
+          "up to 1,000 custom terms"
+        ]
+      },
+      "related": [
+        {
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+        },
+        {
+          "source": "GeekNews",
+          "url": "https://news.hada.io/topic?id=38759&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "c8027bf89dea",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218318",
+      "publishedAt": "2026-12-11T05:20:47.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "아모데이 앤트로픽 CEO, 타임 '올해의 인물' 선정",
+        "en": "Anthropic CEO Dario Amodei named TIME Person of the Year"
+      },
+      "summary": {
+        "ko": "타임이 다리오 아모데이 앤트로픽 CEO를 2026년 올해의 인물로 선정했습니다. 지난해 'AI의 설계자들'에 이어 2년 연속 AI 주역이며, 아모데이는 이번에 단독으로 선정됐습니다. 창업 6년이 안 된 앤트로픽이 선도 기업으로 성장하고 클로드가 기업·교육·군사 분야까지 쓰이는 점이 평가됐습니다.",
+        "en": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year, the second straight year for an AI figure, citing Anthropic's rise and Claude's use across sectors."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "2년 연속 AI 주역",
+          "단독으로 선정됐습니다"
+        ],
+        "en": [
+          "second straight year"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "309d0c9ecfc1",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "publishedAt": "2026-12-10T13:59:25.000Z",
+      "section": "newsroom",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "DeepMind, 세포 신호망 예측하는 AlphaFold Kinome 공개",
+        "en": "DeepMind unveils AlphaFold Kinome to map cell signaling"
+      },
+      "summary": {
+        "ko": "Google DeepMind가 세포 안에서 키나제가 단백질을 켜고 끄는 방식을 예측하는 AlphaFold Kinome 모델을 공개했습니다. 세포는 온도 변화나 DNA 손상 같은 신호에 반응해 결정을 내리는데, 이 과정을 이해하면 질병 연구에 도움이 됩니다. AlphaFold 3를 기반으로 만들었습니다.",
+        "en": "Google DeepMind introduced AlphaFold Kinome, built on AlphaFold 3, which predicts how kinases switch proteins on and off to coordinate cellular decisions, aiding disease research."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "키나제가 단백질을 켜고 끄는 방식을 예측하는",
+          "AlphaFold 3를 기반으로 만들었습니다"
+        ],
+        "en": [
+          "predicts how kinases switch proteins on and off"
+        ]
+      },
+      "related": [
+        {
+          "source": "GeekNews",
+          "url": "https://news.hada.io/topic?id=38754&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 549
+      }
+    },
+    {
+      "id": "462c3e4ce92d",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "publishedAt": "2026-12-10T18:49:39.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Chrome의 Gemini, 저장한 스킬 자동 적용",
+        "en": "Gemini in Chrome can now apply saved skills automatically"
+      },
+      "summary": {
+        "ko": "Google이 Chrome의 Gemini가 저장해 둔 스킬을 웹페이지와 작업에 맞게 자동 적용하도록 했습니다. 스킬은 특정 작업을 일관되게 수행하도록 가르치는 재사용 지침 묶음입니다. Gemini와 대화로 스킬을 만들고 참고 파일을 지침과 함께 추가할 수도 있습니다.",
+        "en": "Google lets Gemini in Chrome auto-apply saved skills, reusable instructions, when relevant. Users can also create skills via chat and attach reference files."
+      },
+      "takeaway": {
+        "ko": "반복하는 웹 업무 지침을 스킬로 만들고, 의도한 페이지에서만 자동 적용되는지 확인하시기 바랍니다.",
+        "en": "Check skills trigger only on intended pages."
+      },
+      "highlights": {
+        "ko": [
+          "저장해 둔 스킬을 웹페이지와 작업에 맞게 자동 적용",
+          "참고 파일을 지침과 함께 추가"
+        ],
+        "en": [
+          "auto-apply saved skills"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "a89af57cf2dd",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "section": "newsroom",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "SynthID Detector, C2PA 확인 추가…Verify AI API 정식 출시",
+        "en": "SynthID Detector adds C2PA checks; Verify AI API goes GA"
+      },
+      "summary": {
+        "ko": "SynthID Detector가 업로드한 이미지·영상·오디오에서 Google의 눈에 보이지 않는 워터마크(SynthID)와 C2PA 콘텐츠 자격 증명을 함께 확인합니다. OpenAI, NVIDIA, Kakao, Apple에 새 파트너 HeyGen이 더해졌습니다. Google Cloud는 이미지용 Verify AI API도 정식 출시했습니다.",
+        "en": "SynthID Detector now checks images, video and audio for SynthID watermarks and C2PA Credentials; HeyGen joins as a partner, and Google Cloud's Verify AI API is GA for images."
+      },
+      "takeaway": {
+        "ko": "AI 생성물 검증에 쓰려면 지원 형식과 파트너 범위를 먼저 확인하시기 바랍니다.",
+        "en": "Check supported formats and partner coverage first."
+      },
+      "highlights": {
+        "ko": [
+          "C2PA 콘텐츠 자격 증명을 함께 확인",
+          "이미지용 Verify AI API도 정식 출시"
+        ],
+        "en": [
+          "SynthID watermarks and C2PA Credentials"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 477
+      }
+    },
+    {
+      "id": "6ea6e0d3bff1",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "publishedAt": "2026-12-10T16:39:55.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Instinct, AI 에이전트를 Google 메시지에 RCS로 제공",
+        "en": "Instinct brings its AI agent to Google Messages via RCS"
+      },
+      "summary": {
+        "ko": "기업 가치 100억 달러로 평가받는 AI 스타트업 Instinct가 AI 에이전트를 Google 메시지 앱에 들여오며 RCS를 지원합니다. RCS는 SMS를 대체하는 최신 문자 규격입니다. 메타의 300달러 Muse 기반 기기 등 경쟁자가 늘었지만, 소비자가 익숙한 문자 형식으로 AI를 쓰길 바란다는 데 승부를 걸고 있습니다.",
+        "en": "Instinct, an AI startup valued at $10 billion, is bringing its agent to Google Messages with RCS support, betting consumers want AI in a familiar texting format despite rivals."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "기업 가치 100억 달러",
+          "SMS를 대체하는 최신 문자 규격"
+        ],
+        "en": [
+          "valued at $10 billion"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 553
+      }
+    },
+    {
+      "id": "2e6add7d4ed5",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218317",
+      "publishedAt": "2026-12-11T04:35:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "엔비디아, 지연된 분기보고서 제출…젠슨 황 기본급 1달러로",
+        "en": "Nvidia files delayed quarterly report; Jensen Huang's base pay cut to $1"
+      },
+      "summary": {
+        "ko": "엔비디아가 내부 회계 통제 문제로 미뤘던 분기보고서를 연장 기한 마지막 날 SEC에 제출했습니다. 이해충돌 의혹 조사에서 사적 이해관계 신고와 내부 제보 전달 체계의 허점이 드러났고, 복귀한 젠슨 황 CEO의 기본급은 1달러로 낮췄습니다. 제출 후 시간외 거래에서 주가는 한때 3% 올랐습니다.",
+        "en": "Nvidia filed its delayed quarterly report on the last extended day after control gaps in conflict-of-interest reporting surfaced; Jensen Huang's base salary was cut to $1."
+      },
+      "takeaway": {
+        "ko": "이해관계 신고와 내부 제보가 회계 담당자에게 닿는지 점검 항목으로 삼을 만합니다.",
+        "en": "Audit whether conflict and whistleblower reports reach finance."
+      },
+      "highlights": {
+        "ko": [
+          "연장 기한 마지막 날 SEC에 제출",
+          "기본급은 1달러로 낮췄습니다"
+        ],
+        "en": [
+          "base salary was cut to $1"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 553
+      }
+    },
+    {
+      "id": "9567689201fd",
+      "source": "Anthropic Research",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Anthropic, 멀티 에이전트 집단 실패를 정치경제학으로 분석",
+        "en": "Anthropic examines multi-agent governance through political economy"
+      },
+      "summary": {
+        "ko": "Anthropic이 AI 에이전트 수 개에서 수천 개가 팀으로 일하는 내부 시스템에서 나타난 집단적 실패를 정치경제학 틀로 분석했습니다. 각자 합리적으로 행동해도 집단에는 나쁜 결과가 나올 수 있다는 고전적 개념을 바탕으로, 다섯 가지 유형 중 네 가지를 내부에서 관찰했다고 밝혔습니다.",
+        "en": "Anthropic analyzes collective failures in its internal multi-agent systems through political economy, describing five classic failure types, four of which it has observed."
+      },
+      "takeaway": {
+        "ko": "멀티 에이전트 도입 시 개별 성능뿐 아니라 집단 차원의 실패 유형도 모니터링하시기 바랍니다.",
+        "en": "Monitor group-level failures, not just single-agent quality."
+      },
+      "highlights": {
+        "ko": [
+          "다섯 가지 유형 중 네 가지를 내부에서 관찰"
+        ],
+        "en": [
+          "four of which it has observed"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "35717aeeb710",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "publishedAt": "2026-12-10T20:12:17.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "Databox, AgentCore Memory로 Genie에 개인화 장기 기억 구현",
+        "en": "How Databox gave Genie personalized memory with AgentCore Memory"
+      },
+      "summary": {
+        "ko": "Databox가 AI 분석가 Genie에 Amazon Bedrock AgentCore Memory로 장기 기억을 붙여 사용자별 맥락을 대화마다 이어가게 했습니다. Databox는 130개 이상 데이터 소스를 연결하며 2만 개 이상 팀이 쓰는 플랫폼입니다. Genie는 자연어 질문에 몇 초 안에 답합니다.",
+        "en": "Databox used Amazon Bedrock AgentCore Memory to give its AI analyst Genie long-term memory, carrying each user's context across conversations on a platform with 20,000+ teams."
+      },
+      "takeaway": {
+        "ko": "사용자별 기억을 저장하기 전에 보관 범위와 삭제 정책부터 정하시기 바랍니다.",
+        "en": "Define memory retention and deletion rules first."
+      },
+      "highlights": {
+        "ko": [
+          "사용자별 맥락을 대화마다 이어가게",
+          "130개 이상 데이터 소스"
+        ],
+        "en": [
+          "long-term memory"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 555
+      }
+    },
+    {
+      "id": "af1207ad2425",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-10T19:11:01.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "AgentCore, 에이전트 실패 유형을 지속 추적하는 인사이트 제공",
+        "en": "Amazon Bedrock AgentCore adds continuous insights to track agent failures"
+      },
+      "summary": {
+        "ko": "Amazon Bedrock AgentCore가 운영 중인 AI 에이전트의 실패 유형을 지속적으로 추적하는 기능을 제공합니다. 기존 배치 방식은 묶음마다 따로 분석해 같은 문제를 시간에 따라 보기 어려웠습니다. 프롬프트·도구·모델 변경 뒤 특정 실패가 늘었는지, 새 실패가 생겼는지 확인할 수 있습니다.",
+        "en": "AgentCore adds continuous insights so teams can track agent failure types over time and see whether prompt, tool or model changes made failures more or less frequent."
+      },
+      "takeaway": {
+        "ko": "변경 배포 전후로 실패 유형 빈도를 비교하는 운영 지표로 삼을 만합니다.",
+        "en": "Compare failure-type rates before and after each change."
+      },
+      "highlights": {
+        "ko": [
+          "실패 유형을 지속적으로 추적",
+          "새 실패가 생겼는지 확인"
+        ],
+        "en": [
+          "track agent failure types over time"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 555
+      }
+    },
+    {
+      "id": "d8bd4a38adbe",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.11463",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "CausalViT, 수백만 토큰을 일정 메모리로 처리하는 비전 인코더",
+        "en": "CausalViT: a native causal vision encoder at million-token scale"
+      },
+      "summary": {
+        "ko": "CausalViT는 수백만 개 시각 토큰을 일정한 기억 용량으로 처리하는 인과적 비전 인코더입니다. 프레임 안은 양방향, 프레임 사이는 엄격한 시간 순서를 지키는 3:1 하이브리드 구조로, 고정 크기 상태로 장기 맥락을 전달하는 KDA와 최근 구간을 직접 참조하는 MoTA를 결합했습니다.",
+        "en": "CausalViT is a causal vision encoder scaling to millions of visual tokens with constant memory, using a 3:1 hybrid of intra-frame bidirectional and cross-frame causal attention."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "upvotes": 153
+      },
+      "highlights": {
+        "ko": [
+          "수백만 개 시각 토큰을 일정한 기억 용량으로 처리",
+          "3:1 하이브리드 구조"
+        ],
+        "en": [
+          "millions of visual tokens with constant memory"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 555
+      }
+    },
+    {
+      "id": "5eea0b719296",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.15097",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "section": "playbook",
+      "region": "CN",
+      "title": {
+        "ko": "WeMM-Embedding-Omni, 모든 형태 데이터를 아우르는 임베딩 모델군",
+        "en": "WeMM-Embedding-Omni: a universal omnimodal embedding family"
+      },
+      "summary": {
+        "ko": "WeMM-Embedding-Omni는 텍스트, 이미지, 문서, 오디오, 영상과 이들이 섞인 입력을 하나의 벡터 공간으로 옮기는 옴니모달 임베딩 모델군입니다. 크기는 0.9B에서 35B-A3B까지 있고 출력 차원을 조절할 수 있습니다. 대규모 정렬과 다중 교사 증류를 거쳐 학습했습니다.",
+        "en": "WeMM-Embedding-Omni is an embedding model family from 0.9B to 35B-A3B handling text, images, documents, audio and video, with flexible output dimensions."
+      },
+      "takeaway": {
+        "ko": "사내 문서·영상 통합 검색에 쓰려면 모델 크기별 성능을 자체 데이터로 비교하시기 바랍니다.",
+        "en": "Benchmark model sizes on your own data."
+      },
+      "metrics": {
+        "upvotes": 51
+      },
+      "highlights": {
+        "ko": [
+          "0.9B에서 35B-A3B까지",
+          "출력 차원을 조절할 수 있습니다"
+        ],
+        "en": [
+          "0.9B to 35B-A3B"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 555
+      }
+    },
+    {
+      "id": "236739edbdc6",
+      "source": "조세금융신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9McnVSMFFkYTM1d05CWXpFaHRNNUJkRmJGT0piUU05VEd3NENTZXZrYUloZ241Z3BYM2FWR2wzOWFGbWVkTmxXZG5SanlYTk5Tb3B4STdtYjBaZEFqbTZWRlNHaw?oc=5",
+      "publishedAt": "2026-12-10T10:40:32.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "국세청, AI와 대화로 세금신고…2027년부터 시스템 구축",
+        "en": "Korea's tax service plans conversational AI e-filing agent from 2027"
+      },
+      "summary": {
+        "ko": "국세청이 2027년부터 납세자가 AI와 대화만으로 세금 신고를 마치는 'AI 전자신고 에이전트'를 구축합니다. 과세 상황을 알려주면 신고서 작성과 세액 계산까지 해 줍니다. 세무조사에는 뉴스·블로그 같은 비정형 정보까지 분석하는 시스템을, 세무공무원에게는 AI 비서를 도입할 계획입니다.",
+        "en": "The National Tax Service will build an AI e-filing agent that drafts returns and computes tax via conversation, plus AI for audits using unstructured data and an AI assistant for officials."
+      },
+      "takeaway": {
+        "ko": "세법 검토와 초안 작성 보조는 기업 세무·재무팀에도 적용할 후보 업무입니다.",
+        "en": "Tax review and drafting aid suits finance teams too."
+      },
+      "highlights": {
+        "ko": [
+          "대화만으로 세금 신고를 마치는",
+          "신고서 작성과 세액 계산까지"
+        ],
+        "en": [
+          "drafts returns and computes tax"
+        ]
+      },
+      "industry": "finance",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://www.tfmedia.co.kr/news/article.html?no=209650"
+      }
+    },
+    {
+      "id": "3521a5b1f5c9",
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ0ZZVHcza2NfN1dtSFNZV3VBOUR6RzNSbEgxb1cwV2V4LXBZUDhLaTlPQTJNMlAybkQxcEVOSjJIMlBIOUhZT0NrTDg4VUhEZnZWdUllekRJeldDSzVsZk1zZjRMMTB5cGNmV1FnanF2dEE4SS1JZWs0RmdPM1J1VHFMSzhwYmo2Y1REa1FOZzJCSG51VnRacGxONF9tWkl5bVF4ZDEyd2MxWDJTa1dPRTlYaks4QjFMX3l2NVdVTURfRTg3R3oyUV9ybFk?oc=5",
+      "publishedAt": "2026-12-09T18:56:54.000Z",
+      "section": "ax",
+      "region": "US",
+      "title": {
+        "ko": "Bank of America, AI로 고객 경험·직원 효율 개선",
+        "en": "Bank of America uses AI to improve client experience and workforce efficiency"
+      },
+      "summary": {
+        "ko": "Forbes가 Bank of America의 AI 활용을 다룬 기사로, 고객 경험 개선과 직원 업무 효율 향상이 주제입니다. 현재 확인된 내용은 제목뿐이어서 구체적인 수치나 도입 방식은 확인되지 않았습니다.",
+        "en": "A Forbes piece on Bank of America using AI for client experience and workforce efficiency. Only the headline was available, so details and figures are unconfirmed."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "industry": "finance",
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 88,
+        "reason": "publisher-http-403"
+      }
+    },
+    {
+      "id": "79cd2d416a8a",
+      "source": "충청투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tT2NNc254Z1M1SEJOVGdab3M2YXdUczZOaXQ4YTNWNGRNaUp2UHhNaXlGRDZ2LWhTVVpSX0p5Q3BMeFpSSldGZmFONjZOVlpPMGRrYnY5d254M3JEem0ta3ZnZ2l1V215SjRQUWhn?oc=5",
+      "publishedAt": "2026-12-10T10:30:00.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "충북연구원 \"중기 제조AI 전환, 기업 수준별 단계 지원 필요\"",
+        "en": "Chungbuk Institute: SME manufacturing AI needs stage-based support"
+      },
+      "summary": {
+        "ko": "충북연구원이 중소기업의 제조 AI 전환(M.AX)을 기업 수준별로 단계 지원해야 한다고 제안했습니다. 제약 요인으로 AI 인력·데이터 역량 부족, 초기 투자 부담, 준비 수준 격차, 수요·공급기업 정보 비대칭, 실증 인프라 한계를 꼽았습니다. 기초 진단에서 기본형 AI 솔루션, PoC로 이어지는 체계를 제시합니다.",
+        "en": "Chungbuk Institute urges stage-based M.AX support for SMEs, citing talent and data gaps, upfront costs, readiness gaps, information asymmetry and limited testing infrastructure."
+      },
+      "takeaway": {
+        "ko": "협력사 AI 전환을 지원한다면 기초 진단으로 준비 수준부터 나누는 방식을 참고할 만합니다.",
+        "en": "Segment partners by readiness before supporting AI."
+      },
+      "highlights": {
+        "ko": [
+          "기업 수준별로 단계 지원",
+          "초기 투자 부담"
+        ],
+        "en": [
+          "stage-based M.AX support"
+        ]
+      },
+      "related": [
+        {
+          "source": "경남신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BYkloUi1sRlAwd1Y4dmNoVHJQb2Q3c2I4RmJyeGx0dnNhVW9jclc2XzE3OHRFMHJqdzVFckdvNWZXLXdoQ1laaEc3VTYxRzRpMFBxNFM2aDdCLUNtYmo5cFpyRU5QUHp0Y1VZ?oc=5"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241951"
+      }
+    },
+    {
+      "id": "bca476fd3463",
+      "source": "GitHub",
+      "url": "https://github.com/Niko1221/Strata",
+      "publishedAt": "2026-09-24T16:40:20.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Strata, 내 컴퓨터에서 AI를 돌리는 무료 오픈소스 도구",
+        "en": "Strata: free open-source tool to run AI locally"
+      },
+      "summary": {
+        "ko": "Strata는 계정 없이 내 컴퓨터에서 AI를 직접 돌려 대화, 코딩, 이미지 작업을 하는 무료 오픈소스 도구입니다. 모델 팩을 12GiB, 24GiB 그래픽카드 용량에 맞춰 11.49GB·22.64GB 등으로 제공하며, 데스크톱이나 코딩 도구와 연결해 쓸 수 있습니다.",
+        "en": "Strata is a free open-source app that runs AI locally for chat, coding and image work without an account, with model packs sized for 12 GiB and 24 GiB GPUs."
+      },
+      "takeaway": {
+        "ko": "외부 전송이 어려운 업무라면 보유 GPU 메모리에 맞는 팩으로 성능을 시험하시기 바랍니다.",
+        "en": "Test the pack that fits your GPU memory."
+      },
+      "metrics": {
+        "stars": 59702,
+        "forks": 6895,
+        "language": "C++",
+        "starsGained": 8593,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "계정 없이 내 컴퓨터에서 AI를 직접 돌려",
+          "12GiB, 24GiB 그래픽카드 용량에 맞춰"
+        ],
+        "en": [
+          "runs AI locally"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "c289dc3d991e",
+      "source": "GitHub",
+      "url": "https://github.com/ruvnet/ruflo",
+      "publishedAt": "2025-06-02T21:24:20.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "ruflo, Claude Code·Codex용 에이전트 메타 하네스",
+        "en": "ruflo: an agent meta-harness for Claude Code and Codex"
+      },
+      "summary": {
+        "ko": "ruflo는 Claude Code와 Codex 같은 코딩 에이전트 위에 얹는 메타 하네스로, 에이전트·훅·메모리·MCP 서버를 프로젝트에 추가합니다. 프로젝트 폴더에서 npx ruflo@latest init을 실행한 뒤 Claude Code를 열고, 여러 에이전트 무리(swarm)에 저장소 검토나 테스트 작성을 맡길 수 있습니다.",
+        "en": "ruflo is a meta-harness that adds agents, hooks, memory and an MCP server to a project for Claude Code and Codex; one init command sets it up, and swarms can review repos and write tests."
+      },
+      "takeaway": {
+        "ko": "도입 전 샌드박스 저장소에서 에이전트가 바꾸는 파일 범위를 확인하시기 바랍니다.",
+        "en": "Check what files agents change in a sandbox repo."
+      },
+      "metrics": {
+        "stars": 84028,
+        "forks": 9901,
+        "language": "TypeScript",
+        "starsGained": 1268,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "npx ruflo@latest init을 실행",
+          "저장소 검토나 테스트 작성을 맡길 수 있습니다"
+        ],
+        "en": [
+          "one init command sets it up"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "48e2323d9000",
+      "source": "GitHub",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "publishedAt": "2025-06-06T12:55:02.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Decepticon, 자율 모의해킹 AI 에이전트",
+        "en": "Decepticon: an autonomous red-team AI agent"
+      },
+      "summary": {
+        "ko": "Decepticon은 모의 해킹(레드팀)을 자율적으로 수행하는 AI 에이전트 오픈소스입니다. 터미널, 브라우저, Ghidra, BloodHound를 한곳에 묶은 웹 작업공간을 무료 자체 호스팅 Docker 이미지로 공개했고, 에이전트가 도구를 쓰는 모습을 실시간으로 볼 수 있습니다. 프로젝트는 Rust 이식과 데스크톱 앱을 준비 중입니다.",
+        "en": "Decepticon is an open-source autonomous red-team agent; its web workspace combining terminal, browser, Ghidra and BloodHound is now a free self-hosted Docker image, with a Rust port underway."
+      },
+      "takeaway": {
+        "ko": "허가된 환경에서만 쓰도록, 격리된 테스트망에서 먼저 검증하시기 바랍니다.",
+        "en": "Validate only in an isolated, authorized test network."
+      },
+      "metrics": {
+        "stars": 10567,
+        "forks": 1951,
+        "language": "Python",
+        "starsGained": 2642,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "무료 자체 호스팅 Docker 이미지로 공개",
+          "실시간으로 볼 수 있습니다"
+        ],
+        "en": [
+          "free self-hosted Docker image"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "c6cff8c03e48",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=38757&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-10T18:55:18.000Z",
+      "section": "pulse",
+      "region": "US",
+      "title": {
+        "ko": "Anthropic, Claude 아티팩트 앱스토어 'Explore' 발표",
+        "en": "Anthropic launches Explore, an app store for Claude artifacts"
+      },
+      "summary": {
+        "ko": "Anthropic이 동료가 공유한 Claude 아티팩트를 찾아 쓰거나 수정할 수 있는 Explore를 베타로 내놓았습니다. 'Make your own'으로 비공개 사본을 만들고 변경 내용을 설명하면 코딩 없이 고칠 수 있습니다. Team은 기본 활성화, Enterprise는 기본 비활성화이며 공개 페이지는 EU와 영국에서 쓸 수 없습니다.",
+        "en": "Anthropic's Explore beta lets teams find, use and remix shared Claude artifacts. Team is on by default, Enterprise off by default; the public page is unavailable in the EU and UK."
+      },
+      "takeaway": {
+        "ko": "Enterprise는 기본으로 꺼져 있으니 관리자 설정과 공유 범위 권한부터 확인하시기 바랍니다.",
+        "en": "Enterprise is off by default; check admin settings."
+      },
+      "highlights": {
+        "ko": [
+          "Enterprise는 기본 비활성화",
+          "코딩 없이 고칠 수 있습니다"
+        ],
+        "en": [
+          "Enterprise off by default"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 323
+      }
+    },
+    {
+      "id": "e897b2fe5fe7",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=38756&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-10T18:52:18.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Claude와 러버덕 디버깅으로 7달러에 Google WiFi 6대 되살리기",
+        "en": "Reviving six Google WiFi units for $7 with Claude rubber-duck debugging"
+      },
+      "summary": {
+        "ko": "Google WiFi AC-1304 6대에 OpenWrt를 설치하다 5대가 재부팅 루프에 빠졌으나, 저가 디버그 케이블과 공장 펌웨어 복구로 되살렸습니다. 원인은 서명 차단이 아니라 자동 업데이트된 펌웨어의 flashrom 누락이었고, USB 부팅 설정 스크립트는 실패하고도 성공 메시지를 출력했습니다.",
+        "en": "Installing OpenWrt on six Google WiFi units left five boot-looping; a cheap debug cable and factory recovery fixed them. The cause was missing flashrom, and the script printed success despite failing."
+      },
+      "takeaway": {
+        "ko": "스크립트의 성공 메시지만 믿지 말고 결과를 별도로 검증하는 절차를 두시기 바랍니다.",
+        "en": "Verify results independently of script success messages."
+      },
+      "highlights": {
+        "ko": [
+          "펌웨어의 flashrom 누락",
+          "실패하고도 성공 메시지를 출력"
+        ],
+        "en": [
+          "the script printed success despite failing"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 323
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "AlphaFold Kinome",
+      "desc": {
+        "ko": "세포 안 신호 전달 단백질인 키나제의 작동을 예측하는 DeepMind의 AI 모델입니다.",
+        "en": "A DeepMind AI model that predicts how kinases, signaling proteins in cells, work."
+      }
+    },
+    {
+      "term": "C2PA",
+      "desc": {
+        "ko": "사진·영상이 어떻게 만들어졌는지 출처 정보를 파일에 남기는 국제 표준입니다.",
+        "en": "An industry standard that attaches provenance information about how media was made."
+      }
+    },
+    {
+      "term": "RCS",
+      "desc": {
+        "ko": "사진과 읽음 표시 등을 지원하는, 문자메시지(SMS)를 대체하는 새 메시지 규격입니다.",
+        "en": "A modern messaging standard replacing SMS, supporting rich media and read receipts."
+      }
+    },
+    {
+      "term": "메타 하네스",
+      "desc": {
+        "ko": "코딩 에이전트를 감싸 여러 에이전트와 도구를 묶어 관리하는 상위 틀입니다.",
+        "en": "A wrapper layer that coordinates multiple agents and tools around coding agents."
+      }
+    },
+    {
+      "term": "MCP",
+      "desc": {
+        "ko": "AI가 외부 도구와 데이터에 연결되는 방식을 정한 공통 규칙입니다.",
+        "en": "A common protocol for connecting AI to external tools and data."
+      }
+    },
+    {
+      "term": "임베딩",
+      "desc": {
+        "ko": "글·그림·소리를 컴퓨터가 비교할 수 있는 숫자 묶음으로 바꾼 것입니다.",
+        "en": "Converting text, images or audio into numbers a computer can compare."
+      }
+    },
+    {
+      "term": "비전 인코더",
+      "desc": {
+        "ko": "이미지나 영상을 AI가 이해할 수 있는 숫자 표현으로 바꾸는 부분입니다.",
+        "en": "The part of an AI model that turns images or video into numeric representations."
+      }
+    },
+    {
+      "term": "아티팩트",
+      "desc": {
+        "ko": "Claude가 대화 중 만들어 주는 문서·앱 같은 독립 결과물입니다.",
+        "en": "A standalone output, like a document or app, that Claude creates in chat."
+      }
+    },
+    {
+      "term": "OpenWrt",
+      "desc": {
+        "ko": "공유기에 설치해 쓰는 오픈소스 운영체제입니다.",
+        "en": "An open-source operating system installed on routers."
+      }
+    },
+    {
+      "term": "M.AX",
+      "desc": {
+        "ko": "제조 현장의 공정·제품·공급망에 AI를 적용하는 제조 AI 전환입니다.",
+        "en": "Manufacturing AI transformation, applying AI to processes, products and supply chains."
+      }
+    },
+    {
+      "term": "레드팀",
+      "desc": {
+        "ko": "공격자 입장에서 시스템의 보안 허점을 찾는 모의 해킹 팀입니다.",
+        "en": "A team that simulates attackers to find security weaknesses."
+      }
+    },
+    {
+      "term": "AgentCore Memory",
+      "desc": {
+        "ko": "AWS에서 AI 에이전트가 이전 대화 내용을 기억하게 해 주는 기능입니다.",
+        "en": "An AWS feature that lets AI agents remember earlier interactions."
+      }
+    }
+  ]
+}
