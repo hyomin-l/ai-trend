@@ -111,3 +111,52 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+      # Pages can report a successful deploy and still not serve part of it (2026-12-14: the HTML loaded but two of its
+      # CSS chunks did not, so phones saw an unstyled page for an hour; redeploying the same artifact fixed it).
+      # So after deploying, fetch the home page and every /_next/static asset it links, plus latest.json; if any is not
+      # 200 after a few tries, deploy once more, and fail the run if it is still broken.
+      - name: Write site check
+        run: |
+          cat > "$RUNNER_TEMP/check-site.sh" <<'SH'
+          #!/usr/bin/env bash
+          set -uo pipefail
+          base="${1%/}/"
+          origin=$(printf '%s' "$base" | grep -oE '^https?://[^/]+')
+          get() { curl -sS -o "$2" -w '%{http_code}' --max-time 30 -H 'Cache-Control: no-cache' "$1" || echo 000; }
+          check() {
+            local code assets fail=0 a u
+            code=$(get "$base" "$RUNNER_TEMP/home.html")
+            [ "$code" = 200 ] || { echo "::warning::$code $base"; return 1; }
+            assets=$(grep -oE '(href|src)="[^"]*/_next/static/[^"]+\.(css|js)"' "$RUNNER_TEMP/home.html" | sed -E 's/^(href|src)="//; s/"$//' | sort -u)
+            [ -n "$assets" ] || { echo "::warning::no /_next/static assets linked from $base"; return 1; }
+            for a in $assets "${base}latest.json"; do
+              case "$a" in http*) u="$a" ;; /*) u="$origin$a" ;; *) u="$base$a" ;; esac
+              code=$(get "$u" /dev/null)
+              [ "$code" = 200 ] || { echo "::warning::$code $u"; fail=1; }
+            done
+            [ "$fail" = 0 ] && echo "OK: $base and $(printf '%s\n' $assets | wc -l) assets + latest.json"
+            return "$fail"
+          }
+          for wait in 15 30 45 60; do
+            sleep "$wait"
+            check && exit 0
+          done
+          exit 1
+          SH
+          chmod +x "$RUNNER_TEMP/check-site.sh"
+      - name: Check site
+        id: check
+        continue-on-error: true
+        env:
+          PAGE_URL: ${{ steps.deploy.outputs.page_url }}
+        run: '"$RUNNER_TEMP/check-site.sh" "$PAGE_URL"'
+      - name: Deploy again
+        id: redeploy
+        if: steps.check.outcome == 'failure'
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - name: Check site after redeploy
+        if: steps.check.outcome == 'failure'
+        env:
+          PAGE_URL: ${{ steps.redeploy.outputs.page_url || steps.deploy.outputs.page_url }}
+        run: '"$RUNNER_TEMP/check-site.sh" "$PAGE_URL"'
