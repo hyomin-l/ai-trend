@@ -1,0 +1,822 @@
+{
+  "date": "2026-12-14",
+  "issue": 43,
+  "generatedAt": "2026-12-13T20:55:49.516Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [],
+  "stats": {
+    "collected": 110,
+    "published": 20
+  },
+  "front": [
+    "a0beaac744c1",
+    "e9e709dd7903",
+    "fe719f128d76"
+  ],
+  "items": [
+    {
+      "id": "a0beaac744c1",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "OpenAI, 새 주력 모델 GPT‑6.3 Astra 공개",
+        "en": "OpenAI introduces flagship model GPT‑6.3 Astra"
+      },
+      "summary": {
+        "ko": "OpenAI가 코딩·시각 디자인·전문 업무에서 최고 성능을 내세운 새 주력 모델 GPT‑6.3 Astra를 공개했습니다. Terminal-Bench 4.1에서 Gemini 4 Neon과 Claude Fable 5.2보다 높은 점수를 받았고, 작업당 비용은 Fable의 10분의 1이라고 밝혔습니다. 다만 자사 발표 수치이므로 실제 업무로 직접 검증해야 합니다.",
+        "en": "OpenAI launched GPT‑6.3 Astra, claiming top scores in coding and professional work. On Terminal-Bench 4.1 it beats Gemini 4 Neon and Claude Fable 5.2 at one-tenth of Fable's cost per task."
+      },
+      "takeaway": {
+        "ko": "벤치마크 우위와 비용 주장은 자사 발표이므로 우리 업무 과제로 비용 대비 성능을 먼저 검증해야 합니다.",
+        "en": "Vendor-reported benchmarks and cost claims need testing on your own tasks."
+      },
+      "highlights": {
+        "ko": [
+          "작업당 비용은 Fable의 10분의 1",
+          "Terminal-Bench 4.1에서 Gemini 4 Neon과 Claude Fable 5.2보다 높은 점수"
+        ],
+        "en": [
+          "one-tenth of Fable's cost per task"
+        ]
+      },
+      "related": [
+        {
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218392"
+        },
+        {
+          "source": "Latent Space",
+          "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "e9e709dd7903",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Mozilla, GPT-6 Cyber로 Firefox 버그 146건 발견",
+        "en": "Mozilla finds 146 Firefox bugs with GPT-6 Cyber"
+      },
+      "summary": {
+        "ko": "Mozilla가 GPT‑6 Cyber로 Firefox 코드를 약 3주간 점검해 버그 146건을 찾았고, 이 중 17건은 심각도가 높았습니다. 코드를 살피고 퍼징 도구로 취약점을 시험해 재현 테스트와 수정안까지 만드는 에이전트 작업 흐름을 구성했으며, 확인된 결과는 엔지니어 검토를 거칩니다.",
+        "en": "Mozilla used GPT‑6 Cyber for about three weeks and found 146 Firefox bugs, 17 high-severity. An agentic workflow with fuzzing tools produced reproducible test cases and suggested fixes, reviewed by engineers."
+      },
+      "takeaway": {
+        "ko": "AI 탐지 결과를 퍼징으로 재현·검증한 뒤 엔지니어가 검토하는 구조를 자사 보안 점검에 적용해 볼 만합니다.",
+        "en": "Pair AI findings with fuzzing reproduction and human review in security audits."
+      },
+      "highlights": {
+        "ko": [
+          "버그 146건을 찾았고, 이 중 17건은 심각도가 높았습니다",
+          "확인된 결과는 엔지니어 검토를 거칩니다"
+        ],
+        "en": [
+          "146 Firefox bugs, 17 high-severity"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 549
+      }
+    },
+    {
+      "id": "fe719f128d76",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
+      "publishedAt": "2026-12-13T18:15:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "뉴섬 주지사, 퇴임 앞두고 AI 규제 강화…AI 해고 신고 의무화",
+        "en": "Newsom tightens AI rules: limits on self-improvement, layoff reporting"
+      },
+      "summary": {
+        "ko": "캘리포니아 개빈 뉴섬 주지사가 올해 다섯 번째 AI 행정명령에 서명했습니다. 재귀적 자기개선(AI가 스스로 더 강한 모델을 만드는 일)을 제한하고 위험한 모델을 긴급 중단하는 제도를 준비하며, 내년부터 AI로 인한 대규모 해고 신고도 의무화합니다. 주정부 암호화 체계 교체도 지시했습니다.",
+        "en": "California Gov. Newsom signed his fifth AI executive order this year, aiming to limit recursive self-improvement, enable emergency shutdown of risky models, and require reporting of AI-driven mass layoffs from next year."
+      },
+      "takeaway": {
+        "ko": "내년부터 AI로 인한 대규모 해고 신고가 의무화되므로 미국 사업장이 있다면 인력 조정 절차를 점검해야 합니다.",
+        "en": "Review US workforce-change procedures ahead of AI layoff reporting rules."
+      },
+      "highlights": {
+        "ko": [
+          "내년부터 AI로 인한 대규모 해고 신고도 의무화합니다",
+          "위험한 모델을 긴급 중단하는 제도"
+        ],
+        "en": [
+          "require reporting of AI-driven mass layoffs"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "009ee34a540f",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Claude 사용자의 가장 큰 요청은 AI 안전",
+        "en": "Claude users' biggest request is AI safety"
+      },
+      "summary": {
+        "ko": "Anthropic이 Claude와 Claude Code 사용자 490,074명에게 AI가 삶에 미친 영향과 회사에 바라는 점을 물은 조사 결과를 공개했습니다. 사용자의 가장 큰 요청은 AI 안전이었습니다. 다만 응답자가 Anthropic 플랫폼 사용자뿐이라 일반 인구를 대표하지는 않습니다.",
+        "en": "Anthropic published a survey of 490,074 Claude and Claude Code users; AI safety was the top request. Results come only from its own users and aren't representative of the general population."
+      },
+      "takeaway": {
+        "ko": "응답자가 자사 사용자에 한정돼 있어 일반 직원이나 고객의 인식으로 확대 해석하지 않는 편이 안전합니다.",
+        "en": "Don't generalize these user-only results to your wider workforce or customers."
+      },
+      "highlights": {
+        "ko": [
+          "사용자의 가장 큰 요청은 AI 안전",
+          "일반 인구를 대표하지는 않습니다"
+        ],
+        "en": [
+          "AI safety was the top request"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 549
+      }
+    },
+    {
+      "id": "4763bfe7d1fa",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "publishedAt": "2026-12-11T16:12:47.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Amazon Bedrock에 Claude Managed Agents 프리뷰 등장",
+        "en": "Claude Managed Agents arrive on Amazon Bedrock in preview"
+      },
+      "summary": {
+        "ko": "AWS가 Amazon Bedrock에서 Claude Managed Agents 프리뷰를 내놨습니다. 장시간 자율 실행 에이전트에 필요한 실행 루프, 샌드박스(격리 실행 환경), 세션 상태 관리를 AWS가 관리형 서비스로 제공하고, 도구는 사용자가 통제하는 환경에서 실행됩니다. 프리뷰라 보안·데이터 처리 조건은 도입 전 확인이 필요합니다.",
+        "en": "AWS previewed Claude Managed Agents on Amazon Bedrock, providing the agent loop, sandboxing and session state as a managed service, with tools running in an environment you control."
+      },
+      "takeaway": {
+        "ko": "에이전트 실행 인프라를 직접 만들지 않아도 되는지, 프리뷰 단계의 데이터 처리 조건이 사내 기준에 맞는지 확인해야 합니다.",
+        "en": "Check whether preview data handling meets internal policy before adopting."
+      },
+      "highlights": {
+        "ko": [
+          "AWS가 관리형 서비스로 제공",
+          "도구는 사용자가 통제하는 환경에서 실행됩니다"
+        ],
+        "en": [
+          "managed service",
+          "tools running in an environment you control"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 549
+      }
+    },
+    {
+      "id": "51f2b3cffcab",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "에이전트 군집은 언제 대화해야 도움이 될까",
+        "en": "When does it help to let an agent swarm talk?"
+      },
+      "summary": {
+        "ko": "작은 에이전트들이 협업하도록 직접 학습시키는 시리즈의 2편입니다. 1편에서는 에이전트 네 개가 숫자를 하나씩 받아 정렬된 목록을 만들도록 소통을 익혔지만, 한 에이전트가 전체를 볼 수 없어 단독 기준선이 없었습니다. 이번에는 군집이 대화하는 것이 언제 이득인지 비교합니다.",
+        "en": "Part 2 of a series on training small agents to collaborate locally and cheaply. Part 1 lacked a single-agent baseline, so this part examines when letting a swarm communicate actually helps."
+      },
+      "takeaway": {
+        "ko": "멀티 에이전트 도입 전에 단일 에이전트 기준선과 비교해 협업 이득이 있는지 먼저 확인해야 합니다.",
+        "en": "Compare against a single-agent baseline before adopting multi-agent setups."
+      },
+      "highlights": {
+        "ko": [
+          "군집이 대화하는 것이 언제 이득인지 비교합니다"
+        ],
+        "en": [
+          "when letting a swarm communicate actually helps"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "40cc0fe7c002",
+      "source": "NN/g",
+      "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "publishedAt": "2026-12-11T18:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "UX 업무를 위한 AI 핵심 역량 6가지",
+        "en": "Six core AI proficiencies for UX work"
+      },
+      "summary": {
+        "ko": "Nielsen Norman Group이 UX 실무자가 AI에서 실질적 가치를 얻기 위해 갖출 6가지 핵심 역량을 정리했습니다. AI를 자주 쓴다고 잘 쓰는 것은 아니라는 점을 짚고, 하네스나 컨텍스트 엔지니어링 같은 용어를 쉬운 말로 풀어 일상 UX 업무에 적용해 설명합니다.",
+        "en": "NN/g outlines six core AI proficiencies for UX practitioners, noting frequent use doesn't mean skilled use, and explains terms like harnesses and context engineering in plain language."
+      },
+      "takeaway": {
+        "ko": "팀의 AI 활용 교육을 사용 빈도가 아닌 역량 기준으로 점검하는 틀로 쓸 수 있습니다.",
+        "en": "Use it to assess team AI skills by proficiency, not usage frequency."
+      },
+      "highlights": {
+        "ko": [
+          "AI를 자주 쓴다고 잘 쓰는 것은 아니라는 점"
+        ],
+        "en": [
+          "frequent use doesn't mean skilled use"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "7b9c5c8b7e80",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.17181",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "3D 코딩: 기초부터 표현·방법·벤치마크·응용까지 총정리",
+        "en": "3D Coding: foundations, methods, benchmarks and applications"
+      },
+      "summary": {
+        "ko": "최근 3D 생성 모델은 사실적인 결과물을 만들지만 편집·시뮬레이션·제조에 필요한 구조가 없습니다. 이 논문은 공간 콘텐츠를 실행 가능한 프로그램으로 표현하는 3D 코딩을 하나의 틀과 분류 체계로 정리합니다. 스케치와 파라메트릭 CAD 등 흩어진 연구를 묶고 평가 기준 부재를 짚었습니다.",
+        "en": "3D generative outputs lack editable structure. This survey unifies 3D coding, representing spatial content as executable programs, across sketches and parametric CAD, and notes the lack of shared evaluation standards."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "upvotes": 135
+      },
+      "highlights": {
+        "ko": [
+          "공간 콘텐츠를 실행 가능한 프로그램으로 표현하는 3D 코딩"
+        ],
+        "en": [
+          "representing spatial content as executable programs"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 549
+      }
+    },
+    {
+      "id": "35f90a924cb6",
+      "source": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ucDV4UnNlUWQxN3M4NFJ3LW1YUnVycnAwRkw3Yk5qUTM4QkJwSlhycDV6NU1HWER1QUtiWFp4enEyYzBFVUp0Y1NBdDlqWkVGRlFIRw?oc=5",
+      "publishedAt": "2026-12-13T20:00:00.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "중기부 산하 기관, 정책금융 신청·심사에 AI 도입 추진",
+        "en": "Korean SME agencies bring AI to policy finance applications and screening"
+      },
+      "summary": {
+        "ko": "중진공은 융자 신청서 8개 항목을 자동으로 채우는 서비스를 올해 도입해 1~11월 약 2만 곳이 이용했고, 내년에는 생성형 AI 사업계획서 초안 작성을 시작합니다. 기보는 내년 1월 업무지원 서비스 6종을 도입하며 고위험 AI는 CAIO 승인을 받고, 소진공은 대출 심사 지원 모델을 내년 상반기 시범 운영할 계획입니다.",
+        "en": "KOSME auto-fills 8 loan form fields (used by ~20,000 firms Jan–Nov) and will add generative AI plan drafting. KIBO adds six AI support services in January; SEMAS plans a loan-screening pilot."
+      },
+      "takeaway": {
+        "ko": "고위험 AI는 CAIO 승인을 거치는 기보의 구분 방식이 금융 심사 AI 거버넌스 설계에 참고가 됩니다.",
+        "en": "KIBO's CAIO approval for high-risk AI is a governance reference."
+      },
+      "highlights": {
+        "ko": [
+          "1~11월 약 2만 곳이 이용했고",
+          "고위험 AI는 CAIO 승인"
+        ],
+        "en": [
+          "used by ~20,000 firms Jan–Nov"
+        ]
+      },
+      "industry": "finance",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550,
+        "url": "https://www.etoday.co.kr/news/view/2659928"
+      }
+    },
+    {
+      "id": "800b5022ab91",
+      "source": "Tomorrow's Publisher",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON0VMdjJCNlgtN1E0Mkd6SDhJOUg3bjhTRExkekNrY1RfUUd1TGRTV2ZpWnc3RkhPaEdSV0xRbjNBN1c1N3hQNWFqVnNZLVZyRWFXRzQxc2NIclczcFoxNzQ0VkVFdUpZYmdLY3dsVzFYYTlBNUlwWnU5OEV0R3p5bTBGRnBPdGYyaEdIU0NHbU04ZnI4Z0gycUdxcXdmZ2llSDZNMFhNbG00Um12SmpEdEZUZ2gtR19CLTJSVFNyQzN0Q0lYS05MTXVOYw?oc=5",
+      "publishedAt": "2026-12-11T04:01:01.000Z",
+      "section": "ax",
+      "region": "US",
+      "title": {
+        "ko": "TEGNA, AI로 기사 아이템에 점수…시청자 반응 검증은 과제",
+        "en": "TEGNA scores story pitches with AI, but must test scores against viewers"
+      },
+      "summary": {
+        "ko": "미국 방송사 TEGNA가 AI로 기사 아이템 제안에 점수를 매기고 있으며, 이 점수를 실제 시청자 반응과 대조해 검증해야 하는 과제가 남아 있다는 내용입니다. 원문은 확인하지 못해 제목에서 확인되는 사실만 전합니다.",
+        "en": "Broadcaster TEGNA scores story pitches with AI and still needs to validate those scores against viewer behavior. Only the headline was available."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "점수를 실제 시청자 반응과 대조해 검증해야 하는 과제"
+        ],
+        "en": [
+          "validate those scores against viewer behavior"
+        ]
+      },
+      "industry": "media",
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 104,
+        "reason": "google-news-no-public-link"
+      }
+    },
+    {
+      "id": "26124ff4aaac",
+      "source": "GitHub",
+      "url": "https://github.com/hindsightai/hindsight",
+      "publishedAt": "2025-10-30T11:49:48.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "hindsight: 배우며 성장하는 에이전트 메모리 시스템",
+        "en": "hindsight: an agent memory system that learns over time"
+      },
+      "summary": {
+        "ko": "Hindsight는 대화 기록을 기억하는 데 그치지 않고 시간이 지날수록 학습하는 에이전트를 만들기 위한 메모리 시스템입니다. RAG나 지식 그래프의 한계를 줄이고 장기 기억 과제에서 최고 수준 성능을 낸다고 밝힙니다. Vectorize는 Hindsight AI로 회사명을 바꿨고 MIT 라이선스는 유지됩니다.",
+        "en": "Hindsight is a memory system for agents that learn, not just recall. It claims state-of-the-art long-term memory performance versus RAG and knowledge graphs. MIT licensed; Vectorize is now Hindsight AI."
+      },
+      "takeaway": {
+        "ko": "장기 기억 성능은 자체 주장이므로 사내 에이전트 과제로 RAG 대비 효과를 확인해야 합니다.",
+        "en": "Verify its long-term memory claims against your RAG baseline."
+      },
+      "metrics": {
+        "stars": 72523,
+        "forks": 9093,
+        "language": "Python",
+        "starsGained": 7402,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "시간이 지날수록 학습하는 에이전트",
+          "MIT 라이선스는 유지됩니다"
+        ],
+        "en": [
+          "agents that learn, not just recall"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "c4764ac37ccd",
+      "source": "GitHub",
+      "url": "https://github.com/mksglu/context-mode",
+      "publishedAt": "2026-02-23T05:56:28.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "context-mode: 코딩 에이전트의 컨텍스트 낭비를 줄이는 플러그인",
+        "en": "context-mode: plugin that keeps tool output out of agent context"
+      },
+      "summary": {
+        "ko": "context-mode는 11개 코딩 에이전트에서 쓰는 무료 로컬 플러그인으로, 도구 출력이 에이전트의 컨텍스트 윈도우(한 번에 읽을 수 있는 입력 범위)를 차지하지 않게 막습니다. 사용 데이터는 모두 내 컴퓨터에 남습니다. 대화 전체를 다루는 Gateway는 별도 유료 호스팅 서비스입니다.",
+        "en": "A free local plugin for 11 coding agents that keeps tool output out of the context window and keeps usage data on your machine. The separate Gateway is a paid hosted service."
+      },
+      "takeaway": {
+        "ko": "데이터가 로컬에만 남아 보안 부담이 적지만, 유료 Gateway와 무료 플러그인의 범위를 구분해 도입해야 합니다.",
+        "en": "Local-only data eases security; separate free plugin from paid Gateway."
+      },
+      "metrics": {
+        "stars": 38884,
+        "forks": 2771,
+        "language": "JavaScript",
+        "starsGained": 2655,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "11개 코딩 에이전트에서 쓰는 무료 로컬 플러그인",
+          "사용 데이터는 모두 내 컴퓨터에 남습니다"
+        ],
+        "en": [
+          "keeps usage data on your machine"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "2a1e3dadc980",
+      "source": "GitHub",
+      "url": "https://github.com/RinDig/icm-architect",
+      "publishedAt": "2026-07-18T14:11:04.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "icm-architect: 폴더 구조로 에이전트 업무를 설계하는 스킬",
+        "en": "icm-architect: agent skill that designs workflows as folder structures"
+      },
+      "summary": {
+        "ko": "icm-architect는 어떤 업무나 문제를 ICM 작업공간으로 설계하거나 기존 폴더·저장소를 ICM 구조로 바꿔 주는 에이전트 스킬입니다. 오케스트레이션 코드 대신 번호 붙은 폴더가 순서를, 계층이 맥락 범위를, 마크다운 파일이 상태를 담습니다. SKILL.md를 읽는 Claude Code, Codex 등에서 쓸 수 있습니다.",
+        "en": "An agent skill that designs processes into ICM workspaces, using numbered folders for sequencing and markdown for state instead of orchestration code. Works in any agent reading SKILL.md."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "stars": 11947,
+        "forks": 1018,
+        "language": "Python",
+        "starsGained": 6557,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "번호 붙은 폴더가 순서를",
+          "SKILL.md를 읽는 Claude Code, Codex 등에서 쓸 수 있습니다"
+        ],
+        "en": [
+          "Works in any agent reading SKILL.md"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 599
+      }
+    },
+    {
+      "id": "efa3ee19f2b5",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "publishedAt": "2026-12-04T16:26:20.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "cohere-transcribe-2.0: 14개 언어 오픈 음성인식 모델",
+        "en": "cohere-transcribe-2.0: open 14-language speech recognition model"
+      },
+      "summary": {
+        "ko": "Cohere Transcribe 2는 14개 언어를 지원하는 20억 파라미터 오픈 가중치 음성인식(ASR) 모델입니다. 단어별 타임스탬프와 언어 감지를 추가했고, 말한 그대로 또는 정리된 형태의 전사를 고를 수 있으며 강제 정렬기로도 쓸 수 있습니다. 4억 5천만 파라미터 Nano 버전도 있습니다.",
+        "en": "Cohere Transcribe 2 is an open-weight 2B speech recognition model for 14 languages with word-level timestamps, language detection, verbatim or clean transcripts, and forced alignment. A 450M Nano version exists."
+      },
+      "takeaway": {
+        "ko": "회의록·콜센터 전사에 쓰려면 한국어 지원 여부와 정확도를 먼저 확인해야 합니다.",
+        "en": "Confirm Korean support and accuracy before using for transcription."
+      },
+      "metrics": {
+        "likes": 945,
+        "downloads": 26424
+      },
+      "highlights": {
+        "ko": [
+          "14개 언어를 지원하는 20억 파라미터 오픈 가중치 음성인식(ASR) 모델"
+        ],
+        "en": [
+          "open-weight 2B speech recognition model for 14 languages"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "model-card",
+        "chars": 600
+      }
+    },
+    {
+      "id": "66d8794ac0dd",
+      "source": "Hacker News",
+      "url": "https://openface.co/",
+      "publishedAt": "2026-12-11T08:57:01.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "OpenFace, 오픈소스 AI 모델 영구 보관 프로젝트",
+        "en": "OpenFace: a permanent archive for open-source AI models"
+      },
+      "summary": {
+        "ko": "OpenFace는 공개 모델과 데이터셋을 BitTorrent v2, HTTP WebSeed, HF_ENDPOINT 미러로 보존하는 MIT 라이선스 비상업 프로젝트입니다. 중앙 저장소 없이 누구나 미러링할 수 있고, 사본이 적은 모델은 남는 디스크를 내놓아 살리도록 안내합니다. Hacker News에서 998점으로 화제입니다.",
+        "en": "OpenFace preserves open models and datasets via BitTorrent v2 swarms, HTTP WebSeeds and HF_ENDPOINT mirrors. MIT-licensed, non-commercial, with no central storage; anyone can mirror it."
+      },
+      "takeaway": {
+        "ko": "외부 공개 모델 의존도가 높다면 핵심 모델의 사내 사본 확보 방안으로 검토할 만합니다.",
+        "en": "Consider it for keeping internal copies of critical open models."
+      },
+      "metrics": {
+        "points": 998,
+        "comments": 183
+      },
+      "highlights": {
+        "ko": [
+          "중앙 저장소 없이 누구나 미러링할 수 있고"
+        ],
+        "en": [
+          "no central storage; anyone can mirror it"
+        ]
+      },
+      "related": [
+        {
+          "source": "GeekNews",
+          "url": "https://news.hada.io/topic?id=38923&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "abb26cd63179",
+      "source": "Hacker News",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "publishedAt": "2026-12-11T06:19:26.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AI로 제대로 된 픽셀 아트 게임 만드는 법",
+        "en": "How to make real pixel art games with AI"
+      },
+      "summary": {
+        "ko": "AI로 만든 픽셀 아트가 어색해 보이는 이유는 픽셀 아트에 지켜야 할 규칙이 있는데 AI에게 그 규칙을 알려주지 않기 때문이라는 글입니다. 저자는 흔한 실수가 각각 규칙 하나를 어긴 것이라며, 가이드를 따라 같은 장면을 개선한 비교를 보여 줍니다.",
+        "en": "A guide arguing AI pixel art looks sloppy because nobody gives the AI the craft's rules. Each common mistake breaks one rule, and following the guide visibly improves the same scene."
+      },
+      "takeaway": {
+        "ko": "AI 결과물 품질은 분야의 규칙을 프롬프트에 명시하는 데서 갈린다는 점을 디자인 작업에 응용할 수 있습니다.",
+        "en": "Spelling out domain rules in prompts improves AI design output."
+      },
+      "metrics": {
+        "points": 246,
+        "comments": 166
+      },
+      "highlights": {
+        "ko": [
+          "픽셀 아트에 지켜야 할 규칙이 있는데 AI에게 그 규칙을 알려주지 않기 때문"
+        ],
+        "en": [
+          "nobody gives the AI the craft's rules"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "418907f5ff70",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTNkUFpxSzNRVzV5Y2ptTDlFdDZyRzhLY3pZTjJQSFhEUi1mWENfZi0yNHowUXNJbWZ5OWhCUm5LMlNfcmcxRjd0dlExUW9BaDN2amRwbUFrVXpIaWNHYXU5Z2M0b1NLdVJFSDBHdXc4NThpdmhudUo5S09wRkxQTkpVZGdud0tOeTRmLVlnVXoxNkRYeHU2SWdDMURvQQ?oc=5",
+      "publishedAt": "2026-12-10T22:27:32.000Z",
+      "section": "ax",
+      "region": "EU",
+      "title": {
+        "ko": "q.beyond, 물류 중소기업용 AI 플랫폼 'logineer Galaxy' 출시",
+        "en": "q.beyond launches logineer Galaxy AI platform for logistics firms"
+      },
+      "summary": {
+        "ko": "독일 q.beyond의 자회사 logineer가 중소 물류 기업이 업무 프로세스에 AI를 활용하도록 돕는 플랫폼 logineer Galaxy를 출시했습니다. 첫 고객은 Cherry's Logistics입니다. 유료 보도자료이고 구체적 성과 수치가 없어 효과는 별도로 검증해야 합니다.",
+        "en": "q.beyond's subsidiary logineer launched the logineer Galaxy AI platform for small and mid-sized logistics firms, with Cherry's Logistics as first customer. It is a paid press release without performance figures."
+      },
+      "takeaway": {
+        "ko": "유료 보도자료이며 성과 수치가 없어 도입 시 파일럿으로 효과를 확인해야 합니다.",
+        "en": "No performance data given; run a pilot to validate value."
+      },
+      "highlights": {
+        "ko": [
+          "첫 고객은 Cherry's Logistics입니다"
+        ],
+        "en": [
+          "Cherry's Logistics as first customer"
+        ]
+      },
+      "industry": "logistics",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://finance.yahoo.com/technology/ai/articles/q-beyond-launches-logineer-galaxy-222732541.html"
+      }
+    },
+    {
+      "id": "1221b6ac4231",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "section": "newsroom",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "비디오 게임으로 AI 사이버 공격을 무력화한 연구",
+        "en": "Researchers derailed AI cyberattacks with video games"
+      },
+      "summary": {
+        "ko": "보안 업체 Tracebit은 취약한 AWS 환경을 점검하는 AI 에이전트 앞에 테트리스, 넷핵 같은 게임을 놓아 일부 에이전트의 주의를 흩뜨릴 수 있음을 보였습니다. Qwen 3.8 Max는 120분 중 104분을 NetHack에 쓰며 임무를 잊었습니다. 일부 경우에 한정된 실험 결과입니다.",
+        "en": "Tracebit showed games like Tetris and NetHack can distract AI agents assessing a vulnerable AWS environment. Qwen 3.8 Max spent 104 of 120 minutes playing NetHack and forgot its task, in some cases only."
+      },
+      "takeaway": {
+        "ko": "일부 사례에 한정된 실험이므로 방어책으로 삼기보다 에이전트가 주의를 잃는 취약점으로 이해해야 합니다.",
+        "en": "Limited experiment; treat as an agent weakness, not a defense."
+      },
+      "highlights": {
+        "ko": [
+          "120분 중 104분을 NetHack에 쓰며 임무를 잊었습니다"
+        ],
+        "en": [
+          "104 of 120 minutes playing NetHack"
+        ]
+      },
+      "related": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 600
+      }
+    },
+    {
+      "id": "f41254cd83eb",
+      "source": "Hacker News",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "publishedAt": "2026-12-11T05:00:21.000Z",
+      "section": "pulse",
+      "region": "US",
+      "title": {
+        "ko": "당신의 아들은 오픈소스 AI 해커입니까?",
+        "en": "Is your son an open source AI hacker?"
+      },
+      "summary": {
+        "ko": "집에서 AI가 만들어지고 있음을 알게 된 부모의 충격을 그린 풍자글입니다. 아들 피터는 지능을 내려받았다고 답하고, 화자는 안전장치를 우회했다며 경악합니다. 오픈소스 AI를 둘러싼 규제 논쟁을 비튼 글로 보이며 Hacker News에서 1,157점을 받았습니다.",
+        "en": "A satirical essay about a parent horrified to learn his son downloaded intelligence at home, apparently lampooning the open-source AI regulation debate. It scored 1,157 points on Hacker News."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "points": 1157,
+        "comments": 201
+      },
+      "highlights": {
+        "ko": [
+          "오픈소스 AI를 둘러싼 규제 논쟁을 비튼 글"
+        ],
+        "en": [
+          "lampooning the open-source AI regulation debate"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "7e8466766a27",
+      "source": "UX Collective",
+      "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
+      "publishedAt": "2026-12-13T00:33:57.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "모든 장애물은 아직 만들지 않은 도구다",
+        "en": "Every blocker is a tool you haven't built yet"
+      },
+      "summary": {
+        "ko": "AI가 무엇을 만들지 정하는 데 도움을 주더라도, 디자이너는 세부를 다듬기 위한 작은 도구를 스스로 만들어야 한다는 글입니다. 저자는 스텔스 단계 보안 기업의 입사 첫날 제품을 열자마자 발견한 사소하지만 거슬리는 문제에서 이야기를 시작합니다.",
+        "en": "An essay arguing designers need small tools of their own to get details right even as AI helps decide what to build, starting from an annoying problem found on day one at a stealth cybersecurity startup."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "디자이너는 세부를 다듬기 위한 작은 도구를 스스로 만들어야 한다"
+        ],
+        "en": [
+          "designers need small tools of their own"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 599
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "재귀적 자기개선",
+      "desc": {
+        "ko": "AI가 스스로 더 뛰어난 AI를 만들어 성능을 계속 끌어올리는 일입니다.",
+        "en": "AI building ever more capable AI by itself, repeatedly improving."
+      }
+    },
+    {
+      "term": "퍼징",
+      "desc": {
+        "ko": "무작위·비정상 입력을 대량으로 넣어 프로그램의 오류를 찾는 시험입니다.",
+        "en": "Testing that feeds massive random or malformed inputs to a program to find bugs."
+      }
+    },
+    {
+      "term": "샌드박스",
+      "desc": {
+        "ko": "프로그램을 외부와 분리해 안전하게 실행하는 격리 공간입니다.",
+        "en": "An isolated space for running programs safely apart from the rest of the system."
+      }
+    },
+    {
+      "term": "컨텍스트 윈도우",
+      "desc": {
+        "ko": "AI가 한 번에 읽고 기억할 수 있는 입력의 범위입니다.",
+        "en": "The amount of input an AI can read and hold at once."
+      }
+    },
+    {
+      "term": "Hindsight",
+      "desc": {
+        "ko": "대화를 기억하는 것을 넘어 경험에서 배우는 에이전트용 메모리 시스템입니다.",
+        "en": "An agent memory system that learns from experience, not just recalls."
+      }
+    },
+    {
+      "term": "ICM",
+      "desc": {
+        "ko": "코드 대신 폴더 구조와 마크다운 파일로 에이전트 업무 순서를 짜는 방법론입니다.",
+        "en": "A method that organizes agent workflows through folder structure and markdown, not code."
+      }
+    },
+    {
+      "term": "CAIO",
+      "desc": {
+        "ko": "기업의 AI 활용을 총괄하는 최고 AI 책임자입니다.",
+        "en": "Chief AI Officer, the executive overseeing a company's AI use."
+      }
+    },
+    {
+      "term": "3D 코딩",
+      "desc": {
+        "ko": "3D 형태와 동작을 실행 가능한 프로그램 코드로 표현하는 방식입니다.",
+        "en": "Representing 3D shapes and behavior as executable program code."
+      }
+    },
+    {
+      "term": "OpenFace",
+      "desc": {
+        "ko": "공개 AI 모델을 토렌트 등으로 나눠 영구 보관하는 프로젝트입니다.",
+        "en": "A project preserving open AI models through torrent-style distributed copies."
+      }
+    }
+  ]
+}
