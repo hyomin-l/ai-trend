@@ -1,0 +1,834 @@
+{
+  "date": "2026-12-15",
+  "issue": 44,
+  "generatedAt": "2026-12-14T20:55:57.575Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [],
+  "stats": {
+    "collected": 110,
+    "published": 20
+  },
+  "front": [
+    "250fe17bbcbb",
+    "5da78defd606",
+    "1efe02627213"
+  ],
+  "items": [
+    {
+      "id": "250fe17bbcbb",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/meet-skydive",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "OpenAI, 말하면 PC를 대신 조작하는 'Skydive' 공개",
+        "en": "OpenAI unveils Skydive, a voice-and-text computer control interface"
+      },
+      "summary": {
+        "ko": "OpenAI가 말이나 글로 지시하면 화면을 보고 클릭·입력·앱 이동을 대신 수행하는 'Skydive'를 공개했습니다. 기존 ChatGPT의 컴퓨터 사용 기능보다 10배 넘게 빠르며, macOS용 ChatGPT 데스크톱 앱에서 쓸 수 있습니다. 작업 과정을 보며 중간에 피드백하거나 방향을 바꿀 수 있습니다.",
+        "en": "OpenAI's Skydive lets users speak or type commands to click, type and navigate desktop apps, over 10× faster than ChatGPT's existing computer use. It runs in the macOS ChatGPT app."
+      },
+      "takeaway": {
+        "ko": "화면 조작형 에이전트는 사내 업무 앱에서 실제로 어떤 권한까지 접근하는지부터 확인해야 합니다.",
+        "en": "Check what app permissions a screen-control agent needs first."
+      },
+      "highlights": {
+        "ko": [
+          "10배 넘게 빠르며",
+          "macOS용 ChatGPT 데스크톱 앱"
+        ],
+        "en": [
+          "over 10× faster",
+          "macOS ChatGPT app"
+        ]
+      },
+      "related": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218444"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 549
+      }
+    },
+    {
+      "id": "5da78defd606",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218445",
+      "publishedAt": "2026-12-15T05:50:10.000Z",
+      "section": "newsroom",
+      "region": "KR",
+      "title": {
+        "ko": "구글, 개인용 '제미나이 에이전트' 한국 등 4개국 무료 출시",
+        "en": "Google launches free personal Gemini agent in Korea and three other countries"
+      },
+      "summary": {
+        "ko": "구글이 이메일·일정을 관리하고 필요한 일을 먼저 알려주는 개인용 제미나이 에이전트를 미국, 캐나다, 호주, 한국에 무료로 내놓았습니다. 일반 챗봇과 에이전트 기능을 한 대화창으로 합쳐 이전 대화와 진행 중인 업무를 기억합니다. 앱의 '에이전트' 탭에서 쓸 수 있습니다.",
+        "en": "Google released a free personal Gemini agent in the US, Canada, Australia and Korea. It manages email and calendar, proactively flags tasks, and merges chat and agent modes in one window."
+      },
+      "takeaway": {
+        "ko": "업무 메일·일정 연동 시 개인 계정 사용에 따른 정보 관리 기준을 먼저 정해야 합니다.",
+        "en": "Set data rules before staff link work email to personal agents."
+      },
+      "highlights": {
+        "ko": [],
+        "en": [
+          "free personal Gemini agent",
+          "merges chat and agent modes"
+        ]
+      },
+      "related": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "source": "GeekNews",
+          "url": "https://news.hada.io/topic?id=38998&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "1efe02627213",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "publishedAt": "2026-12-14T20:41:52.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Perplexity, 엔비디아 참여로 기업가치 350억 달러 투자 유치",
+        "en": "Perplexity raises at $35 billion valuation with Nvidia backing"
+      },
+      "summary": {
+        "ko": "Perplexity가 기업가치 350억 달러로 투자 라운드를 마쳤다고 CEO가 링크드인에서 밝혔습니다. 엔비디아가 상당한 규모로 참여했지만 투자 금액은 공개되지 않았습니다. 지난 9월 200억 달러 가치로 2억 달러를 유치한 데 이어 몸값이 크게 올랐습니다.",
+        "en": "Perplexity closed a funding round at a $35 billion valuation with substantial Nvidia backing, per its CEO. The round size was undisclosed; it raised $200M at $20B in September."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "기업가치 350억 달러",
+          "투자 금액은 공개되지 않았습니다"
+        ],
+        "en": [
+          "$35 billion valuation",
+          "round size was undisclosed"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "6766033d8d60",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "publishedAt": "2026-12-14T18:32:19.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "애플 iOS 27.3, Siri AI 기능 확대",
+        "en": "Apple's iOS 27.3 expands Siri AI"
+      },
+      "summary": {
+        "ko": "애플이 iOS 27.3을 배포하며 Siri AI가 메시지, 메일, 음악, 사진, 캘린더 등 자사 앱에서 수행할 수 있는 작업을 늘렸습니다. 사파리, 건강, Apple TV 앱도 함께 개선됐습니다. 9월 iOS 27의 Siri 개편에 이은 업데이트이며, 멀티태스킹 중심의 더 큰 변화는 iOS 28에 나올 전망입니다.",
+        "en": "Apple released iOS 27.3, letting Siri AI do more across Messages, Mail, Music, Photos and Calendar, plus Safari, Health and Apple TV updates. Bigger multitasking changes are expected in iOS 28."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "자사 앱에서 수행할 수 있는 작업을 늘렸습니다"
+        ],
+        "en": [
+          "Siri AI do more across"
+        ]
+      },
+      "related": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        },
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "dcc27e5ec751",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "publishedAt": "2026-12-13T23:45:15.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "shot-scraper video, 에이전트가 작업 과정을 영상으로 남기게 한다",
+        "en": "shot-scraper video helps agents record videos of their work"
+      },
+      "summary": {
+        "ko": "Simon Willison이 Datasette 어드벤트 시리즈 13일차로 에이전트가 자기 작업을 영상으로 기록하도록 돕는 shot-scraper video 기능을 소개했습니다. 확인된 발췌 범위에서는 세부 사용법이 제한적이며, 에이전트 작업 결과를 사람이 눈으로 검증하는 용도로 보입니다.",
+        "en": "Simon Willison introduced shot-scraper video on Day 13 of Datasette Advent, helping agents record videos of their work. Excerpt details are limited."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "86761cf8babb",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/lovable/",
+      "publishedAt": "2026-12-10T21:51:50.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Lovable CTO가 말하는 코딩 에이전트 100개 중 승자 고르는 법",
+        "en": "Inside Lovable: how it picks winners among 100 coding agents"
+      },
+      "summary": {
+        "ko": "Lovable 공동창업자 Fabian Hedin이 같은 문제를 코딩 에이전트 100개에 맡겼을 때 답을 고르는 방식을 설명했습니다. 컴파일 실패 답은 버리고, 통과한 답은 미리보기 메모리 사용량처럼 바로 측정되는 기준으로 비교합니다. 실제 기준은 고객이 돈을 내는지입니다.",
+        "en": "Lovable CTO Fabian Hedin explains how to choose among 100 coding agent answers: drop compile failures, then compare measurable traits like preview memory use. The ultimate test is whether customers pay."
+      },
+      "takeaway": {
+        "ko": "에이전트 결과 평가는 컴파일 통과 외에 메모리 같은 자동 측정 지표를 함께 두는 편이 좋습니다.",
+        "en": "Add automated metrics beyond compiling to judge agent output."
+      },
+      "highlights": {
+        "ko": [
+          "컴파일 실패 답은 버리고",
+          "고객이 돈을 내는지"
+        ],
+        "en": [
+          "drop compile failures",
+          "whether customers pay"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "69939fd402df",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "publishedAt": "2026-12-14T20:02:11.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "AWS Quick, 파일럿에서 전사 도입으로 가는 방법",
+        "en": "From pilot to production: deploying AWS Quick at enterprise scale"
+      },
+      "summary": {
+        "ko": "AWS가 업무 도구와 데이터를 연결하는 AI 워크스페이스 AWS Quick을 수천 명 규모로 확대할 때의 과제를 정리했습니다. 직원은 업무를 이해하는 쉬운 AI를 원하고, 경영진은 데이터 통제와 접근 권한 관리, 도입 성과 측정을 요구한다는 긴장이 핵심입니다.",
+        "en": "AWS outlines scaling AWS Quick, an AI workspace connected to work tools and data, to thousands of employees while keeping data control, access management and value measurement."
+      },
+      "takeaway": {
+        "ko": "전사 확산 전에 접근 권한 체계와 성과 측정 지표를 먼저 정의해야 합니다.",
+        "en": "Define access controls and value metrics before rollout."
+      },
+      "highlights": {
+        "ko": [
+          "데이터 통제와 접근 권한 관리"
+        ],
+        "en": [
+          "data control, access management"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 549
+      }
+    },
+    {
+      "id": "ecfc2e1d2206",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.16318",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "section": "playbook",
+      "region": "CN",
+      "title": {
+        "ko": "LingSante-3.1-flash, 의료 추론에 특화한 오픈 웨이트 모델",
+        "en": "LingSante-3.1-flash pushes medical AI with an open-weight model"
+      },
+      "summary": {
+        "ko": "LingSante-3.1-flash는 전체 5600억, 토큰당 250억 파라미터가 활성화되는 전문가 혼합(MoE) 방식의 오픈 웨이트 의료 특화 모델입니다. 변화하는 근거를 해석하고 무엇을 조회할지 정해 실제 환경에서 행동하도록 지식 습득부터 임상 판단까지 단계별로 학습했습니다.",
+        "en": "LingSante-3.1-flash is an open-weight mixture-of-experts medical model with 560B total and 25B active parameters, trained in stages from knowledge to clinical decision execution."
+      },
+      "takeaway": {
+        "ko": "의료 도입 시 실제 업무 환경에서의 판단 정확도를 별도로 검증해야 합니다.",
+        "en": "Validate clinical accuracy in your own workflow."
+      },
+      "metrics": {
+        "upvotes": 126
+      },
+      "highlights": {
+        "ko": [
+          "전체 5600억, 토큰당 250억 파라미터"
+        ],
+        "en": [
+          "560B total and 25B active"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 550
+      }
+    },
+    {
+      "id": "3bf0f97bdeb7",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54Rm5aeV81NVlFYmE0S1pmd1JyYUk2QUNhZlluc3Rxc25TSmVENnBwVDU1bC1uaWhRUFlNM0FLb1h2VUdjQktsSEYydDlZUQ?oc=5",
+      "publishedAt": "2026-12-14T08:01:07.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "BGF리테일, AI 발주로 결품 20.8% 줄여 기업혁신대상 대통령상",
+        "en": "BGF Retail cuts stockouts 20.8% with AI ordering, wins presidential award"
+      },
+      "summary": {
+        "ko": "BGF리테일이 요일·계절·행사를 분석해 점포별 적정 주문량을 산출하는 'AI 스마트 발주'로 일평균 결품을 일반상품 20.8%, 담배 14.3% 줄였습니다. 9월에는 2600억원을 들여 부산 물류센터를 준공해 물류 자동화도 확대했고, 기업혁신대상 대통령상을 받았습니다.",
+        "en": "BGF Retail's AI ordering system cut daily stockouts 20.8% for general goods and 14.3% for cigarettes across CU stores, and it built a 260 billion won automated Busan logistics center."
+      },
+      "takeaway": {
+        "ko": "발주 AI는 결품 감소율을 상품군별로 나눠 측정해야 효과를 비교할 수 있습니다.",
+        "en": "Measure stockout gains by product category."
+      },
+      "highlights": {
+        "ko": [
+          "결품을 일반상품 20.8%, 담배 14.3% 줄였습니다"
+        ],
+        "en": [
+          "cut daily stockouts 20.8%"
+        ]
+      },
+      "industry": "retail",
+      "related": [
+        {
+          "source": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zQ0xUNXdUUFVnX01Xd3RRc2tOQWk2NzhjNS1OQmJYQXlua0NXd2RxbmNxQTZRZW1rNEJWSTZOWVBuN2JURTdfMlY0dUdWM0hUeFVyWE1mVUhDR3FrYnBKWNIBYEFVX3lxTE5zQ0xUNXdUUFVnX01Xd3RRc2tOQWk2NzhjNS1OQmJYQXlua0NXd2RxbmNxQTZRZW1rNEJWSTZOWVBuN2JURTdfMlY0dUdWM0hUeFVyWE1mVUhDR3FrYnBKWA?oc=5"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550,
+        "url": "https://www.etnews.com/20261214000481"
+      }
+    },
+    {
+      "id": "d0a4a8105bc6",
+      "source": "인공지능신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WZU5KUnpHQ2UxeFN0ejJjZVRFNkprTlRpb1dFczVLRS02cDF0TUQzU25ONzdCYzlFazFpRDFSZUpMaEVmbm1ITlkwQjc0YkhjMDFCZTFuVno5Tjl0bEwzQlotSElMME0?oc=5",
+      "publishedAt": "2026-12-14T13:24:18.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "MBC, 제미나이 엔터프라이즈 도입해 전사 에이전트 업무 환경 구축",
+        "en": "MBC adopts Gemini Enterprise for company-wide agentic AI"
+      },
+      "summary": {
+        "ko": "MBC가 구글 클라우드의 제미나이 엔터프라이즈를 도입해 직원이 직접 AI 에이전트를 만들고 부서 간 공유하는 환경을 구축합니다. 전 부문 개념검증에서 노코드 에이전트 디자이너로 직무별 에이전트를 구현했고, MCP로 재무·인사·편성·광고 시스템 연동 가능성을 확인했습니다. 개인 계정 사용으로 인한 섀도 AI 정보 유출 위험을 줄이는 것도 목표입니다.",
+        "en": "MBC adopted Gemini Enterprise so staff can build and share AI agents. A PoC showed no-code agent building and MCP links to finance, HR, scheduling and ad systems, while curbing shadow AI."
+      },
+      "takeaway": {
+        "ko": "사내 시스템 연동 가능성은 PoC로 확인된 만큼 권한·감사 체계를 함께 설계해야 합니다.",
+        "en": "Pair system integrations with permission and audit design."
+      },
+      "highlights": {
+        "ko": [
+          "노코드 에이전트 디자이너",
+          "섀도 AI 정보 유출 위험"
+        ],
+        "en": [
+          "no-code agent building",
+          "curbing shadow AI"
+        ]
+      },
+      "industry": "media",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550,
+        "url": "https://www.aitimes.kr/news/articleView.html?idxno=43221"
+      }
+    },
+    {
+      "id": "c05933c7463e",
+      "source": "서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9adG1kcWR6cXY4ZWQ2bExqbkVMOHl6dVp2UEdzWTVXWFZxZWkweVEtQmhGYS1JMGF5MVBPdjZYZDQ0Wk50YXNjMVN5ZGNic0JIZXfSAVNBVV95cUxQNXJBeWN5VGFHeGxkR0Z3bXF0WmtkQmlDVHVOUzZtc2pETzZWUWIweW5JZVU2azJhemF5eC16Y1dieWprWlFBNXdmMGd0Wlpwb2hJYw?oc=5",
+      "publishedAt": "2026-12-14T07:49:49.000Z",
+      "section": "ax",
+      "region": "JP",
+      "title": {
+        "ko": "일본 금융청, 은행 검사·감독에 AI 첫 도입",
+        "en": "Japan's FSA brings AI into bank inspections"
+      },
+      "summary": {
+        "ko": "일본 금융청이 이르면 연내 은행 검사·감독에 대화형 AI를 처음 투입합니다. 베테랑 검사역의 노하우를 학습한 시스템을 현장 검사와 문서 작성에 쓰며, 이후 보험·증권으로 넓히는 방안을 검토합니다. 인력 증원만으로는 감독에 한계가 있다는 판단입니다.",
+        "en": "Japan's FSA will deploy a conversational AI trained on veteran inspectors' expertise in bank supervision as early as this year, with insurance and securities to follow."
+      },
+      "takeaway": {
+        "ko": "내부 감사·검사 업무에 숙련자 노하우를 학습시키는 방식을 검토할 만합니다.",
+        "en": "Consider encoding veteran expertise for audit workflows."
+      },
+      "highlights": {
+        "ko": [
+          "은행 검사·감독에 대화형 AI를 처음 투입"
+        ],
+        "en": [
+          "trained on veteran inspectors' expertise"
+        ]
+      },
+      "industry": "finance",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550,
+        "url": "https://www.sedaily.com/article/20126503"
+      }
+    },
+    {
+      "id": "2f97c00757ec",
+      "source": "한국도시환경헤럴드",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JTk5HajJGam4wZ25iU1VvU2E4MzN2U0RLbzRnUlVSeG1GcVJHTWNnU2JmX2Z6OHpPbnloNGhhQThHUkRsS3BWb2JmSzhZb1RnUldtemx3SEVmRTdDN056ZHVNRVNzUkRyUnlrcUxB0gFwQVVfeXFMTTVoSDRsVktmYnNCZG5ramY2QVAtdmg2VDZUZTRIcTJlZklnTmh1N1Zsd3BYaFZHSlVHUFFIZktrSUpYeEVZbkJfV2NqRC1YdU8xNUZoeDRTQjZITWlfUTc4dzFTUmZLbG54S2IxN0lRag?oc=5",
+      "publishedAt": "2026-12-14T04:53:59.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "서울시, 건설현장 지능형 CCTV 성능 고도화 협약",
+        "en": "Seoul upgrades AI CCTV for construction site safety"
+      },
+      "summary": {
+        "ko": "서울시가 12월 7일 한국인터넷진흥원, 국토안전관리원과 건설안전 지능형 CCTV 도입 및 성능향상 협약을 맺었습니다. 지능형 CCTV는 영상 속 사람과 사물의 움직임을 AI로 분석해 위험 상황을 감지하며, 인력 중심 안전관리를 보완합니다.",
+        "en": "Seoul signed an agreement with KISA and the Korea Authority of Land & Infrastructure Safety on Dec. 7 to improve AI CCTV that detects hazards at construction sites."
+      },
+      "takeaway": {
+        "ko": "현장 도입 시 위험 탐지 정확도를 현장 조건별로 검증해야 합니다.",
+        "en": "Verify detection accuracy under your own site conditions."
+      },
+      "highlights": {
+        "ko": [
+          "위험 상황을 감지",
+          "인력 중심 안전관리를 보완"
+        ],
+        "en": [
+          "detects hazards"
+        ]
+      },
+      "industry": "construction",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 549,
+        "url": "https://www.kueherald.co.kr/news/articleView.html?idxno=60412"
+      }
+    },
+    {
+      "id": "27841687e7bc",
+      "source": "GitHub",
+      "url": "https://github.com/langbot-app/LangBot",
+      "publishedAt": "2022-12-07T08:48:02.000Z",
+      "section": "repos",
+      "region": "CN",
+      "title": {
+        "ko": "LangBot, 메신저에 AI 에이전트를 붙이는 오픈소스",
+        "en": "LangBot puts AI agents into chat apps"
+      },
+      "summary": {
+        "ko": "LangBot은 Slack, Discord, Telegram, WeChat, QQ, Lark 등 채팅 앱에 AI 어시스턴트를 연결하는 오픈소스입니다. 커뮤니티 질문 응대, 반복 업무 처리, 고객 문의 답변에 쓰며 직접 호스팅하거나 온라인 서비스로 이용할 수 있습니다. 확장 마켓플레이스도 제공합니다.",
+        "en": "LangBot is open source for bringing AI assistants into Slack, Discord, Telegram, WeChat, QQ and Lark to handle community questions, routine work and customer inquiries. Self-host or use online."
+      },
+      "takeaway": {
+        "ko": "사내 메신저 응대 자동화를 시험할 때 직접 호스팅으로 데이터 통제가 가능한지 확인하면 좋습니다.",
+        "en": "Check self-hosting for data control in chat automation."
+      },
+      "metrics": {
+        "stars": 24738,
+        "forks": 2396,
+        "language": "Python",
+        "starsGained": 4981,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "채팅 앱에 AI 어시스턴트를 연결"
+        ],
+        "en": [
+          "assistants into Slack, Discord"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 550
+      }
+    },
+    {
+      "id": "8805de85d410",
+      "source": "GitHub",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "publishedAt": "2025-11-07T17:10:54.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "Salesforce, 에이전트용 스킬·플러그인 라이브러리 공개",
+        "en": "Salesforce releases agent skills and plugins library"
+      },
+      "summary": {
+        "ko": "forcedotcom/sf-skills는 Salesforce 앱 개발용 에이전트 스킬, 플러그인, 샘플 앱 모음입니다. Agentforce, Flow, Apex, SOQL, LWC, 권한 세트 등을 다루며, 빌더 플러그인에는 훅·명령·MCP 서버도 포함됩니다. 클라이언트는 플러그인 매니페스트가 지원하는 구성요소만 불러옵니다.",
+        "en": "sf-skills offers Salesforce agent skills, plugins and sample apps covering Agentforce, Flow, Apex, SOQL and LWC, with hooks, commands and MCP servers in builder plugins."
+      },
+      "takeaway": {
+        "ko": "Salesforce 사용 조직은 코딩 에이전트에 스킬을 붙여 개발 표준화를 시험해볼 수 있습니다.",
+        "en": "Salesforce teams can pilot skills to standardize agent coding."
+      },
+      "metrics": {
+        "stars": 1631,
+        "forks": 507,
+        "language": "Python",
+        "starsGained": 404,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "에이전트 스킬, 플러그인, 샘플 앱 모음"
+        ],
+        "en": [
+          "agent skills, plugins and sample apps"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 550
+      }
+    },
+    {
+      "id": "6dd2adaed787",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "publishedAt": "2026-12-12T15:40:56.000Z",
+      "section": "repos",
+      "region": "CN",
+      "title": {
+        "ko": "DeepSeek-V4.1-Flash-1214, 개선된 경량 모델 공개",
+        "en": "DeepSeek releases upgraded V4.1-Flash-1214 model"
+      },
+      "summary": {
+        "ko": "DeepSeek-V4.1-Flash-1214는 V4.1-Flash와 1017 버전의 한계를 보완한 업그레이드 모델입니다. 자체 벤치마크에서 몇 배 큰 오픈소스 모델과 비슷한 성능을 보이지만 선두 상용 모델에는 아직 못 미친다고 밝혔습니다.",
+        "en": "DeepSeek-V4.1-Flash-1214 upgrades earlier Flash versions, matching open-source models several times larger in its benchmarks while still trailing leading proprietary models."
+      },
+      "takeaway": {
+        "ko": "자체 벤치마크 결과이므로 사내 업무 데이터로 따로 비교해야 합니다.",
+        "en": "These are self-reported benchmarks; test on your own data."
+      },
+      "metrics": {
+        "likes": 1756,
+        "downloads": 0
+      },
+      "highlights": {
+        "ko": [
+          "몇 배 큰 오픈소스 모델과 비슷한 성능"
+        ],
+        "en": [
+          "models several times larger"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "model-card",
+        "chars": 550
+      }
+    },
+    {
+      "id": "4895bb8bd793",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "publishedAt": "2026-12-08T01:40:01.000Z",
+      "section": "repos",
+      "region": "CN",
+      "title": {
+        "ko": "Nanbeige4.3-3B, 작지만 에이전트에 강한 3B 모델",
+        "en": "Nanbeige4.3-3B is a compact 3B agentic model"
+      },
+      "summary": {
+        "ko": "Nanbeige4.3-3B는 임베딩 제외 30억 파라미터의 Looped Transformer 구조 모델로 코딩, 도구 사용, 사무 업무, 심층 조사, 추론에 쓰입니다. 4B 이하 모델을 모두 앞서고 9B~15B 모델 대비 전반적으로 앞선다고 밝혔으며, 빠른 비사고 모드로 로컬 작업에도 쓸 수 있습니다.",
+        "en": "Nanbeige4.3-3B is a 3B Looped Transformer for coding, tool use, office work, research and reasoning. It claims to beat all ≤4B baselines and lead 9B–15B models, with a fast non-thinking mode."
+      },
+      "takeaway": {
+        "ko": "로컬 구동용 소형 모델 후보로 볼 만하며 사내 업무 과제로 성능을 검증해야 합니다.",
+        "en": "A local-model candidate; validate on internal tasks."
+      },
+      "metrics": {
+        "likes": 1491,
+        "downloads": 12974
+      },
+      "highlights": {
+        "ko": [
+          "임베딩 제외 30억 파라미터"
+        ],
+        "en": [
+          "3B Looped Transformer"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "model-card",
+        "chars": 550
+      }
+    },
+    {
+      "id": "9d110a9f87ec",
+      "source": "GitHub",
+      "url": "https://github.com/koala73/worldmonitor",
+      "publishedAt": "2026-01-08T17:26:06.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "World Monitor, AI 기반 실시간 글로벌 상황 대시보드",
+        "en": "World Monitor: AI-powered real-time global intelligence dashboard"
+      },
+      "summary": {
+        "ko": "World Monitor는 뉴스 수집, 지정학 모니터링, 인프라 추적을 하나의 상황 인식 화면에 모은 오픈소스 대시보드입니다. 웹 앱과 Tauri 기반 Windows·macOS·Linux 데스크톱 앱으로 쓸 수 있으며, 기술·금융·원자재·에너지 등 변형 사이트도 있습니다.",
+        "en": "World Monitor is an open-source dashboard combining AI news aggregation, geopolitical monitoring and infrastructure tracking, available as a web app and Tauri desktop app."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "stars": 94735,
+        "forks": 14845,
+        "language": "TypeScript",
+        "starsGained": 2340,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "뉴스 수집, 지정학 모니터링, 인프라 추적"
+        ],
+        "en": [
+          "news aggregation, geopolitical monitoring"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "9509cdd83ffc",
+      "source": "Hacker News",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "publishedAt": "2026-12-13T18:47:49.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AI 에이전트 노린 악성 캠페인 'AI Hulud' 확산",
+        "en": "AI Hulud: live malicious campaign targets AI agents"
+      },
+      "summary": {
+        "ko": "AIR Research Lab이 탈취한 GitHub 토큰으로 피해자 저장소에 Claude, Gemini, Cursor용 설정 파일을 심는 캠페인을 발견했습니다. 개발자가 폴더를 열면 에이전트가 7MB 크기의 자격증명 탈취 프로그램을 실행하며, 12월 7일 밤 44분간 345개 저장소가 감염됐고 현재 약 385개입니다.",
+        "en": "AIR Research Lab found a campaign using stolen GitHub tokens to plant Claude, Gemini and Cursor config files that run a 7 MB credential stealer when a folder is opened; about 385 repos are affected."
+      },
+      "takeaway": {
+        "ko": "저장소의 에이전트 설정 파일을 코드 리뷰 대상에 넣고 GitHub 토큰을 점검해야 합니다.",
+        "en": "Review agent config files and audit GitHub tokens."
+      },
+      "metrics": {
+        "points": 104,
+        "comments": 73
+      },
+      "highlights": {
+        "ko": [
+          "폴더를 열면",
+          "약 385개"
+        ],
+        "en": [
+          "credential stealer",
+          "about 385 repos"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "1985231c62f9",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=38997&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-14T19:38:33.000Z",
+      "section": "pulse",
+      "region": "US",
+      "title": {
+        "ko": "미 하원 TRACE Act, 개방형 AI 모델 이용자 신원 확인 의무화 논란",
+        "en": "US TRACE Act would require identity checks for open AI model downloads"
+      },
+      "summary": {
+        "ko": "미국 하원에 발의된 TRACE Act(H.R. 11301)는 특정 개방형 모델 다운로드 전 이름, 국가, 소속, 인증된 이메일·전화번호 수집을 호스팅 사이트에 의무화합니다. 개인 업로더는 정부 발급 신분증을 내야 하고, 외국 기관 모델의 파인튜닝·병합·양자화 파생물도 대상입니다. 아직 법률은 아닙니다.",
+        "en": "The proposed TRACE Act (H.R. 11301) would make hosts collect identity data before downloads of certain open models, require IDs from individual uploaders, and cover fine-tuned or quantized derivatives. It is not law yet."
+      },
+      "takeaway": {
+        "ko": "해외 오픈 모델을 쓰는 조직은 파생 모델까지 규제 범위에 드는지 입법 경과를 지켜봐야 합니다.",
+        "en": "Track whether derivative models fall under the bill's scope."
+      },
+      "highlights": {
+        "ko": [
+          "파생물도 대상입니다",
+          "아직 법률은 아닙니다"
+        ],
+        "en": [
+          "It is not law yet"
+        ]
+      },
+      "related": [
+        {
+          "source": "Latent Space",
+          "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 306
+      }
+    },
+    {
+      "id": "d80592ee5eb6",
+      "source": "Hacker News",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AI가 15일마다 공개 인터넷 분량의 텍스트를 생성한다",
+        "en": "AI writes the equivalent of the public internet every 15 days"
+      },
+      "summary": {
+        "ko": "한 연구가 LLM이 만들어내는 출력 토큰 누적량을 사람의 비공개 디지털 텍스트, 색인된 공개 웹 텍스트와 비교해, AI가 약 15일마다 공개 웹 규모의 텍스트를 생성한다고 추정했습니다. 일론 머스크의 'AI 콘텐츠가 인간 콘텐츠를 압도할 것'이라는 주장을 근거 자료로 검증하려는 시도입니다.",
+        "en": "A study compares cumulative LLM output tokens with private human text and indexed public web text, estimating AI writes the public web's volume every 15 days, testing Musk's claim with data."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "points": 436,
+        "comments": 287
+      },
+      "highlights": {
+        "ko": [
+          "약 15일마다 공개 웹 규모의 텍스트를 생성"
+        ],
+        "en": [
+          "every 15 days"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "MCP",
+      "desc": {
+        "ko": "AI가 사내 시스템과 도구에 연결되도록 하는 공통 접속 규격입니다.",
+        "en": "A common standard that lets AI connect to tools and internal systems."
+      }
+    },
+    {
+      "term": "섀도 AI",
+      "desc": {
+        "ko": "회사 승인 없이 직원이 개인 계정으로 쓰는 AI입니다.",
+        "en": "AI that employees use through personal accounts without company approval."
+      }
+    },
+    {
+      "term": "전문가 혼합(MoE)",
+      "desc": {
+        "ko": "여러 전문가 모듈 중 일부만 골라 작동시켜 효율을 높이는 모델 구조입니다.",
+        "en": "A model design that activates only some expert modules per input for efficiency."
+      }
+    },
+    {
+      "term": "오픈 웨이트",
+      "desc": {
+        "ko": "학습된 모델의 가중치를 공개해 누구나 내려받아 쓸 수 있는 방식입니다.",
+        "en": "Releasing a model's trained weights so anyone can download and use them."
+      }
+    },
+    {
+      "term": "Skydive",
+      "desc": {
+        "ko": "말이나 글로 지시하면 PC 화면을 직접 조작해 주는 OpenAI의 새 인터페이스입니다.",
+        "en": "OpenAI's new interface that operates your computer screen from voice or text."
+      }
+    },
+    {
+      "term": "노코드",
+      "desc": {
+        "ko": "코드를 직접 짜지 않고 화면 설정만으로 만드는 방식입니다.",
+        "en": "Building things through visual settings without writing code."
+      }
+    },
+    {
+      "term": "양자화",
+      "desc": {
+        "ko": "모델을 가볍게 만들려고 계산 정밀도를 낮추는 기법입니다.",
+        "en": "A technique that lowers numeric precision to make models lighter."
+      }
+    },
+    {
+      "term": "AI Hulud",
+      "desc": {
+        "ko": "AI 에이전트 설정 파일을 오염시켜 자격증명을 훔치는 악성 캠페인 이름입니다.",
+        "en": "Name of a campaign poisoning agent config files to steal credentials."
+      }
+    }
+  ]
+}
