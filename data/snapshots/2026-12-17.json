@@ -1,0 +1,790 @@
+{
+  "date": "2026-12-17",
+  "issue": 46,
+  "generatedAt": "2026-12-16T20:54:14.616Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [],
+  "stats": {
+    "collected": 110,
+    "published": 20
+  },
+  "front": [
+    "d3acb69ff70f",
+    "1012728803fe",
+    "2d5e1291902f"
+  ],
+  "items": [
+    {
+      "id": "d3acb69ff70f",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+      "publishedAt": "2026-12-17T05:48:04.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "구글, 보안 특화 모델 '제미나이 티타늄' 출시…미소스도 앞섰다",
+        "en": "Google launches security-focused Gemini Titanium, edging past Claude Mythos"
+      },
+      "summary": {
+        "ko": "구글 딥마인드가 취약점 발견, 악용 가능성 검증, 보안 패치 작성까지 맡는 보안 특화 모델 제미나이 티타늄을 공개했습니다. 크롬 취약점 악용 평가 등 주요 벤치마크에서 앤트로픽의 클로드 미소스를 앞섰다고 밝혔습니다. 오용 우려로 검증된 파트너에게만 제공합니다.",
+        "en": "Google DeepMind released Gemini Titanium, a security model that finds, verifies and patches vulnerabilities. It beat Claude Mythos on key benchmarks but is limited to vetted partners."
+      },
+      "takeaway": {
+        "ko": "도입을 검토한다면 공개 벤치마크 점수보다 파트너 자격 요건과 자사 환경에서의 검증 결과를 먼저 확인해야 합니다.",
+        "en": "Check partner eligibility and in-house test results before benchmark scores."
+      },
+      "highlights": {
+        "ko": [
+          "검증된 파트너에게만 제공",
+          "크롬 취약점 악용 평가"
+        ],
+        "en": [
+          "limited to vetted partners"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "1012728803fe",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218503",
+      "publishedAt": "2026-12-16T18:02:12.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
+        "en": "OpenAI's Dots now emails outside parties on users' behalf"
+      },
+      "summary": {
+        "ko": "오픈AI의 개인용 에이전트 닷츠가 사용자를 대신해 외부에 이메일을 보내고 답장에 따라 후속 업무를 이어갑니다. 업체 견적 비교나 행사 일정 조율을 맡길 수 있습니다. AI임을 밝히고 별도 요청이 없으면 사용자를 참조에 넣으며, 내용이 명확하면 확인 없이 발송할 수 있습니다.",
+        "en": "OpenAI's Dots agent can now email outside people and continue tasks based on replies, such as comparing vendor quotes. It discloses it is an AI and CCs the user by default."
+      },
+      "takeaway": {
+        "ko": "확인 없이 발송되는 조건이 있으므로 사내 적용 전 발송 권한 범위와 외부 커뮤니케이션 규정을 점검해야 합니다.",
+        "en": "Review send permissions and external-communication policy before adopting."
+      },
+      "highlights": {
+        "ko": [
+          "AI임을 밝히고",
+          "확인 없이 발송할 수 있습니다"
+        ],
+        "en": [
+          "discloses it is an AI"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "2d5e1291902f",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "publishedAt": "2026-12-16T18:20:59.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "구글, 미 FTC 합의로 학교용 검색 AI 요약 강제 방침 철회",
+        "en": "Google drops plan to force AI summaries in school search after FTC settlement"
+      },
+      "summary": {
+        "ko": "구글이 미국 연방거래위원회와 합의하면서 학교용 제품에 AI 개요 등을 의무 적용하던 정책을 거뒀습니다. 곧 학교 관리자가 AI 개요, AI 모드, 렌즈가 빠지고 웹·이미지·동영상·뉴스·도서 탭만 있는 검색 버전을 고를 수 있게 됩니다. 학부모에게도 비슷한 선택권이 제공됩니다.",
+        "en": "Under an FTC settlement, Google reversed its policy forcing AI features in school products. Admins will soon pick a Search version without AI Overviews, AI Mode or Lens; parents get similar options."
+      },
+      "takeaway": {
+        "ko": "조직 내 AI 기능 기본값을 관리자가 끌 수 있는지가 도입 요건이 될 수 있어 사내 도구의 제어 옵션을 확인해야 합니다.",
+        "en": "Confirm admins can switch off default AI features in internal tools."
+      },
+      "highlights": {
+        "ko": [
+          "학교 관리자가",
+          "AI 개요, AI 모드, 렌즈가 빠지고"
+        ],
+        "en": [
+          "Admins will soon pick a Search version without AI Overviews"
+        ]
+      },
+      "related": [
+        {
+          "source": "Hacker News",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "85874d110fab",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "publishedAt": "2026-12-16T20:40:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "젠슨 황 스캔들 전개 일지…중국 스파이 의혹까지",
+        "en": "Jensen Huang scandal timeline: affairs and a suspected Chinese spy"
+      },
+      "summary": {
+        "ko": "TechCrunch가 엔비디아 CEO 젠슨 황을 둘러싼 논란의 경과를 정리했습니다. 황이 2026년 외도를 인정했고, 상대 중 한 명인 Megaspeed 임원이 중국 스파이라고 미국 당국이 의심하는 것으로 전해졌습니다. 국가안보에 영향을 줄 수 있다는 점이 쟁점입니다.",
+        "en": "TechCrunch timeline of the Nvidia CEO's controversy: Huang admitted affairs in 2026, and US officials suspect one partner, a Megaspeed executive, of spying for China."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "Megaspeed 임원이 중국 스파이"
+        ],
+        "en": [
+          "suspect one partner"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "57e55e4fa5c8",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "publishedAt": "2026-12-16T20:48:54.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "美 주 검찰총장들, 빅테크·AI 기업 상대 소송…\"기존 법으로 충분\"",
+        "en": "State AGs sue AI giants, saying existing laws already apply"
+      },
+      "summary": {
+        "ko": "초당적 주 검찰총장 연합이 알파벳, 앤트로픽, 오픈AI, 메타, 알리바바, 딥시크 등 미국·중국 AI 기업을 상대로 소송을 냈습니다. 최첨단 AI를 규제할 법이 이미 있다는 주장입니다. AI 업계가 연방 차원의 주 규제 금지를 요구하며 내세운 논리가 역으로 돌아온 셈입니다.",
+        "en": "A bipartisan group of state AGs sued Alphabet, Anthropic, OpenAI, Meta, Alibaba, DeepSeek and others, arguing existing laws already cover frontier AI harms."
+      },
+      "takeaway": {
+        "ko": "새 AI 법이 없어도 기존 소비자보호법 등으로 책임을 물을 수 있어, 도입 AI의 법적 리스크를 현행법 기준으로 점검해야 합니다.",
+        "en": "Audit AI legal risk under current laws, not just new AI statutes."
+      },
+      "highlights": {
+        "ko": [
+          "최첨단 AI를 규제할 법이 이미 있다는 주장"
+        ],
+        "en": [
+          "existing laws already cover frontier AI harms"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "bab42aca1526",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "section": "ax",
+      "region": "EU",
+      "title": {
+        "ko": "도이치텔레콤, 실시간 통역 서비스로 통신의 의미를 넓히다",
+        "en": "Deutsche Telekom turns conversation into connection with real-time translation"
+      },
+      "summary": {
+        "ko": "유럽 대표 통신사 도이치텔레콤이 오픈AI 기술을 활용해 실시간 통역 상품을 내놓았습니다. 통화는 연결해 왔지만 서로 말이 통하지는 않았다는 문제의식에서 출발했습니다. 제공된 발췌에는 구체적 성과 수치가 없어 도입 효과는 확인되지 않습니다.",
+        "en": "Deutsche Telekom built a real-time translation product with OpenAI, aiming to let callers actually understand each other. The excerpt gives no performance figures."
+      },
+      "takeaway": {
+        "ko": "통신 서비스에 통역을 붙이는 사례로, 실제 지연 시간과 번역 정확도 수치를 확인한 뒤 참고해야 합니다.",
+        "en": "Verify latency and accuracy figures before using as a reference."
+      },
+      "highlights": {
+        "ko": [
+          "실시간 통역 상품"
+        ],
+        "en": [
+          "real-time translation product"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 594
+      }
+    },
+    {
+      "id": "5e5814cb59d8",
+      "source": "산경e뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZdnZoSUtHalRQVXduUWpRUUJ2MHk2ZkFqWllmTWRxaFZSQ0RiWjZKUEU1Z1BMT3UtY2VWWkpDRkRFc2FWZFNBdXJPZG9BQ29fRWJUTHYtQkFoaUNxRm5oWkUyRkV2WWs?oc=5",
+      "publishedAt": "2026-12-16T11:46:11.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "콘크리트에 스며든 AI…건설 품질관리 데이터 기반으로 전환",
+        "en": "AI seeps into concrete, moving construction quality control to data"
+      },
+      "summary": {
+        "ko": "경험에 의존하던 콘크리트 배합설계와 품질관리에 AI와 IoT가 접목되고 있습니다. 포스코이앤씨는 혼합 중인 레미콘 영상을 AI로 분석해 반죽 상태를 판별하고 KS 기준 안에서 배합을 자동 조정합니다. 타설 후 28일 뒤에야 알 수 있던 압축강도도 미리 예측합니다.",
+        "en": "POSCO E&C analyzes ready-mix concrete video with AI to judge mixing state, auto-adjust the mix within KS limits, and predict compressive strength normally known only after 28 days."
+      },
+      "takeaway": {
+        "ko": "예측 강도가 실제 28일 시험값과 얼마나 일치하는지 검증 데이터를 확인해야 현장 적용 여부를 판단할 수 있습니다.",
+        "en": "Check predicted vs. actual 28-day strength before site rollout."
+      },
+      "highlights": {
+        "ko": [
+          "KS 기준 안에서 배합을 자동 조정",
+          "압축강도도 미리 예측"
+        ],
+        "en": [
+          "predict compressive strength"
+        ]
+      },
+      "industry": "construction",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://www.skenews.kr/news/articleView.html?idxno=53673"
+      }
+    },
+    {
+      "id": "54640eda3720",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/harbor/",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "Harbor는 어떻게 AI 에이전트 평가의 표준이 됐나",
+        "en": "How Harbor became the standard for AI agent evals"
+      },
+      "summary": {
+        "ko": "Terminal-Bench를 만든 팀이 AI 에이전트 평가 도구 Harbor로 업계 표준 자리를 잡은 과정을 Latent Space가 다뤘습니다. Manifest 공동창업자 알렉스 쇼가 에이전트가 일하는 샌드박스부터 통과 여부를 가르는 검증기까지 과제 하나를 따라가며 설명합니다.",
+        "en": "Latent Space interviews Manifest cofounder Alex Shaw on how Harbor became the agent-eval standard, walking through a task from the sandbox to the verifier that decides pass or fail."
+      },
+      "takeaway": {
+        "ko": "사내 에이전트 성능을 비교하려면 과제, 실행 환경, 검증기를 분리해 설계하는 Harbor 구조를 참고할 만합니다.",
+        "en": "Separate task, sandbox and verifier when evaluating in-house agents."
+      },
+      "highlights": {
+        "ko": [
+          "샌드박스부터 통과 여부를 가르는 검증기까지"
+        ],
+        "en": [
+          "from the sandbox to the verifier"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "4ff0dc14799f",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "publishedAt": "2026-12-15T23:54:07.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "Fly Sprites로 Datasette Agent의 코드 실행 샌드박스 구성",
+        "en": "Using Fly Sprites as a sandbox for Datasette Agent"
+      },
+      "summary": {
+        "ko": "Fly.io가 샌드박스 제품 Sprites 2.0을 공개한 날, 사이먼 윌리슨이 Datasette Agent용 플러그인 datasette-agent-sandbox-sprites 시연을 올렸습니다. SQL만으로 안 되는 임의 데이터 가져오기나 정리 작업을 격리된 환경에서 코드로 실행하려는 목적입니다.",
+        "en": "As Fly.io released Sprites 2.0, Simon Willison demoed a plugin letting Datasette Agent run code in an isolated sandbox for data imports and cleanup that SQL alone cannot do."
+      },
+      "takeaway": {
+        "ko": "에이전트에 코드 실행을 허용할 때는 격리 환경을 먼저 두는 방식으로, 사내 데이터 정제 자동화에 참고할 수 있습니다.",
+        "en": "Isolate agent code execution first; useful for data-cleanup automation."
+      },
+      "highlights": {
+        "ko": [
+          "격리된 환경에서 코드로 실행"
+        ],
+        "en": [
+          "run code in an isolated sandbox"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "8fe77cc20e5d",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "360°-JEPA: 잠재 예측만으로 파노라마 기하를 학습",
+        "en": "360°-JEPA: latent prediction alone learns panoramic geometry"
+      },
+      "summary": {
+        "ko": "360°-JEPA는 구면에서 카메라가 회전해도 시야 방향의 물리적 대응이 유지된다는 점을 이용합니다. 라벨 없는 파노라마로 기존 시각 인코더를 개량 없이 적응시키며, 정렬된 시선 방향에서 모멘텀 교사 표현을 예측하는 단순한 목표만 씁니다. Hugging Face Papers에서 추천 218표를 얻었습니다.",
+        "en": "360°-JEPA adapts unmodified visual encoders to unlabeled panoramas by predicting momentum-teacher representations along aligned physical rays, exploiting exact ray correspondence under rotation."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "upvotes": 218
+      },
+      "highlights": {
+        "ko": [
+          "라벨 없는 파노라마",
+          "정렬된 시선 방향에서 모멘텀 교사 표현을 예측"
+        ],
+        "en": [
+          "unlabeled panoramas"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 550
+      }
+    },
+    {
+      "id": "57752613ef62",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "publishedAt": "2026-12-16T20:36:31.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "AWS Quick과 Listen Labs로 고객 조사 워크플로 자동화",
+        "en": "Agentic customer research workflows with AWS Quick and Listen Labs"
+      },
+      "summary": {
+        "ko": "AWS와 Listen Labs가 고객 조사의 긴 작업 사슬을 에이전트로 잇는 방법을 소개했습니다. 연구자가 목표를 쓰고 인터뷰 가이드와 선별 질문을 만들고 응답자를 모집해 녹취를 읽는 과정이 대상입니다. 출시 후 A/B 테스트 대신 메시지 확정 전 인터뷰로 방향을 잡는 사례입니다.",
+        "en": "AWS and Listen Labs show agents chaining customer research steps, from study guides and screeners to recruiting and reading transcripts, so messaging can be tested before launch."
+      },
+      "takeaway": {
+        "ko": "신규 메시지 검증을 출시 전 인터뷰로 앞당길 수 있는지, 응답자 모집 품질을 먼저 시험해 볼 만합니다.",
+        "en": "Pilot pre-launch interviews and check respondent recruiting quality."
+      },
+      "highlights": {
+        "ko": [
+          "메시지 확정 전 인터뷰"
+        ],
+        "en": [
+          "before launch"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "e4d3ae5851ae",
+      "source": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "모델 가중치 소폭 편집으로 AI 거부 행동 제거 가능…훈련 기반 방어는 버텼다",
+        "en": "Small weight edits can remove AI refusals, but a training-based defense held"
+      },
+      "summary": {
+        "ko": "마이크로소프트 연구진은 모델 가중치의 0.04~0.39%만 고쳐도 유해 요청 거부 행동이 사라지면서 일반 벤치마크 성능은 대체로 유지됨을 보였습니다. 방어책 Fool's Gold는 유해 요청 답변에 치명적 결함을 심어 이 공격 후에도 버텼습니다. 안전성이 거부 능력만으로 정해지지 않는다는 시사입니다.",
+        "en": "Microsoft researchers showed editing 0.04–0.39% of weights removes refusals while keeping benchmark scores; the Fool's Gold defense still inserted flaws into harmful answers."
+      },
+      "takeaway": {
+        "ko": "오픈 가중치 모델을 도입할 때는 거부 성능만 보지 말고 가중치 변조 가능성과 배포 경로 통제를 점검해야 합니다.",
+        "en": "For open-weight models, control weight tampering and distribution paths."
+      },
+      "highlights": {
+        "ko": [
+          "0.04~0.39%만 고쳐도",
+          "Fool's Gold"
+        ],
+        "en": [
+          "editing 0.04–0.39% of weights"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 600
+      }
+    },
+    {
+      "id": "4747a804fd45",
+      "source": "GitHub",
+      "url": "https://github.com/stablyai/orca",
+      "publishedAt": "2026-03-17T03:28:57.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "stablyai/orca: 에이전트 IDE 안의 봇",
+        "en": "stablyai/orca: bots inside your agent IDE"
+      },
+      "summary": {
+        "ko": "Orca는 Claude Code나 Codex를 그대로 쓰면서 에이전트 작업을 한곳에서 관리하는 오픈소스 IDE입니다. Slack, Linear, GitHub에서 봇에게 버그 수정을 맡기면 테스트된 풀 리퀘스트로 돌아오고, 필요할 때 Orca에서 열어 검토하거나 개입합니다. 로컬·원격 머신 모두 쓸 수 있습니다.",
+        "en": "Orca is an open-source IDE for managing coding agents using your own Claude Code or Codex. Ask a bot in Slack, Linear or GitHub to fix a bug and get a tested pull request."
+      },
+      "takeaway": {
+        "ko": "기존 코딩 에이전트 구독을 유지한 채 이슈 트래커 연동 자동 수정이 가능한지 소규모 저장소에서 시험해 볼 만합니다.",
+        "en": "Trial issue-to-PR automation on a small repo with existing agents."
+      },
+      "metrics": {
+        "stars": 188578,
+        "forks": 12173,
+        "language": "TypeScript",
+        "starsGained": 19879,
+        "period": "week",
+        "starsDelta": 28588
+      },
+      "returning": true,
+      "highlights": {
+        "ko": [
+          "테스트된 풀 리퀘스트로 돌아오고"
+        ],
+        "en": [
+          "get a tested pull request"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "930dd1342c71",
+      "source": "GitHub",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "publishedAt": "2025-07-22T22:22:28.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "NousResearch/hermes-agent: 경험으로 스킬을 만드는 자기 개선 에이전트",
+        "en": "NousResearch/hermes-agent: a self-improving agent that builds skills from experience"
+      },
+      "summary": {
+        "ko": "Hermes Agent는 Nous Research가 만든 오픈소스 에이전트로, 경험에서 스킬을 만들고 사용 중 개선하며 과거 대화를 검색해 사용자를 점점 더 이해하는 학습 루프를 내장했습니다. 월 5달러 VPS부터 GPU 클러스터까지 돌릴 수 있고 텔레그램으로 클라우드 VM 작업을 지시할 수 있습니다.",
+        "en": "Hermes Agent by Nous Research is an open-source agent with a built-in learning loop that creates and refines skills and searches past chats. It runs from a $5 VPS to GPU clusters."
+      },
+      "takeaway": {
+        "ko": "세션 간 기억이 쌓이는 만큼 저장되는 정보의 범위와 보관 위치를 먼저 확인해야 합니다.",
+        "en": "Check what memory it stores and where before deploying."
+      },
+      "metrics": {
+        "stars": 273508,
+        "forks": 62692,
+        "language": "Python",
+        "starsGained": 3788,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "경험에서 스킬을 만들고 사용 중 개선"
+        ],
+        "en": [
+          "creates and refines skills"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "d7c31a933606",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publishedAt": "2026-12-03T02:45:46.000Z",
+      "section": "repos",
+      "region": "CN",
+      "title": {
+        "ko": "Qwen/Qwen4-35B-A3B: 알리바바 Qwen4 중형 모델",
+        "en": "Qwen/Qwen4-35B-A3B: Alibaba's mid-size Qwen4 model"
+      },
+      "summary": {
+        "ko": "Qwen4-35B-A3B는 알리바바 Qwen4 계열의 사후학습 완료 모델로, 이름상 총 350억 개 중 30억 개 파라미터만 활성화하는 구조로 보입니다. Transformers, vLLM, SGLang 등과 호환됩니다. 12월 7일 다중 토큰 예측 모듈을 갱신해 생성 속도를 높였고 본체 가중치는 그대로입니다.",
+        "en": "Qwen4-35B-A3B is a post-trained Qwen4 model compatible with Transformers, vLLM and SGLang. On Dec 7 its multi-token prediction module was updated for faster generation; main weights are unchanged."
+      },
+      "takeaway": {
+        "ko": "자체 서버 운영 전 라이선스와 vLLM 기반 처리 속도를 자사 업무 데이터로 측정해 볼 만합니다.",
+        "en": "Check the license and measure vLLM throughput on your own data."
+      },
+      "metrics": {
+        "likes": 10128,
+        "downloads": 355962
+      },
+      "returning": true,
+      "highlights": {
+        "ko": [
+          "다중 토큰 예측 모듈을 갱신해 생성 속도를 높였고"
+        ],
+        "en": [
+          "updated for faster generation"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "model-card",
+        "chars": 600
+      }
+    },
+    {
+      "id": "48e2323d9000",
+      "source": "GitHub",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "publishedAt": "2025-06-06T12:55:02.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "BitterSecurity/Decepticon: 자율 레드팀 에이전트",
+        "en": "BitterSecurity/Decepticon: autonomous red team agent"
+      },
+      "summary": {
+        "ko": "Decepticon은 단순 스캔을 넘어 공격 시나리오를 스스로 수행하는 오픈소스 레드팀 에이전트입니다. 한때 유료였던 웹 작업공간을 무료 셀프호스팅 도커 이미지로 공개했으며, 터미널, 브라우저, Ghidra, BloodHound를 한 화면에서 씁니다. 프로젝트 전체를 Rust로 옮기고 데스크톱 앱도 준비 중입니다.",
+        "en": "Decepticon is an open-source autonomous red team agent. Its formerly paid web workspace is now a free self-hosted Docker image combining terminal, browser, Ghidra and BloodHound; a Rust port is underway."
+      },
+      "takeaway": {
+        "ko": "공격형 도구이므로 허가된 테스트 환경에서만 쓰도록 사내 사용 범위와 승인 절차를 먼저 정해야 합니다.",
+        "en": "Define approval and scope so it runs only in authorized environments."
+      },
+      "metrics": {
+        "stars": 17702,
+        "forks": 3116,
+        "language": "Python",
+        "starsGained": 5745,
+        "period": "week",
+        "starsDelta": 7135
+      },
+      "returning": true,
+      "highlights": {
+        "ko": [
+          "무료 셀프호스팅 도커 이미지"
+        ],
+        "en": [
+          "free self-hosted Docker image"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "1a01afe6b15e",
+      "source": "GitHub",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "publishedAt": "2025-09-27T01:51:47.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "KeygraphHQ/shannon: 웹·API용 자율 AI 모의해킹 도구",
+        "en": "KeygraphHQ/shannon: autonomous AI pentester for web apps and APIs"
+      },
+      "summary": {
+        "ko": "Shannon은 소스 코드를 분석해 공격 경로를 찾고 실제 익스플로잇을 실행해 취약점을 증명하는 오픈소스 AI 모의해킹 에이전트입니다. 증명하지 못하면 보고하지 않는 방식이며 명령줄에서 npx로 실행합니다. 최근 Git 워크트리 직접 스캔과 OpenAI 접근 권한 사전 확인이 추가됐습니다.",
+        "en": "Shannon is an open-source AI pentester that reads source code, finds attack paths and runs real exploits to prove vulnerabilities. It now scans Git worktrees and checks OpenAI access before scanning."
+      },
+      "takeaway": {
+        "ko": "실제 익스플로잇을 실행하므로 운영 환경이 아닌 스테이징에서 먼저 돌려 영향 범위를 확인해야 합니다.",
+        "en": "Run on staging first since it executes real exploits."
+      },
+      "metrics": {
+        "stars": 54627,
+        "forks": 6683,
+        "language": "TypeScript",
+        "starsGained": 1664,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "실제 익스플로잇을 실행해 취약점을 증명"
+        ],
+        "en": [
+          "runs real exploits to prove vulnerabilities"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "ec9656834597",
+      "source": "Hacker News",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "publishedAt": "2026-12-16T11:02:32.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "\"영상의학과 의사 양성 중단\" 10년 후, AI는 CT 전체 판독문의 81~93%에서 실패",
+        "en": "Ten years after \"stop training radiologists,\" AI fails 81–93% of full CT reports"
+      },
+      "summary": {
+        "ko": "힌턴의 발언 이후 10년, 현직 영상의학과 의사가 AI가 CT 전체 판독문의 81~93%에서 실패했다는 근거를 들어 자율 판독이 아직 멀었다고 주장했습니다. AI가 스캔 판독에서 의사를 맞먹는다는 보도와 현장 체감이 다르다는 지적으로 해커뉴스에서 555포인트를 얻었습니다.",
+        "en": "A working radiologist argues AI fails 81–93% of full CT reports, saying autonomous reporting is far off despite headlines that AI matches doctors on scans. It drew 555 points on Hacker News."
+      },
+      "takeaway": {
+        "ko": "AI 성능 주장은 개별 소견이 아닌 전체 보고서 단위로 측정했는지 확인해야 합니다.",
+        "en": "Check whether AI claims are measured per full report, not per finding."
+      },
+      "metrics": {
+        "points": 555,
+        "comments": 332
+      },
+      "highlights": {
+        "ko": [
+          "CT 전체 판독문의 81~93%에서 실패"
+        ],
+        "en": [
+          "fails 81–93% of full CT reports"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "a35e64376222",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=39128&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-16T18:35:23.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Opensky, OpenAI Skydive의 오픈소스 대안",
+        "en": "Opensky: an open-source alternative to OpenAI Skydive"
+      },
+      "summary": {
+        "ko": "Opensky는 macOS, Windows, Linux에서 음성이나 텍스트로 데스크톱을 제어하는 무료 AI 에이전트입니다. 앱 실행, 버튼 찾기, 클릭, 스크롤, 입력이 가능하고 클라우드 모델을 연결하거나 Ollama와 Whisper로 완전히 오프라인 실행할 수 있습니다. 기본 명령은 계정이나 API 키 없이 로컬에서 처리합니다.",
+        "en": "Opensky is a free agent controlling macOS, Windows and Linux desktops by voice or text. It can use cloud models or run fully offline with Ollama and Whisper, with no account or API key for basic commands."
+      },
+      "takeaway": {
+        "ko": "화면 데이터를 외부로 보내지 않는 오프라인 구성이 가능하나, 로컬 모델의 인식 정확도와 속도를 먼저 검증해야 합니다.",
+        "en": "Offline mode keeps screens local; verify local-model accuracy and speed."
+      },
+      "highlights": {
+        "ko": [
+          "완전히 오프라인 실행할 수 있습니다",
+          "계정이나 API 키 없이"
+        ],
+        "en": [
+          "run fully offline with Ollama and Whisper"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 327
+      }
+    },
+    {
+      "id": "73c9fddc2a5d",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=39132&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-16T19:51:56.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AI는 효과적인 문제 해결 연구 결과를 거스른다",
+        "en": "AI runs against decades of research on effective problem solving"
+      },
+      "summary": {
+        "ko": "50년 넘은 연구에 따르면 대부분의 문제에서 가장 어려운 단계는 풀 문제를 찾고 정의하는 일인데, 현재 AI는 이미 정의된 문제를 풀도록 훈련됩니다. 목표가 계속 바뀌는 작업에는 훈련과 평가 방식이 다른 협업 에이전트가 필요하다는 주장이며, 자동화 집중은 필연이 아닌 경영진의 선택이라고 봅니다.",
+        "en": "Research suggests the hardest step is defining the problem, yet AI is trained on well-defined ones. The piece argues tasks with shifting goals need collaborative agents, and automation focus is an executive choice."
+      },
+      "takeaway": {
+        "ko": "목표가 명확한 업무는 자동화 에이전트로, 목표가 유동적인 업무는 협업형으로 나눠 적용 대상을 고르는 기준으로 삼을 만합니다.",
+        "en": "Use goal clarity to split automation versus collaborative agent use."
+      },
+      "highlights": {
+        "ko": [
+          "풀 문제를 찾고 정의하는 일",
+          "목표가 계속 바뀌는 작업"
+        ],
+        "en": [
+          "defining the problem"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "레드팀",
+      "desc": {
+        "ko": "시스템의 허점을 찾기 위해 공격자 입장에서 모의 공격을 하는 팀입니다.",
+        "en": "A team that simulates attackers to find weaknesses in a system."
+      }
+    },
+    {
+      "term": "샌드박스",
+      "desc": {
+        "ko": "코드를 안전하게 실행하도록 외부와 분리해 둔 격리 공간입니다.",
+        "en": "An isolated space for running code safely, separate from everything else."
+      }
+    },
+    {
+      "term": "Harbor",
+      "desc": {
+        "ko": "AI 에이전트가 과제를 얼마나 잘 수행하는지 측정하는 평가 도구입니다.",
+        "en": "A tool for measuring how well AI agents complete tasks."
+      }
+    },
+    {
+      "term": "Fool's Gold",
+      "desc": {
+        "ko": "유해 요청에 그럴듯하지만 치명적 결함이 든 답을 내게 하는 AI 방어 기법입니다.",
+        "en": "A defense that makes AI give flawed answers to harmful requests."
+      }
+    },
+    {
+      "term": "Decepticon",
+      "desc": {
+        "ko": "공격 시나리오를 스스로 수행하는 오픈소스 레드팀 AI 에이전트입니다.",
+        "en": "An open-source AI agent that carries out red-team attacks on its own."
+      }
+    },
+    {
+      "term": "Shannon",
+      "desc": {
+        "ko": "웹과 API의 취약점을 실제 공격으로 증명하는 오픈소스 AI 모의해킹 도구입니다.",
+        "en": "An open-source AI pentesting tool that proves web and API flaws with real exploits."
+      }
+    },
+    {
+      "term": "Qwen4-35B-A3B",
+      "desc": {
+        "ko": "알리바바가 공개한 중형 언어 모델로, 일부 파라미터만 활성화해 효율을 높인 구조입니다.",
+        "en": "An Alibaba language model that activates only some parameters for efficiency."
+      }
+    }
+  ]
+}
