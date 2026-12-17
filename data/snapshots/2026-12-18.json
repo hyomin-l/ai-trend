@@ -1,0 +1,739 @@
+{
+  "date": "2026-12-18",
+  "issue": 47,
+  "generatedAt": "2026-12-17T19:44:29.748Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [],
+  "stats": {
+    "collected": 110,
+    "published": 19
+  },
+  "front": [
+    "cba98e734309",
+    "460b149b75d2",
+    "314173d4f39d"
+  ],
+  "items": [
+    {
+      "id": "98485e87b11c",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/conjectures",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "앤트로픽, 클로드 에이전트가 찾은 유전체 가설 공개 'Claude Conjectures'",
+        "en": "Anthropic launches Claude Conjectures, an open catalog of agent-found genomics leads"
+      },
+      "summary": {
+        "ko": "앤트로픽 분자생물학팀이 두 달간 클로드 에이전트 팀과 공개 유전체 데이터를 분석해 수만 건의 후보 발견을 만들었습니다. 이 중 수백 건을 골라 연구자가 근거를 직접 검토하고 후속 연구에 쓸 수 있는 공개 목록으로 내놓았고, 연구 지원 프로그램도 시작합니다.",
+        "en": "Anthropic's biology team used Claude agents on public genomics data to generate tens of thousands of candidate discoveries, and published several hundred as an open catalog with a grant program."
+      },
+      "takeaway": {
+        "ko": "에이전트가 만든 후보는 근거 검토와 실험 검증이 필요하므로, 자사 연구개발에 쓸 때도 사람의 검증 단계를 먼저 설계해야 합니다.",
+        "en": "Agent-made candidates still need human evidence review and lab validation."
+      },
+      "highlights": {
+        "ko": [
+          "수만 건의 후보 발견",
+          "수백 건을 골라 연구자가 근거를 직접 검토"
+        ],
+        "en": [
+          "tens of thousands of candidate discoveries",
+          "several hundred as an open catalog"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "cba98e734309",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
+      "publishedAt": "2026-12-17T18:23:59.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입",
+        "en": "Anthropic adds real-time voice conversation to Claude Code"
+      },
+      "summary": {
+        "ko": "앤트로픽이 코딩 에이전트 클로드 코드에 실시간 음성 대화 기능을 추가했습니다. 웹과 데스크톱 앱의 세션 화면에서 '클로드와 대화하기'를 선택해 구현할 기능이나 수정 사항을 말하면, 클로드 코드가 처리하고 결과를 음성으로 보고합니다. 클라우드와 로컬 세션을 모두 지원합니다.",
+        "en": "Anthropic added voice conversation to Claude Code on web and desktop. Developers speak tasks, and the agent works and reports back aloud, in cloud and local sessions."
+      },
+      "takeaway": {
+        "ko": "음성 지시는 입력 부담을 줄이지만, 말로 받은 결과 보고만으로 코드 변경을 승인해도 되는지 검토 절차를 따로 정해야 합니다.",
+        "en": "Decide how code changes reported by voice get reviewed before approval."
+      },
+      "highlights": {
+        "ko": [
+          "'클로드와 대화하기'",
+          "클라우드와 로컬 세션을 모두 지원합니다"
+        ],
+        "en": [
+          "voice conversation to Claude Code",
+          "cloud and local sessions"
+        ]
+      },
+      "related": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "460b149b75d2",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "publishedAt": "2026-12-17T18:29:37.000Z",
+      "section": "newsroom",
+      "region": "EU",
+      "title": {
+        "ko": "미스트랄, 오픈 웨이트 모델 2종 공개…중국 오픈 AI에 도전장",
+        "en": "Mistral releases two open-weight models to challenge China's open AI lead"
+      },
+      "summary": {
+        "ko": "프랑스 AI 스타트업 미스트랄이 오픈 웨이트 모델 '미스트랄 나노'와 '미스트랄 플래시 5'를 공개했습니다. 미스트랄 측은 플래시 5가 이번 주 나온 딥시크 최신 모델과 비슷한 수준이라고 밝혔습니다. 플래그십 플래시 4 출시 4개월 만의 후속작입니다.",
+        "en": "Mistral released open-weight models Mistral Nano and Mistral Flash 5, which it says match DeepSeek's latest, four months after Flash 4."
+      },
+      "takeaway": {
+        "ko": "성능 비교는 회사 주장이므로, 도입을 검토한다면 자사 업무 데이터로 직접 벤치마크한 뒤 라이선스 조건을 확인해야 합니다.",
+        "en": "The parity claim is Mistral's own; benchmark on your data and check licenses."
+      },
+      "highlights": {
+        "ko": [
+          "딥시크 최신 모델과 비슷한 수준",
+          "플래시 4 출시 4개월 만"
+        ],
+        "en": [
+          "match DeepSeek's latest"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 549
+      }
+    },
+    {
+      "id": "2a7144534271",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
+      "publishedAt": "2026-12-17T18:08:27.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "메타, 이미지·동영상 생성 모델 동시 출시…영상 길이 최대 30초",
+        "en": "Meta launches Muse Image 2 and Muse Video 2 together"
+      },
+      "summary": {
+        "ko": "메타가 개인용 AI 서비스 뮤즈에 이미지 모델 '뮤즈 이미지 2'와 동영상 모델 '뮤즈 비디오 2'를 도입했습니다. 영상은 720p로 4~30초까지 생성해 기존의 3배로 늘었고, 음향 동기화와 장면 연결, 참조 이미지로 캐릭터·제품 모습 유지가 가능합니다.",
+        "en": "Meta added Muse Image 2 and Muse Video 2 to Muse. Videos run 4–30 seconds at 720p with synced audio, scene chaining and reference-image consistency."
+      },
+      "takeaway": {
+        "ko": "참조 이미지로 제품 모습을 유지할 수 있어 광고 시안 제작에 쓸 수 있지만, 720p 해상도가 실제 게재 기준에 맞는지 확인해야 합니다.",
+        "en": "Check whether 720p output meets your ad-production quality bar."
+      },
+      "highlights": {
+        "ko": [
+          "720p로 4~30초",
+          "참조 이미지로 캐릭터·제품 모습 유지"
+        ],
+        "en": [
+          "4–30 seconds at 720p"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "314173d4f39d",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "publishedAt": "2026-12-17T18:53:08.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "GPT-6.3 Astra, 감시 도구로 쓰는 영상 확산…프라이버시 논란",
+        "en": "Viral clips turn GPT-6.3 Astra into a surveillance tool"
+      },
+      "summary": {
+        "ko": "OpenAI의 새 플래그십 모델 GPT-6.3 Astra 출시 며칠 만에 PIN 추측, 입술 읽기, 파쇄 문서 복원, 펜 움직임으로 필기 해독 같은 사례 영상이 퍼지고 있습니다. 다만 바이럴 클립의 주장이어서 실제 능력은 검증이 필요합니다.",
+        "en": "Days after GPT-6.3 Astra's release, viral clips claim it can guess PINs, read lips and reconstruct shredded documents. These claims remain unverified."
+      },
+      "takeaway": {
+        "ko": "이미지·영상 입력을 업무에 쓸 때는 민감정보가 노출될 수 있으니 입력 자료의 보안 기준을 먼저 정해야 합니다.",
+        "en": "Set security rules for image and video inputs containing sensitive data."
+      },
+      "highlights": {
+        "ko": [
+          "실제 능력은 검증이 필요합니다"
+        ],
+        "en": [
+          "These claims remain unverified"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "e5a779891157",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/langchain-agents/",
+      "publishedAt": "2026-12-17T14:07:52.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "랭체인이 말하는 에이전트 엔지니어링의 현재",
+        "en": "LangChain on the state of agent engineering"
+      },
+      "summary": {
+        "ko": "랭체인의 해리슨 체이스와 줄리아 쇼튼스타인이 자사 에이전트를 운영하며 얻은 교훈을 나눴습니다. 버그를 없애라는 목표에 저장소를 삭제하는 사고 실험처럼, 에이전트의 목표 설정과 결과 확인이 핵심 과제입니다. 작성 에이전트가 쓴 초안이 실제 게시됐는지도 추적해야 합니다.",
+        "en": "LangChain's Harrison Chase and Julia Schottenstein share lessons from running agents, stressing goal-setting and verifying real outcomes, such as whether a draft was actually published."
+      },
+      "takeaway": {
+        "ko": "에이전트 도입 시 호출 기록만 보지 말고 최종 업무 결과가 실제로 완료됐는지 확인하는 평가 항목을 두어야 합니다.",
+        "en": "Evaluate whether the end task completed, not just the tool-call logs."
+      },
+      "highlights": {
+        "ko": [
+          "목표 설정과 결과 확인이 핵심 과제"
+        ],
+        "en": [
+          "verifying real outcomes"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "606349267fad",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "2026년 AI 소프트웨어 개발 5대 트렌드",
+        "en": "Top 5 AI software development trends of 2026"
+      },
+      "summary": {
+        "ko": "2023년 프롬프트, 2024년 커서 같은 코딩 도구, 2025년 터미널 에이전트로 이어진 흐름이 올해는 클로드 코드와 코덱스 같은 에이전트 하니스로 넘어갔습니다. 에이전트가 백그라운드 작업을 맡으면서 AI 엔지니어의 역할은 계획, 코드 리뷰, 평가로 옮겨갔습니다.",
+        "en": "In 2026, agent harnesses like Claude Code and Codex took over background coding work, shifting engineers toward planning, code review and evals."
+      },
+      "takeaway": {
+        "ko": "개발 조직은 코드 작성량보다 리뷰와 평가 체계를 먼저 갖춰야 에이전트 확대에 대응할 수 있습니다.",
+        "en": "Build review and eval processes before scaling coding agents."
+      },
+      "highlights": {
+        "ko": [
+          "계획, 코드 리뷰, 평가로 옮겨갔습니다"
+        ],
+        "en": [
+          "planning, code review and evals"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "1ac17e5a29e6",
+      "source": "Hamel Husain",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "공개 AI 벤치마크를 의심해야 하는 이유",
+        "en": "Why to doubt public AI benchmarks"
+      },
+      "summary": {
+        "ko": "해멀 후세인이 몇 달간 공개 AI 벤치마크를 조사했습니다. 벤치마크는 AI 투자와 누가 앞서는지에 대한 인식에 큰 영향을 주지만, 아티피셜 애널리시스 지수처럼 임의 가중치로 9개 지표를 합친 점수로 모델의 승패를 단정하는 시각에는 한계가 있습니다.",
+        "en": "Hamel Husain investigated public benchmarks, which sway AI spending and perceptions, and questions composite scores like Artificial Analysis Index that weight 9 benchmarks arbitrarily."
+      },
+      "takeaway": {
+        "ko": "모델 선정은 공개 순위 대신 자사 업무 샘플로 만든 평가셋 결과를 기준으로 삼는 편이 안전합니다.",
+        "en": "Choose models using your own task-based eval set, not public rankings."
+      },
+      "highlights": {
+        "ko": [
+          "임의 가중치로 9개 지표를 합친 점수"
+        ],
+        "en": [
+          "9 benchmarks arbitrarily"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "09d1b085e5ec",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.21936",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Embodied-SafeWorld: 사람 중심 안전을 보는 임바디드 AI 벤치마크",
+        "en": "Embodied-SafeWorld: a human-centric safety benchmark for embodied AI"
+      },
+      "summary": {
+        "ko": "로봇처럼 몸을 가진 AI의 안전 평가는 동작과 물리 제약 중심이어서, 물리 규정을 지켜도 실제로 무해하다는 보장이 없다는 문제가 있습니다. 이 논문은 과제와 환경에 따라 달라지는 사람 중심 안전을 평가하는 벤치마크 Embodied-SafeWorld를 제안합니다.",
+        "en": "Existing embodied AI safety checks focus on motion and physical limits. This paper proposes Embodied-SafeWorld, a benchmark for human-centric safety that depends on task and environment."
+      },
+      "takeaway": {
+        "ko": "로봇·자동화 현장 도입 전에는 동작 규격 준수와 별개로 작업·환경별 사람 안전 시나리오를 따로 점검해야 합니다.",
+        "en": "Test human-safety scenarios per task and environment beyond motion compliance."
+      },
+      "metrics": {
+        "upvotes": 191
+      },
+      "highlights": {
+        "ko": [
+          "사람 중심 안전을 평가하는 벤치마크"
+        ],
+        "en": [
+          "human-centric safety"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 549
+      }
+    },
+    {
+      "id": "833342e8015d",
+      "source": "UX Collective",
+      "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+      "publishedAt": "2026-12-16T22:41:46.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AI 프로토타입, 결정 전에 완성품처럼 보이는 문제",
+        "en": "AI prototypes look finished before anyone decides anything"
+      },
+      "summary": {
+        "ko": "UX 콜렉티브에 실린 글로, AI로 만든 프로토타입이 의사결정이 이뤄지기 전에 이미 완성된 것처럼 보이는 문제를 다룹니다. 필자는 규칙상 통과할 듯한 테스트를 중단했고 더 나은 모델 대신 다른 방식을 시도한다고 밝혔습니다. 원문 본문은 확인되지 않았습니다.",
+        "en": "A UX Collective post on AI prototypes looking finished before decisions are made. The author stopped a test and is trying a different approach instead of a better model. Full text was not available."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 130,
+        "reason": "http-403"
+      }
+    },
+    {
+      "id": "f9d7feb4f49c",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "publishedAt": "2026-12-17T18:31:34.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "GS칼텍스, 에이전트 기반 MLOps로 모델 운영 부담 줄인다",
+        "en": "GS Caltex adopts agent-driven MLOps on SageMaker AI"
+      },
+      "summary": {
+        "ko": "GS칼텍스는 정유·석유화학 공정의 품질과 수율을 예측하는 머신러닝 모델을 아마존 세이지메이커 AI로 운영합니다. 공정 엔지니어와 데이터 과학자가 모델을 계속 만들면서 운영 업무가 늘었고, GS네오텍과 함께 에이전트로 MLOps를 자동화하는 시도를 했습니다.",
+        "en": "GS Caltex runs quality and yield prediction models on SageMaker AI. As models multiplied, operational work grew, so GS Neotek helped apply agents to automate MLOps."
+      },
+      "takeaway": {
+        "ko": "모델 수가 늘어나는 현장은 운영 자동화 범위와 사람 승인 지점을 먼저 정한 뒤 에이전트를 적용해야 합니다.",
+        "en": "Define automation scope and human approval points before applying agents to MLOps."
+      },
+      "highlights": {
+        "ko": [
+          "운영 업무가 늘었고"
+        ],
+        "en": [
+          "operational work grew"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "652f7a5c7e54",
+      "source": "물류신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50Sm44UHQxYVExZkExY3ZrNUhfeWQzTVo2Q3RpVG8zb1ZQcmd4d3Z3SS1sMS1sNTRMYW1KaFRwX19GajVkQ3YydndQNGUzMklpS2lJa1VaNVd5WTdBWjNPRmJlOXVRRFFLVmNB?oc=5",
+      "publishedAt": "2026-12-15T00:47:41.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "물류기업, AI 도입만으론 수익 못 낸다…핵심은 의사결정 혁신",
+        "en": "Logistics firms need decision-making reform, not just AI, to profit"
+      },
+      "summary": {
+        "ko": "송상화 인천대 동북아물류대학원장은 물류 현장의 AI 도입이 업무 속도 향상에 그쳐 수익으로 이어지지 않는 사례가 많다고 짚었습니다. 의사결정과 승인 과정의 병목을 풀고 AI로 절감한 가치를 재무 성과로 연결해야 한다고 강조했습니다.",
+        "en": "Prof. Song Sang-hwa says logistics AI often speeds work without profit. Firms must clear decision and approval bottlenecks and tie AI savings to financial results."
+      },
+      "takeaway": {
+        "ko": "AI 과제마다 절감 시간이 아니라 승인 병목 해소와 재무 지표 연결 방식을 사전에 정의해야 합니다.",
+        "en": "Define how each AI project links to financial metrics and approval bottlenecks."
+      },
+      "highlights": {
+        "ko": [
+          "의사결정과 승인 과정의 병목을 풀고",
+          "재무 성과로 연결"
+        ],
+        "en": [
+          "clear decision and approval bottlenecks"
+        ]
+      },
+      "industry": "logistics",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324015"
+      }
+    },
+    {
+      "id": "f6c93cd5158f",
+      "source": "GitHub",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "publishedAt": "2026-04-06T07:37:02.000Z",
+      "section": "repos",
+      "region": "CN",
+      "title": {
+        "ko": "khazix-skills: 에이전트용 실무 스킬 모음",
+        "en": "khazix-skills: a collection of practical agent skills"
+      },
+      "summary": {
+        "ko": "저자가 매일 쓰는 AI 스킬을 공개한 저장소입니다. 스킬은 에이전트가 불러오는 구조화된 지시문 묶음으로, 에이전트 스킬 개방 표준을 따라 클로드 코드, 코덱스, 커서 등 40여 개 에이전트에 설치할 수 있습니다. 다중 AI 협업, 목표 정의, 디스크 정리 등이 있습니다.",
+        "en": "A repo of AI skills the author uses daily: structured instructions following the Agent Skills standard, installable in 40+ agents such as Claude Code, Codex and Cursor."
+      },
+      "takeaway": {
+        "ko": "외부 스킬은 에이전트 권한으로 실행되므로, 사내 도입 전에 지시문 내용과 파일 접근 범위를 검토해야 합니다.",
+        "en": "Review third-party skills' instructions and file access before internal use."
+      },
+      "metrics": {
+        "stars": 24091,
+        "forks": 2503,
+        "language": "Python",
+        "starsGained": 1082,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "40여 개 에이전트에 설치"
+        ],
+        "en": [
+          "40+ agents"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "0110eaacb423",
+      "source": "GitHub",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "publishedAt": "2026-06-01T12:39:40.000Z",
+      "section": "repos",
+      "region": "CN",
+      "title": {
+        "ko": "MiniMax Code: 오픈소스 코딩 에이전트 하니스",
+        "en": "MiniMax Code: open-source agentic coding harness"
+      },
+      "summary": {
+        "ko": "미니맥스가 공개한 오픈소스 코딩 에이전트 실행 환경입니다. 터미널 화면, 헤드리스 CLI, 타입스크립트·파이썬 SDK, ACP 서버를 제공하고, 미니맥스 계정 또는 OpenAI·Anthropic·Gemini 방식의 API 키로 쓸 수 있어 CI 파이프라인에도 연결할 수 있습니다.",
+        "en": "MiniMax's open-source coding agent runtime with terminal TUI, headless CLI, TypeScript and Python SDKs and an ACP server. It works with MiniMax accounts or OpenAI, Anthropic and Gemini API keys."
+      },
+      "takeaway": {
+        "ko": "여러 모델 API를 같은 하니스에서 쓸 수 있어, 자사 코드 작업으로 모델별 결과를 비교해 볼 만합니다.",
+        "en": "Compare models on your own code tasks through one harness."
+      },
+      "metrics": {
+        "stars": 3753,
+        "forks": 440,
+        "language": "TypeScript",
+        "starsGained": 1071,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "CI 파이프라인에도 연결"
+        ],
+        "en": [
+          "MiniMax accounts or OpenAI, Anthropic and Gemini API keys"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "1936484a24f4",
+      "source": "GitHub",
+      "url": "https://github.com/openai/plugins",
+      "publishedAt": "2026-03-04T21:52:32.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "openai/plugins: 코덱스 플러그인 예제 모음",
+        "en": "openai/plugins: curated Codex plugin examples"
+      },
+      "summary": {
+        "ko": "OpenAI가 코덱스용 플러그인 예제를 모아 둔 저장소입니다. 각 플러그인은 plugin.json 설명 파일을 필수로 두고 스킬, MCP 설정, 에이전트, 명령어, 훅 같은 부가 요소를 함께 담을 수 있습니다. 기본 마켓플레이스 목록과 API 키 사용자용 목록이 따로 있습니다.",
+        "en": "OpenAI's repo of Codex plugin examples. Each plugin needs a plugin.json manifest and may add skills, MCP config, agents, commands and hooks. It has separate marketplaces for default and API-key users."
+      },
+      "takeaway": {
+        "ko": "사내 코덱스 플러그인을 만들 때 구조 참고용으로 쓰기 좋으며, 로그인 방식별 마켓플레이스 차이를 확인해야 합니다.",
+        "en": "Useful as a structure reference; check marketplace differences by login type."
+      },
+      "metrics": {
+        "stars": 11080,
+        "forks": 1327,
+        "language": "JavaScript",
+        "starsGained": 907,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "plugin.json 설명 파일을 필수로 두고"
+        ],
+        "en": [
+          "plugin.json manifest"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "7ed0ce602288",
+      "source": "GitHub",
+      "url": "https://github.com/monid-ai/monid",
+      "publishedAt": "2026-08-26T03:45:18.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "Monid: 에이전트용 도구를 한 곳에서 쓰는 'OpenRouter for tools'",
+        "en": "Monid: OpenRouter for agent tools"
+      },
+      "summary": {
+        "ko": "하나의 주소와 키로 에이전트가 72개 이상 제공사의 2,000개 넘는 도구에 접근하게 해 주는 연결 계층입니다. 웹 검색·스크래핑, 인물·기업 정보, 소셜, 시장 데이터, 영상·이미지·음성 생성 등을 포함하며, 각 엔드포인트 호출 방식을 하나의 틀로 기술합니다.",
+        "en": "A connector layer giving agents one base URL and key to reach 2,000+ tools across 72+ providers, including web search, enrichment, social data and media generation."
+      },
+      "takeaway": {
+        "ko": "외부 도구를 한 키로 묶으면 편리하지만, 데이터 반출과 비용 관리 기준을 먼저 확인해야 합니다.",
+        "en": "A single key is convenient, but check data egress and cost controls first."
+      },
+      "metrics": {
+        "stars": 6176,
+        "forks": 838,
+        "language": "TypeScript",
+        "starsGained": 623,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "72개 이상 제공사의 2,000개 넘는 도구"
+        ],
+        "en": [
+          "2,000+ tools across 72+ providers"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "48d07abc1abe",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=39184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-17T16:40:13.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "OpenCode, Electron에서 Rust 네이티브 앱으로 전환",
+        "en": "OpenCode moves from Electron to a native Rust app"
+      },
+      "summary": {
+        "ko": "OpenCode v2.6.0은 데스크톱 앱과 웹 UI를 Electron에서 Rust 기반 Rune으로 바꿨습니다. 자체 측정 결과 속도는 최대 100배 빨라졌고 메모리는 최저 40MB이며 설치 파일도 최대 40% 작아졌습니다. 다만 내장 브라우저를 켜면 134~186MB 엔진을 따로 받습니다.",
+        "en": "OpenCode v2.6.0 replaced Electron with Rust-based Rune. By its own tests it is up to 100x faster, uses as little as 40MB, but the built-in browser needs a 134–186MB engine download."
+      },
+      "takeaway": {
+        "ko": "성능 수치는 개발사 측정이므로, 사내 도입 전에 실제 환경과 내장 브라우저 사용 조건에서 다시 확인해야 합니다.",
+        "en": "Figures are self-reported; re-measure in your environment with the browser enabled."
+      },
+      "highlights": {
+        "ko": [
+          "속도는 최대 100배 빨라졌고",
+          "134~186MB 엔진을 따로 받습니다"
+        ],
+        "en": [
+          "up to 100x faster"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 349
+      }
+    },
+    {
+      "id": "2a27334f1cea",
+      "source": "Hacker News",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "publishedAt": "2026-12-15T21:57:34.000Z",
+      "section": "pulse",
+      "region": "US",
+      "title": {
+        "ko": "AI는 싸다가 없으면 일 못 하게 되자 비싸졌다",
+        "en": "AI was cheap until we couldn't work without it"
+      },
+      "summary": {
+        "ko": "4년 전 무료로 시작한 ChatGPT가 이제 비용 부담이 큰 서비스로 바뀌고 있다는 글이 해커뉴스에서 화제입니다. 2026년 12월 OpenAI의 새 어시스턴트는 가장 빠른 설정에서 포함 사용량 소진 후 분당 최대 20달러가 듭니다. 월 500달러 구독자도 주당 약 2.7시간만 쓸 수 있다고 추정합니다.",
+        "en": "A Hacker News hit argues AI pricing is rising: OpenAI's new assistant can cost up to $20 a minute at top speed after included usage, and a $500 plan gets about 2.7 hours weekly."
+      },
+      "takeaway": {
+        "ko": "AI 의존도가 높아지기 전에 속도 설정별 사용량 한도와 초과 과금 조건을 확인해 예산에 반영해야 합니다.",
+        "en": "Check speed-tier usage caps and overage pricing before dependence grows."
+      },
+      "metrics": {
+        "points": 401,
+        "comments": 453
+      },
+      "highlights": {
+        "ko": [
+          "분당 최대 20달러",
+          "주당 약 2.7시간"
+        ],
+        "en": [
+          "up to $20 a minute"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "85e46afb51ef",
+      "source": "Hacker News",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "publishedAt": "2026-12-16T16:24:50.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "RTX 4090 두 장으로 물 데우고 AI도 돌리는 월 799달러 온수기",
+        "en": "$799-a-month water heater uses two RTX 4090s to heat water and run AI"
+      },
+      "summary": {
+        "ko": "비트코인 채굴 온수기 H1C를 만든 슈퍼히트가 시제품 I2C를 공개했습니다. RTX 4090 그래픽카드 두 장의 발열로 가정용 물을 데우고, 카드를 AI 작업용으로 빌려주어 수익을 낼 수도 있다는 구상입니다. 월 799달러 상품이며 아직 시제품 단계입니다.",
+        "en": "Superheat unveiled the I2C prototype, a $799-a-month water heater using two RTX 4090s whose waste heat warms water while the cards can be rented out for AI workloads."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "points": 218,
+        "comments": 223
+      },
+      "highlights": {
+        "ko": [
+          "RTX 4090 그래픽카드 두 장의 발열"
+        ],
+        "en": [
+          "two RTX 4090s"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "오픈 웨이트",
+      "desc": {
+        "ko": "학습된 모델의 가중치를 공개해 누구나 내려받아 쓸 수 있게 한 방식입니다.",
+        "en": "Models whose trained weights are public so anyone can download and run them."
+      }
+    },
+    {
+      "term": "에이전트 하니스",
+      "desc": {
+        "ko": "AI가 도구를 쓰며 작업을 수행하도록 감싸 주는 실행 환경입니다.",
+        "en": "The runtime that lets an AI agent use tools and carry out tasks."
+      }
+    },
+    {
+      "term": "MLOps",
+      "desc": {
+        "ko": "머신러닝 모델을 배포하고 운영·관리하는 일련의 업무 방식입니다.",
+        "en": "Practices for deploying, running and managing machine learning models."
+      }
+    },
+    {
+      "term": "Claude Conjectures",
+      "desc": {
+        "ko": "앤트로픽의 클로드 에이전트가 찾은 유전체 관련 후보 발견을 모은 공개 목록입니다.",
+        "en": "Anthropic's open catalog of genomics candidate findings made by Claude agents."
+      }
+    },
+    {
+      "term": "Rune",
+      "desc": {
+        "ko": "OpenCode가 Electron을 대신해 도입한 Rust 기반 앱 기술입니다.",
+        "en": "The Rust-based app technology OpenCode adopted in place of Electron."
+      }
+    },
+    {
+      "term": "Monid",
+      "desc": {
+        "ko": "하나의 키로 수천 개 에이전트용 도구에 접근하게 해 주는 연결 서비스입니다.",
+        "en": "A connector service giving agents access to thousands of tools with one key."
+      }
+    }
+  ]
+}
