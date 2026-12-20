@@ -1,0 +1,651 @@
+{
+  "date": "2026-12-21",
+  "issue": 48,
+  "generatedAt": "2026-12-20T19:19:27.916Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [],
+  "stats": {
+    "collected": 110,
+    "published": 16
+  },
+  "front": [
+    "c42d35410246",
+    "3aeade938fba",
+    "7937d54a3be5"
+  ],
+  "items": [
+    {
+      "id": "c42d35410246",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "OpenAI, 밀레니엄 난제 또 하나 풀었다 주장",
+        "en": "OpenAI claims it solved another Millennium Prize problem"
+      },
+      "summary": {
+        "ko": "OpenAI가 수십 년간 풀리지 않은 수학 난제, 밀레니엄 문제 중 하나를 해결했다고 주장했습니다. 연구원 댄 로버츠가 X 게시물에서 온라인 수학 저장소를 갱신했다고 알렸습니다. 아직 검증 전이어서 수학계의 독립적인 증명 검토 결과가 확인되어야 합니다.",
+        "en": "OpenAI says it solved a Millennium Prize problem, announced via an X post by scientist Dan Roberts. It is unverified; mathematicians' review is still needed."
+      },
+      "takeaway": {
+        "ko": "AI의 수학 성과는 외부 검증이 끝나야 인정되므로, 업무 근거로 삼기 전 검증 결과를 확인해야 합니다.",
+        "en": "Wait for independent verification before relying on the claim."
+      },
+      "highlights": {
+        "ko": [
+          "밀레니엄 문제 중 하나를 해결했다고 주장했습니다",
+          "아직 검증 전이어서"
+        ],
+        "en": [
+          "solved a Millennium Prize problem",
+          "It is unverified"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 549
+      }
+    },
+    {
+      "id": "3aeade938fba",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "OpenAI, 영상까지 동시 처리하는 GPT-Live-1.2 공개",
+        "en": "OpenAI launches GPT-Live-1.2 with full-duplex video"
+      },
+      "summary": {
+        "ko": "OpenAI가 음성 모델 GPT-Live-1.2를 공개했습니다. 전이중 영상을 기본 지원해 ChatGPT가 듣고 말하고 보는 일을 동시에 처리합니다. 카메라로 가구 조립 과정을 비추면 단계별 안내를 받고, 표지판 번역도 할 수 있습니다.",
+        "en": "OpenAI's GPT-Live-1.2 natively supports full-duplex video, letting ChatGPT listen, speak and see at once, e.g. step-by-step furniture assembly help or sign translation."
+      },
+      "takeaway": {
+        "ko": "현장 작업 안내나 번역 업무에 쓸 수 있는지 소규모 파일럿으로 검증해 볼 만합니다.",
+        "en": "Pilot it for field guidance and translation tasks."
+      },
+      "highlights": {
+        "ko": [
+          "듣고 말하고 보는 일을 동시에 처리합니다",
+          "단계별 안내를 받고"
+        ],
+        "en": [
+          "listen, speak and see at once"
+        ]
+      },
+      "related": [
+        {
+          "source": "Latent Space",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "7937d54a3be5",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "OpenAI, AI 연구 에이전트에 대한 사람의 통제 수준 측정",
+        "en": "OpenAI measures human oversight of agent-run AI research"
+      },
+      "summary": {
+        "ko": "OpenAI가 AI 에이전트가 연구를 수행하는 환경에서 사람이 얼마나 통제권을 유지하는지 측정하는 글을 냈습니다. AI 역량만 키우고 이해 능력을 키우지 않으면 개발의 핵심 결정을 AI에 넘길 위험이 있다는 문제의식입니다. 안전 판단에는 근거 기반 결정이 중요하다고 밝혔습니다.",
+        "en": "OpenAI details how it measures human oversight when AI agents conduct research, warning that scaling capability without understanding risks handing key decisions to AI."
+      },
+      "takeaway": {
+        "ko": "사내 에이전트 도입 시 사람이 개입하는 지점을 어떻게 측정할지 먼저 정해 둘 필요가 있습니다.",
+        "en": "Define how to measure human review points for agents."
+      },
+      "highlights": {
+        "ko": [
+          "사람이 얼마나 통제권을 유지하는지 측정하는 글"
+        ],
+        "en": [
+          "measures human oversight"
+        ]
+      },
+      "related": [
+        {
+          "source": "Hacker News",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "source": "Hacker News",
+          "url": "https://dumpclaude.com/"
+        },
+        {
+          "source": "Interconnects",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "d7e1ba763c15",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "OpenAI, ChatGPT 인텔리전트 UI 구축기 공개",
+        "en": "OpenAI shares how it built Intelligent UI in ChatGPT"
+      },
+      "summary": {
+        "ko": "OpenAI가 ChatGPT의 인텔리전트 UI 구축 과정을 공개했습니다. 답변이 텍스트에 머물면 모델 능력을 다 쓰지 못한다는 문제의식에서, 어려운 개념은 도해로 설명하고 사용자가 행동하도록 돕는 도구를 모델이 직접 만들게 하는 방향입니다.",
+        "en": "OpenAI explains Intelligent UI in ChatGPT: since text limits what models can convey, they can draw diagrams to explain ideas and build tools that help users take action."
+      },
+      "takeaway": {
+        "ko": "사내 챗봇 답변을 텍스트 외 도표·도구 형태로 확장할 수 있는지 검토해 볼 만합니다.",
+        "en": "Consider diagram and tool outputs beyond text answers."
+      },
+      "highlights": {
+        "ko": [
+          "어려운 개념은 도해로 설명하고"
+        ],
+        "en": [
+          "draw diagrams to explain ideas"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "d87f48636811",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
+      "publishedAt": "2026-12-20T19:36:04.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "AI 과학자 검증 잇따라…측정 오류·위험 신호는 놓쳐",
+        "en": "AI scientist benchmarks show gaps in spotting measurement errors"
+      },
+      "summary": {
+        "ko": "스케일 랩스가 20여 개 대학·연구기관과 AI 에이전트의 과학 실험 수행 능력을 평가하는 벤치마크 FEAL을 공개했습니다. 9개 분야 90개 가상 실험으로 2317개 시험을 구성했고, AI는 실험 설계와 장비 조작은 잘했지만 측정 오류 발견과 결과에 따른 연구 방향 수정에서 한계를 보였습니다.",
+        "en": "Scale Labs' FEAL benchmark (90 virtual experiments, 2,317 tests, 9 fields) shows AI agents design experiments well but struggle to catch measurement errors or revise research direction."
+      },
+      "takeaway": {
+        "ko": "연구·실험 자동화에 에이전트를 쓴다면 측정 오류를 걸러 내는 사람의 검수 단계가 필요합니다.",
+        "en": "Keep human checks for measurement errors in agent workflows."
+      },
+      "highlights": {
+        "ko": [
+          "측정 오류 발견과 결과에 따른 연구 방향 수정에서 한계"
+        ],
+        "en": [
+          "struggle to catch measurement errors"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 549
+      }
+    },
+    {
+      "id": "b060433a3bc0",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "Databricks, 데이터 맥락 계층 Unity Ontology 오픈소스화",
+        "en": "Databricks open-sources Unity Ontology, a context layer for data"
+      },
+      "summary": {
+        "ko": "Databricks가 데이터의 맥락을 정리하는 계층인 Unity Ontology를 오픈소스로 공개했습니다. 이전 이름은 Genie Ontology이며, 지난달 나온 에이전트 Genie 신버전에 이은 조치입니다. 회사는 2360억 달러 가치로 40억 달러 투자를 유치했고 연환산 매출 80억 달러를 넘겼습니다.",
+        "en": "Databricks open-sourced Unity Ontology (formerly Genie Ontology), a data context layer, after a new Genie agent. It raised $4B at a $236B valuation, with an $8B+ revenue run-rate."
+      },
+      "takeaway": {
+        "ko": "에이전트가 사내 데이터를 이해하게 하려면 맥락 계층을 별도로 설계해야 하는지 검토해 볼 만합니다.",
+        "en": "Assess whether agents need a dedicated data context layer."
+      },
+      "highlights": {
+        "ko": [
+          "Unity Ontology를 오픈소스로 공개했습니다",
+          "40억 달러 투자를 유치했고"
+        ],
+        "en": [
+          "open-sourced Unity Ontology"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "4474ad40f155",
+      "source": "OpenAI Research",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "OpenAI, 취약점 검증이 보안 연구의 핵심이라 강조",
+        "en": "OpenAI: validating vulnerabilities is the core of security research"
+      },
+      "summary": {
+        "ko": "OpenAI가 Aardvark 개발 경험을 바탕으로 보안 연구 글을 냈습니다. 취약점은 찾는 것보다 실제 위협인지 검증하는 것이 어려웠고, 이 증거 생성이 Aardvark의 핵심이 되어 Codex Security로 발전해 Daybreak에 속하게 됐습니다. 영향도는 공격 신뢰도, 취약 시스템 수, 중요도의 곱으로 가늠합니다.",
+        "en": "Drawing on Aardvark, OpenAI says validating bugs is harder than finding them. That evidence work became Codex Security, now part of Daybreak; impact ≈ exploit reliability × vulnerable systems × importance."
+      },
+      "takeaway": {
+        "ko": "보안 점검에 AI를 쓴다면 탐지 건수보다 실제 악용 가능성을 입증하는 검증 절차를 확인해야 합니다.",
+        "en": "Check how AI security tools prove exploitability."
+      },
+      "highlights": {
+        "ko": [
+          "찾는 것보다 실제 위협인지 검증하는 것이 어려웠고"
+        ],
+        "en": [
+          "validating bugs is harder than finding them"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 549
+      }
+    },
+    {
+      "id": "97588228d67a",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AASIST4, 음성 딥페이크 탐지 일반화 성능 대규모 연구",
+        "en": "AASIST4: large-scale study of generalizing speech deepfake detection"
+      },
+      "summary": {
+        "ko": "음성 딥페이크 탐지기 AASIST4는 W2V-BERT 2.0 특징 추출부와 더 깊은 AASIST 그래프 구조를 결합해 40여 개 언어, 42개 데이터셋 2만 6천 시간으로 학습했습니다. 공개 벤치마크 15개 종합 EER 4.05%로 가장 좋은 비교 대상보다 4배 낮다고 합니다.",
+        "en": "AASIST4, trained on 26,000 hours from 42 corpora in 40+ languages, reaches a pooled EER of 4.05% on 15 public benchmarks, targeting detectors that fail on new generators, languages and channels."
+      },
+      "takeaway": {
+        "ko": "음성 사기 대응에 도입한다면 자사 통화 채널·언어 데이터로 성능을 따로 검증해야 합니다.",
+        "en": "Validate on your own call channels and languages."
+      },
+      "metrics": {
+        "upvotes": 94
+      },
+      "highlights": {
+        "ko": [
+          "종합 EER 4.05%",
+          "40여 개 언어, 42개 데이터셋"
+        ],
+        "en": [
+          "pooled EER of 4.05%"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 549
+      }
+    },
+    {
+      "id": "e8a3a402c6ac",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "Z.ai의 GLM 5.4, Amazon Bedrock에서 사용 가능",
+        "en": "Z.ai's GLM 5.4 now available on Amazon Bedrock"
+      },
+      "summary": {
+        "ko": "Z.ai의 최신 주력 모델 GLM 5.4가 Amazon Bedrock에 올라왔습니다. 코딩과 여러 단계 추론에 초점을 둔 모델로, 서버 운영 없이 토큰당 과금 API로 쓸 수 있습니다. 글은 콘솔 사용, Python 호출, 코딩 도구 OpenCode 연동 방법을 안내합니다.",
+        "en": "Z.ai's flagship GLM 5.4, focused on coding and multi-step reasoning, is on Amazon Bedrock via pay-per-token APIs. The post covers the console, Python calls and OpenCode integration."
+      },
+      "takeaway": {
+        "ko": "코딩 보조 모델을 바꿔 쓸 때는 자사 코드베이스에서 토큰당 비용 대비 품질을 비교해 봐야 합니다.",
+        "en": "Compare cost and quality on your own codebase."
+      },
+      "highlights": {
+        "ko": [
+          "서버 운영 없이 토큰당 과금 API로 쓸 수 있습니다"
+        ],
+        "en": [
+          "pay-per-token APIs"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "3ae58e52e327",
+      "source": "UX Collective",
+      "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
+      "publishedAt": "2026-12-20T10:44:24.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "인용만 되고 읽히지 않는 디자인 규칙들",
+        "en": "The design rules we cite but never read"
+      },
+      "summary": {
+        "ko": "디자인 규칙이 인용만 되고 실제로 확인되지 않는 문제를 다룬 글입니다. 항목 7개, 클릭 3번 같은 규칙과 1948년 초파리 실험 사례를 언급합니다. 원문 본문은 확인되지 않아 구체적인 주장은 알 수 없습니다.",
+        "en": "A UX Collective piece on design rules cited but never checked, mentioning seven items, three clicks and a 1948 fruit fly experiment. Only the teaser was available."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 155,
+        "reason": "http-403"
+      }
+    },
+    {
+      "id": "6639557687cc",
+      "source": "The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSm9vT1hjcjAzVmdVdnFuMW1HRU5JOE9QUHpHNzhfUE1RX1VWYlNQVGtvRE9nX192MVMxZml5bElfVXozaXR3Qm0tOWxrbHpMY1ptOFJ0TVFkR3E0c0dsVjVaeGx5X0NZTENlQTZZSHYxakVWZ0VJZkp2aGM5M0tGU1N3WlVnQlNCUkE?oc=5",
+      "publishedAt": "2026-12-19T19:19:19.000Z",
+      "section": "ax",
+      "region": "EU",
+      "title": {
+        "ko": "Körber, NVIDIA와 창고 디지털 트윈 구축 협력",
+        "en": "Körber partners with NVIDIA on warehouse digital twins"
+      },
+      "summary": {
+        "ko": "물류 자동화 업체 Körber가 NVIDIA와 협력해 창고 전체의 디지털 트윈을 만들기로 했습니다. Omniverse로 실제 운영을 가상에 그대로 옮겨, 물리 법칙 기반 시뮬레이션으로 창고 자동화 도입을 앞당긴다는 계획입니다. 효과 수치는 아직 제시되지 않았습니다.",
+        "en": "Körber will build digital twins of entire warehouses with NVIDIA Omniverse, using physics-based simulation to speed up automation adoption. No impact figures were given."
+      },
+      "takeaway": {
+        "ko": "창고 자동화 투자 전에 시뮬레이션으로 검증할 수 있는지, 실제 운영 데이터 연동 범위를 확인해야 합니다.",
+        "en": "Check how far real operating data can feed the twin."
+      },
+      "highlights": {
+        "ko": [
+          "창고 전체의 디지털 트윈",
+          "효과 수치는 아직 제시되지 않았습니다"
+        ],
+        "en": [
+          "digital twins of entire warehouses"
+        ]
+      },
+      "industry": "logistics",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://www.therobotreport.com/korber-collaborates-nvidia-warehouse-digital-twins/"
+      }
+    },
+    {
+      "id": "60d7134c14da",
+      "source": "Tomorrow's Publisher",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUFtdTVXVW5fcDJYUlZnYzg5bWFCZ3l4dC1YYjdXM1doNU5zS0hyMzVxRENaMU9Ta0traWFnaFFtM0w3aDMxSlJoOGxScndhS0dxYnJGSEMtOUpabDhSSVhtSlF0LWxuMi14Yy0ybk50OXhkWlRRMXNpVm5zRGVCTTVpZFdzWlYyaVlTYkN6WjJqQ05wS1RmakVHX0tXcjIwNGw1N2I3cnpZRm9MbGQtbHZORlA2OWdEeEdLQ1RpRWs3VDZVVEhwQVVITQ?oc=5",
+      "publishedAt": "2026-12-18T22:01:02.000Z",
+      "section": "ax",
+      "region": "US",
+      "title": {
+        "ko": "CNN, 뉴스룸 도구로 그래픽 1,500건 이상 시간 절감",
+        "en": "CNN says newsroom tool saved time on 1,500+ graphics"
+      },
+      "summary": {
+        "ko": "CNN이 뉴스룸 도구 하나로 1,500개가 넘는 그래픽 제작 시간을 줄였다고 밝혔습니다. 확인된 것은 제목 수준의 내용이며, 도구 이름과 절감 시간 등 세부 사항은 확인되지 않았습니다.",
+        "en": "CNN says one newsroom tool saved time on more than 1,500 graphics. Only the headline was available; tool details and time savings are unconfirmed."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "1,500개가 넘는 그래픽 제작 시간을 줄였다고"
+        ],
+        "en": [
+          "more than 1,500 graphics"
+        ]
+      },
+      "industry": "media",
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 86,
+        "reason": "google-news-no-public-link"
+      }
+    },
+    {
+      "id": "5133a256bb64",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "publishedAt": "2026-12-16T13:29:19.000Z",
+      "section": "repos",
+      "region": "EU",
+      "title": {
+        "ko": "Mistral, GPU 한 장에 돌아가는 NemoChonk 95B 프리뷰 공개",
+        "en": "Mistral previews NemoChonk-Nano-95B, runnable on one GPU"
+      },
+      "summary": {
+        "ko": "Mistral의 NemoChonk-Nano-95B-A7B-Preview는 전체 952억, 활성 67억 파라미터인 전문가 혼합(MoE) 모델입니다. H100 또는 H200 GPU 한 장에서 돌릴 수 있고 100만 토큰 문맥과 텍스트·이미지 입력을 지원합니다. 장문 문서와 에이전트 작업에 쓸 수 있으나 프리뷰라 자체 평가가 필요합니다.",
+        "en": "Mistral's NemoChonk-Nano-95B-A7B-Preview is a mixture-of-experts model (95.2B total, 6.7B active) running on one H100/H200, with 1M-token context and text+image input."
+      },
+      "takeaway": {
+        "ko": "프리뷰 모델이므로 자체 문서·업무로 성능을 검증한 뒤 단일 GPU 서빙 비용을 따져 봐야 합니다.",
+        "en": "Benchmark on your own tasks before costing single-GPU serving."
+      },
+      "metrics": {
+        "likes": 1914,
+        "downloads": 20465
+      },
+      "highlights": {
+        "ko": [
+          "H100 또는 H200 GPU 한 장에서 돌릴 수 있고",
+          "100만 토큰 문맥"
+        ],
+        "en": [
+          "running on one H100/H200"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "model-card",
+        "chars": 600
+      }
+    },
+    {
+      "id": "34a80f59c96e",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+      "publishedAt": "2026-12-20T19:57:17.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "앤트로픽, 클로드에 월급·은행 계좌 주는 방안까지 논의",
+        "en": "Anthropic staff discussed paying Claude a salary and bank account"
+      },
+      "summary": {
+        "ko": "FT에 따르면 앤트로픽 직원들이 AI가 의식을 갖게 될 경우를 가정해 클로드에 월급을 주고 은행 계좌를 열어 주는 방안까지 논의했습니다. 앤트로픽은 모두 가정일 뿐이며 클로드를 인간 동료와 동등하게 대우해야 한다고 보지 않는다고 밝혔습니다.",
+        "en": "The FT reports Anthropic staff discussed hypotheticals like paying Claude a salary and opening a bank account. Anthropic says they are hypothetical and it does not believe Claude should be treated as an equal."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "모두 가정일 뿐이며"
+        ],
+        "en": [
+          "hypothetical"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 599
+      }
+    },
+    {
+      "id": "fc105bbed308",
+      "source": "GitHub",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "publishedAt": "2026-09-28T22:57:22.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "cinetic, 코딩 에이전트가 감독하는 코드 기반 영상 제작",
+        "en": "cinetic: cinematic launch films from code, directed by a coding agent"
+      },
+      "summary": {
+        "ko": "cinetic은 코딩 에이전트가 감독을 맡아 코드로 제품 출시 영상과 모션 디자인을 만드는 TypeScript 오픈소스입니다. 제품 소개 영상이나 모션 그래픽을 코드로 제작하려는 팀이 쓸 수 있으나, 상세 사용법은 확인되지 않았습니다.",
+        "en": "cinetic is a TypeScript open-source project where a coding agent directs cinematic launch films and motion design made from code. Detailed usage was not available."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "stars": 6551,
+        "forks": 432,
+        "language": "TypeScript",
+        "starsGained": 3162,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "코딩 에이전트가 감독을 맡아 코드로 제품 출시 영상과 모션 디자인을 만드는"
+        ],
+        "en": [
+          "coding agent directs cinematic launch films"
+        ]
+      },
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 82,
+        "reason": "unsafe-address"
+      }
+    },
+    {
+      "id": "4f6bc478807e",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AI 서밋의 코드·텍스트 간극, Cegłowski의 관찰",
+        "en": "Cegłowski on the code/text divide in views of AI"
+      },
+      "summary": {
+        "ko": "Maciej Cegłowski는 AI 서밋 참가자 중 코딩 보조를 쓴 사람과 텍스트로만 접한 사람 사이에 뚜렷한 간극이 있었다고 적었습니다. 코드·데이터 작업자는 AI를 혁신 기술로 확신했고 인문사회 분야는 과장으로 보는 경향이 컸습니다.",
+        "en": "Maciej Cegłowski noted a sharp divide at an AI summit: coders and data workers were convinced AI is transformative, while humanities and social science participants tended to dismiss it as hype."
+      },
+      "takeaway": {
+        "ko": "사내 AI 확산 시 직무별로 체감 차이가 클 수 있어 직접 써 보는 경험을 먼저 제공할 필요가 있습니다.",
+        "en": "Let staff try AI hands-on; views differ by job type."
+      },
+      "highlights": {
+        "ko": [
+          "코딩 보조를 쓴 사람과 텍스트로만 접한 사람 사이에 뚜렷한 간극"
+        ],
+        "en": [
+          "a sharp divide"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 599
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "전이중",
+      "desc": {
+        "ko": "말을 끊지 않고 양쪽이 동시에 주고받을 수 있는 통신 방식입니다.",
+        "en": "A communication mode where both sides can send and receive at the same time."
+      }
+    },
+    {
+      "term": "FEAL",
+      "desc": {
+        "ko": "AI 에이전트가 과학 실험을 얼마나 잘 수행하는지 재는 평가 도구입니다.",
+        "en": "A benchmark that tests how well AI agents carry out scientific experiments."
+      }
+    },
+    {
+      "term": "Unity Ontology",
+      "desc": {
+        "ko": "기업 데이터의 의미와 관계를 정리해 AI가 이해하도록 돕는 계층입니다.",
+        "en": "A layer that organizes the meaning and relations of enterprise data so AI can understand it."
+      }
+    },
+    {
+      "term": "EER",
+      "desc": {
+        "ko": "탐지기가 진짜를 가짜로, 가짜를 진짜로 틀리는 비율이 같아지는 지점의 오류율입니다.",
+        "en": "The error rate where false accepts and false rejects are equal; lower is better."
+      }
+    },
+    {
+      "term": "디지털 트윈",
+      "desc": {
+        "ko": "실제 공간이나 설비를 컴퓨터 속에 똑같이 만든 가상 모형입니다.",
+        "en": "A virtual replica of a real place or equipment inside a computer."
+      }
+    },
+    {
+      "term": "Omniverse",
+      "desc": {
+        "ko": "NVIDIA가 만든 3D 가상 세계 시뮬레이션 플랫폼입니다.",
+        "en": "NVIDIA's platform for building and simulating 3D virtual worlds."
+      }
+    },
+    {
+      "term": "전문가 혼합(MoE)",
+      "desc": {
+        "ko": "여러 전문 모듈 중 일부만 골라 작동시켜 계산량을 줄이는 모델 구조입니다.",
+        "en": "A model design that activates only some expert modules per input to save compute."
+      }
+    },
+    {
+      "term": "OpenCode",
+      "desc": {
+        "ko": "AI 모델과 연결해 코딩을 도와주는 코딩 보조 도구입니다.",
+        "en": "A coding assistant tool that connects to AI models to help write code."
+      }
+    },
+    {
+      "term": "Codex Security",
+      "desc": {
+        "ko": "OpenAI가 만든 AI 기반 보안 취약점 점검 도구입니다.",
+        "en": "OpenAI's AI-based tool for finding and checking security vulnerabilities."
+      }
+    }
+  ]
+}
