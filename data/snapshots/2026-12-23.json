@@ -1,0 +1,794 @@
+{
+  "date": "2026-12-23",
+  "issue": 50,
+  "generatedAt": "2026-12-22T20:51:11.154Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [
+    "gnews-ax-en"
+  ],
+  "stats": {
+    "collected": 108,
+    "published": 20
+  },
+  "front": [
+    "02568edd5c6a",
+    "4f1781f0ccba",
+    "17308d4c212a"
+  ],
+  "items": [
+    {
+      "id": "02568edd5c6a",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Anthropic, AI 자기 개선에 '속도 제한' 시범 도입",
+        "en": "Anthropic pilots a speed limit on AI self-improvement"
+      },
+      "summary": {
+        "ko": "Anthropic이 AI로 더 강력한 AI를 만드는 속도에 '제한'을 두는 시범 운영 결과를 공유했습니다. 새 최첨단 모델은 14일 대기 기간 동안 안전 작업에만 쓰고 역량 연구에는 쓰지 않으며, 첫 대기 기간을 마쳤습니다. AI가 자기 개발을 맡을수록 사람이 통제권을 유지하려는 시도입니다.",
+        "en": "Anthropic shared results from its first 14-day waiting period, in which a new frontier model is used only for safety work, not capabilities research, to keep humans in the loop."
+      },
+      "takeaway": {
+        "ko": "자사 AI 거버넌스에도 신규 모델을 용도별로 단계 개방하는 유예 절차를 둘지 검토할 만합니다.",
+        "en": "Consider a staged-release waiting period in your AI governance."
+      },
+      "highlights": {
+        "ko": [
+          "14일 대기 기간 동안 안전 작업에만 쓰고"
+        ],
+        "en": [
+          "14-day waiting period"
+        ]
+      },
+      "related": [
+        {
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218769"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "4f1781f0ccba",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "publishedAt": "2026-12-22T13:27:18.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "Google, AI 검색으로 사이트 방문 '훨씬 줄었다' 인정",
+        "en": "Google admits AI search sends far fewer visitors to websites"
+      },
+      "summary": {
+        "ko": "Google이 AI 검색 기능 때문에 인용된 출처 사이트를 방문하는 사람이 훨씬 줄었다고 인정했습니다. 12월 15일 Google Cloud 블로그 글에서 나온 내용으로 지금은 삭제됐으며, 대부분의 웹사이트가 이런 상황을 전제로 만들어지지 않았다고 밝혔습니다.",
+        "en": "A now-deleted Google Cloud blog post from Dec 15 said far fewer people click through to sources cited by AI answers, and most sites were never built for this."
+      },
+      "takeaway": {
+        "ko": "자사 사이트의 검색 유입 비중과 AI 답변 인용 여부를 먼저 점검해 볼 필요가 있습니다.",
+        "en": "Check your site's search-referral share and AI citation exposure."
+      },
+      "highlights": {
+        "ko": [
+          "방문하는 사람이 훨씬 줄었다고 인정"
+        ],
+        "en": [
+          "far fewer people click through"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "17308d4c212a",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "publishedAt": "2026-12-22T19:43:10.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "수학자들, OpenAI·Anthropic에 '풀이 과정 공개하라' 압박",
+        "en": "Mathematicians challenge OpenAI to show its receipts"
+      },
+      "summary": {
+        "ko": "수학자들이 OpenAI와 Anthropic에 AI가 풀었다는 수학 난제의 풀이 과정을 공개하라고 요구했습니다. 두 회사가 주요 문제를 풀었다고 주장하면서도 과정을 충분히 보이지 않고, 최근 발표도 토요일 저녁 웹사이트 갱신으로 알렸다는 비판입니다.",
+        "en": "Mathematicians criticize OpenAI and Anthropic for claiming solutions to major math problems without showing their work, with the latest announced via a bland website update."
+      },
+      "takeaway": {
+        "ko": "AI 성과 주장은 검증 가능한 근거가 공개됐는지부터 확인하는 것이 안전합니다.",
+        "en": "Check whether AI claims come with verifiable evidence."
+      },
+      "highlights": {
+        "ko": [
+          "풀이 과정을 공개하라고 요구"
+        ],
+        "en": [
+          "without showing their work"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "aeb6ccc70b9b",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "OpenAI, GPT-6.3 Astra 기반 금융 특화 ChatGPT 업데이트",
+        "en": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra"
+      },
+      "summary": {
+        "ko": "OpenAI가 이달 공개한 GPT-6.3 Astra를 바탕으로 ChatGPT for Financial Services를 업데이트했습니다. 투자 기준에 맞는 기업을 찾는 Company Screeners와 더 정밀한 금융 검색을 추가해, 복잡한 금융 문서에서 정보를 찾아 종합하도록 모델을 훈련했습니다.",
+        "en": "OpenAI updated ChatGPT for Financial Services on GPT-6.3 Astra, adding Company Screeners and more precise financial search across complex financial documents."
+      },
+      "takeaway": {
+        "ko": "금융 문서 검색·종합 품질은 자사 보고서로 직접 시험해 정확도를 확인해야 합니다.",
+        "en": "Test its financial search accuracy on your own documents."
+      },
+      "highlights": {
+        "ko": [
+          "더 정밀한 금융 검색"
+        ],
+        "en": [
+          "more precise financial search"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "87b9db5b84a0",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.34628",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "스스로 조직하는 에이전트 팀, 집단지성 구현",
+        "en": "Self-managing agent teams achieve collective intelligence"
+      },
+      "summary": {
+        "ko": "여러 AI 에이전트가 협업할 때 역할과 팀 규모, 정보 흐름을 설계자나 조정자 한 명이 미리 정하는 방식의 한계를 짚은 논문입니다. 장기 작업에서는 진행 단계에 따라 알맞은 조직이 달라지므로, 팀이 스스로 일을 조직하는 접근을 제안합니다.",
+        "en": "This paper argues that fixing roles, team size or information flow in advance limits multi-agent systems on long tasks, and proposes teams that organize their own work."
+      },
+      "takeaway": {
+        "ko": "멀티에이전트 도입 시 역할을 고정할지 작업 중 조정할지 파일럿에서 비교해 볼 만합니다.",
+        "en": "Pilot fixed versus self-adjusting roles in multi-agent setups."
+      },
+      "metrics": {
+        "upvotes": 173
+      },
+      "highlights": {
+        "ko": [
+          "팀이 스스로 일을 조직하는 접근"
+        ],
+        "en": [
+          "teams that organize their own work"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 550
+      }
+    },
+    {
+      "id": "52693e90d2d2",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.18102",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "CyberPlayground, 에이전트 취약점 탐지 평가 벤치마크",
+        "en": "CyberPlayground: a benchmark for agentic vulnerability discovery"
+      },
+      "summary": {
+        "ko": "AI 에이전트가 소프트웨어 저장소의 보안 취약점을 찾는 능력을 평가하는 통제 가능한 벤치마크(성능 시험 도구) CyberPlayground를 제안한 논문입니다. 기존 평가는 사전학습 오염 위험과 합성 데이터의 낮은 현실성, 결과만 보는 한계가 있었다고 지적합니다.",
+        "en": "This paper introduces CyberPlayground, a controllable benchmark for AI agents auditing repositories for vulnerabilities, addressing contamination, realism and outcome-only evaluation."
+      },
+      "takeaway": {
+        "ko": "보안 점검 에이전트를 고를 때 공개 취약점 기반 점수만 믿지 말고 오염 여부를 확인해야 합니다.",
+        "en": "Don't trust known-CVE scores alone when picking security agents."
+      },
+      "metrics": {
+        "upvotes": 156
+      },
+      "highlights": {
+        "ko": [
+          "사전학습 오염 위험"
+        ],
+        "en": [
+          "controllable benchmark"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 550
+      }
+    },
+    {
+      "id": "ea0a5cfaebe2",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "publishedAt": "2026-12-22T19:42:53.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "SAP, Amazon Nova를 ABAP·사내 코드용으로 추가 학습",
+        "en": "How SAP post-trained Amazon Nova for ABAP and enterprise code"
+      },
+      "summary": {
+        "ko": "AWS와 SAP가 Amazon Nova 2 Lite를 추가 학습해 SAP 전용 언어 ABAP과 사내 기업 코드처럼 공개 데이터가 드문 영역의 성능을 다룬 사례입니다. 코드 생성 모델이 공개 코드 분포에 치우쳐 이런 언어에서 크게 떨어진다는 문제의식에서 출발했습니다.",
+        "en": "AWS and SAP post-trained Amazon Nova 2 Lite for ABAP and proprietary enterprise code, which public corpora cover sparsely and where code LLMs degrade sharply."
+      },
+      "takeaway": {
+        "ko": "사내 전용 언어를 쓴다면 범용 모델 성능을 먼저 측정한 뒤 추가 학습 필요를 판단해야 합니다.",
+        "en": "Benchmark general models on your in-house language before post-training."
+      },
+      "highlights": {
+        "ko": [
+          "공개 데이터가 드문 영역"
+        ],
+        "en": [
+          "public corpora cover sparsely"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 549
+      }
+    },
+    {
+      "id": "8fff96b7d482",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/atlassian/",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Atlassian CEO \"다크 팩토리는 허튼소리\"",
+        "en": "Atlassian CEO: Dark Factories Are Total Bullshit"
+      },
+      "summary": {
+        "ko": "Atlassian CEO Mike Cannon-Brookes가 사람 없이 돌아가는 다크 팩토리식 AI 개발론을 반박하는 Latent Space 팟캐스트입니다. 연 반복매출 70억 달러 규모의 회사가 에이전트와 함께 팀에 협업 맥락을 주는 방법을 다루며, 회의에 에이전트를 보내는 방식도 논의합니다.",
+        "en": "In a Latent Space episode, Atlassian CEO Mike Cannon-Brookes rejects fully human-free 'dark factories' and discusses giving teams context with agents, including agents in meetings."
+      },
+      "takeaway": {
+        "ko": "에이전트 도입은 무인화보다 팀 협업 맥락을 어떻게 연결할지부터 설계하는 편이 현실적입니다.",
+        "en": "Design how agents connect to team context before aiming for automation."
+      },
+      "highlights": {
+        "ko": [
+          "다크 팩토리식 AI 개발론을 반박"
+        ],
+        "en": [
+          "rejects fully human-free 'dark factories'"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "2861dbab71df",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "publishedAt": "2026-12-22T19:38:45.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "AWS Quick·Harvey로 사내 법무팀 에이전트 워크플로 구축",
+        "en": "Agentic workflows for in-house legal teams with AWS Quick and Harvey"
+      },
+      "summary": {
+        "ko": "AWS Quick과 법률 AI Harvey를 결합해 사내 법무팀의 반복 업무를 에이전트 워크플로로 처리하는 방법을 소개합니다. 계약서의 조기 해지 조항 확인, 준거법 파악, 조항 초안 작성처럼 문서 저장소와 이메일, 스프레드시트에 흩어진 일을 이어 줍니다.",
+        "en": "Shows how AWS Quick and Harvey can run agentic workflows for in-house legal teams, such as checking early termination clauses, governing law and drafting clauses."
+      },
+      "takeaway": {
+        "ko": "법무 업무에 적용하려면 문서 접근 권한과 검토자 확인 단계를 먼저 정해야 합니다.",
+        "en": "Define document access and reviewer sign-off before legal use."
+      },
+      "highlights": {
+        "ko": [
+          "흩어진 일을 이어 줍니다"
+        ],
+        "en": [
+          "agentic workflows for in-house legal teams"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 600
+      }
+    },
+    {
+      "id": "539461b4352c",
+      "source": "한국보험신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tX0Q3SnhkbDFvQVViLTRicDIzMUVZR0Mzcm5OREZjaHlVS0tjRy1VX2swNnlZT3BKWWxrYzJScGVURlpnTzkzeVZ3Q3lBWTdtYWZWUkdUc04teTAtMmd3WHVPMnZ0eXFUTFdJ0gFvQVVfeXFMUDF0LXZpZDlFT1hGN092Y1c0cEJsbG5qYzFJYlNNNGRFSEQ4RkVjbGFKM2pUdDZrdXY4WUNoVUQ4UFhkYkpuTDZTY1RCV1JCSHY3SFdaeEtKVDViSXJwLU9yNWtKbHYtenJRbkdZTkQ4?oc=5",
+      "publishedAt": "2026-12-22T10:31:57.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "하나금융, 금융 특화 AI 통합 플랫폼 'Hana AX Hub' 도입",
+        "en": "Hana Financial adopts finance-specific AI platform Hana AX Hub"
+      },
+      "summary": {
+        "ko": "하나금융티아이가 머신러닝부터 생성형 AI, 에이전틱 AI까지 한 환경에서 개발·운영하는 Hana AX Hub를 자체 개발했습니다. 하나은행을 시작으로 관계사에 순차 확대하며, 프로그래밍 지식이 없는 직원도 업무 경험을 토대로 AI 에이전트를 직접 만들 수 있게 설계했습니다.",
+        "en": "Hana TI built Hana AX Hub, a single environment for ML, generative AI and agents, rolling out from Hana Bank to affiliates; non-programmers can build agents themselves."
+      },
+      "takeaway": {
+        "ko": "비개발 직원이 만든 에이전트의 권한과 검수 체계를 함께 설계했는지 확인할 필요가 있습니다.",
+        "en": "Check governance for agents built by non-developers."
+      },
+      "highlights": {
+        "ko": [
+          "하나은행을 시작으로 관계사에 순차 확대"
+        ],
+        "en": [
+          "rolling out from Hana Bank to affiliates"
+        ]
+      },
+      "industry": "finance",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550,
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94596"
+      }
+    },
+    {
+      "id": "ca5bcc659636",
+      "source": "뉴데일리 경제",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1ZnlGT2Q5LTI5OE40OXhseFVIRWlxNE81S2ZFQ1I5dUoxNHNtUG9hSHpkYVFwZGxxcVFLdEVOYldteWE4RG1lRGxXTEdfVWpYOG1mSC1lek9wMTFwZF9Pc1FfRk5iQmgwbm45Y1paaGdpZEthRTlwV2hJVdIBgAFBVV95cUxPbVB4Wmc3R0ZDbWp0TEZudmhtbF9sMFJSdzZvVjVITGpzRXFYYVRCcm9RX1NpcktTMmhzdVBwWk11b3NmYThOaW45N1BmUWtORXhVWGQ2eWx5cDZnWUhhSGdtTGFGX0NQY1FnU1psc2htcWg1dUNUNEtYb3RXR1NxNA?oc=5",
+      "publishedAt": "2026-12-22T01:50:22.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "넥센타이어, 공장 물류에 피지컬 AI 도입…2027년 창녕공장 적용",
+        "en": "Nexen Tire brings physical AI to factory logistics, Changnyeong plant in 2027"
+      },
+      "summary": {
+        "ko": "넥센타이어가 KAIST 장영재 교수팀과 무인운반차와 자율주행로봇 등 공장 물류 설비를 통합 운영하는 'AI 로봇 오케스트레이터'를 개발 중입니다. 국책 과제 1차 연도 성과를 발표했고, 기존 설비를 활용해 2027년 창녕공장에 적용한 뒤 유럽공장까지 확대할 계획입니다.",
+        "en": "Nexen Tire and KAIST are developing an AI robot orchestrator that runs AGVs and robots together, using existing equipment, for Changnyeong in 2027 and later Europe."
+      },
+      "takeaway": {
+        "ko": "기존 설비를 그대로 쓰는 방식이라 현 설비와의 연동 범위부터 검증하는 것이 중요합니다.",
+        "en": "Verify how well it integrates with existing equipment."
+      },
+      "highlights": {
+        "ko": [
+          "2027년 창녕공장에 적용한 뒤 유럽공장까지 확대"
+        ],
+        "en": [
+          "Changnyeong in 2027"
+        ]
+      },
+      "industry": "logistics",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550,
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250121.html"
+      }
+    },
+    {
+      "id": "ffb9fb2b11ba",
+      "source": "에너지신문",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kTVBUakRJRkQ3d3hOVXlJcUU1UkVZUVZ2RFN5ZXZtRkQ0SUpfaUFYVS1VZkFnTUJwbEttS3ZCUmJpdWd5WkV3dlRFQTBFWU9YSVluWmFxRHMzRUxYRUJuVHlzaWVJdVFscDVuZ1ZIaFZhQQ?oc=5",
+      "publishedAt": "2026-12-22T13:13:24.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "충북TP, 제조 AI 현장 적용 협의체 가동",
+        "en": "Chungbuk TP launches working group for manufacturing AI adoption"
+      },
+      "summary": {
+        "ko": "충북테크노파크가 제조 AI 현장 적용 지원 사업 실무자 협의체를 열고 협력 체계를 가동했습니다. 총 16억 원을 투입해 융합바이오 제조기업 20개사를 지원하며, 수요·공급기업과 컨설턴트 약 90명이 Manu MLOps 플랫폼 활용법과 AI 솔루션 개발 후 검증 절차를 익힙니다.",
+        "en": "Chungbuk TP launched a working group for a 1.6 billion won program supporting 20 manufacturers; about 90 participants learn the Manu MLOps platform and validation steps."
+      },
+      "takeaway": {
+        "ko": "AI 솔루션 개발 후 검증 절차를 사업 설계 단계부터 포함하는 점을 참고할 만합니다.",
+        "en": "Note that validation steps are built into the program from the start."
+      },
+      "highlights": {
+        "ko": [
+          "총 16억 원을 투입해 융합바이오 제조기업 20개사를 지원"
+        ],
+        "en": [
+          "1.6 billion won program supporting 20 manufacturers"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600,
+        "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=222600"
+      }
+    },
+    {
+      "id": "8898dc1fb352",
+      "source": "GitHub",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "publishedAt": "2026-03-10T01:51:06.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "heygen-com/hyperframes: HTML로 영상을 만드는 오픈소스 편집기",
+        "en": "heygen-com/hyperframes: open-source AI video editor built on HTML"
+      },
+      "summary": {
+        "ko": "HeyGen이 공개한 오픈소스(Apache 2.0) AI 영상 편집 프레임워크입니다. HTML·CSS·JavaScript와 미디어로 영상을 코드처럼 작성해 렌더링하며, 영상을 설명하거나 기존 영상을 리메이크하면 프레임 단위로 수정 가능한 프로젝트를 만듭니다. 사람과 에이전트 모두를 위해 설계됐습니다.",
+        "en": "HeyGen's Apache 2.0 framework renders video from HTML, CSS and JavaScript. Describe or remake a video to get a frame-editable project, built for both people and agents."
+      },
+      "takeaway": {
+        "ko": "홍보·교육 영상을 에이전트로 반복 생성하는 업무에 시험해 보되 렌더링 품질을 먼저 확인해야 합니다.",
+        "en": "Pilot it for repeatable video work and check render quality."
+      },
+      "metrics": {
+        "stars": 112105,
+        "forks": 10525,
+        "language": "TypeScript",
+        "starsGained": 7969,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "프레임 단위로 수정 가능한 프로젝트"
+        ],
+        "en": [
+          "frame-editable project"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 600
+      }
+    },
+    {
+      "id": "46def5ec6933",
+      "source": "GitHub",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "publishedAt": "2025-12-23T14:04:45.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "kalil0321/reverse-api-engineer: 웹사이트를 API로 바꾸는 도구",
+        "en": "kalil0321/reverse-api-engineer: turn websites into APIs"
+      },
+      "summary": {
+        "ko": "웹사이트와 목표를 주면 브라우저가 사이트를 방문하는 동안 네트워크 트래픽을 HAR 파일로 기록하고, 설정한 모델이 이를 읽어 Python·TypeScript·Go 등으로 동작하는 API 클라이언트를 만들어 주는 도구입니다. 직접 탐색하거나 AI 에이전트가 대신 탐색할 수 있습니다.",
+        "en": "Give it a site and goal; a browser or agent visits it, traffic is captured as HAR, and your model writes a working API client in Python, TypeScript, Go and more."
+      },
+      "takeaway": {
+        "ko": "공식 API가 없는 사이트에 쓰기 전에 이용약관과 접근 허용 여부를 확인해야 합니다.",
+        "en": "Check site terms before scraping undocumented endpoints."
+      },
+      "metrics": {
+        "stars": 7584,
+        "forks": 772,
+        "language": "Python",
+        "starsGained": 1089,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "API 클라이언트를 만들어 주는 도구"
+        ],
+        "en": [
+          "writes a working API client"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "readme",
+        "chars": 599
+      }
+    },
+    {
+      "id": "034013e7bb1d",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "publishedAt": "2026-12-18T05:31:50.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "NVIDIA Nemotron-Labs Cascade-3 30B-A3B 공개",
+        "en": "NVIDIA releases Nemotron-Labs Cascade-3-30B-A3B"
+      },
+      "summary": {
+        "ko": "NVIDIA가 에이전트형 코딩에 맞춘 오픈 모델을 공개했습니다. 전체 300억 개 매개변수 중 30억 개만 활성화하는 전문가 혼합(MoE) 구조이며, 소프트웨어 개발·터미널 사용·보안·3D 제작 등 약 100만 개의 환경과 과제로 학습했습니다. 코딩 에이전트 구축에 쓸 수 있습니다.",
+        "en": "NVIDIA's open 30B mixture-of-experts model activates 3B parameters and was trained on nearly 1M environments and tasks, aimed at agentic coding."
+      },
+      "takeaway": {
+        "ko": "활성 매개변수가 작아 자체 서버 운영 후보가 될 수 있으니 사내 코드 과제로 성능을 검증해 보세요.",
+        "en": "Validate it on internal coding tasks for self-hosting."
+      },
+      "metrics": {
+        "likes": 824,
+        "downloads": 11344
+      },
+      "highlights": {
+        "ko": [
+          "30억 개만 활성화하는 전문가 혼합(MoE) 구조"
+        ],
+        "en": [
+          "activates 3B parameters"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "model-card",
+        "chars": 600
+      }
+    },
+    {
+      "id": "53dcb33cbd44",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "publishedAt": "2026-12-10T21:32:05.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "Meta Superintelligence Labs, Muse Glimmer 1.5 30B 공개",
+        "en": "Meta Superintelligence Labs releases Muse Glimmer 1.5 30B"
+      },
+      "summary": {
+        "ko": "Meta Superintelligence Labs가 12월 공개한 300억 개 매개변수 언어 모델로, 이미지를 이해하는 별도 인식 인코더를 갖췄습니다. Apache 2.0 라이선스이며 BF16 전체 정밀도 가중치로 배포됩니다. 주요 추론 엔진이 정식 지원하기 전까지는 별도 시작 가이드를 따라야 합니다.",
+        "en": "Meta Superintelligence Labs' 30B language model with a dedicated perception encoder, Apache 2.0, BF16 weights. Upstream engine support is pending, so a getting-started guide is needed."
+      },
+      "takeaway": {
+        "ko": "상용 활용 전에 추론 엔진 정식 지원 여부와 서버 사양을 확인해야 합니다.",
+        "en": "Check engine support and hardware needs before production use."
+      },
+      "metrics": {
+        "likes": 1456,
+        "downloads": 36579
+      },
+      "highlights": {
+        "ko": [
+          "Apache 2.0 라이선스"
+        ],
+        "en": [
+          "Apache 2.0"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "model-card",
+        "chars": 600
+      }
+    },
+    {
+      "id": "89ef39eb0c8b",
+      "source": "Hacker News",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "publishedAt": "2026-12-22T15:58:09.000Z",
+      "section": "pulse",
+      "region": "EU",
+      "title": {
+        "ko": "Mistral, 과학자를 위한 연구팀 'Mistral Discovery' 출범",
+        "en": "Mistral launches Mistral Discovery for scientists"
+      },
+      "summary": {
+        "ko": "Mistral AI가 개방형·주권형 최첨단 AI로 과학적 발견을 앞당기는 연구팀 Mistral Discovery를 출범했습니다. 분야 과학자와 AI 연구자, 엔지니어로 구성되며 CNRS·INRIA·CERN 등과 협력합니다. 재현성과 공개 도구를 강조하고 양자물리 시뮬레이션 등에 AI를 접목합니다.",
+        "en": "Mistral AI launched Mistral Discovery, a team of scientists, researchers and engineers working with CNRS, INRIA and CERN on reproducible, open AI for science."
+      },
+      "takeaway": {
+        "ko": "연구개발 부서의 AI 활용을 검토한다면 재현성과 공개 도구 접근성을 평가 기준으로 삼을 만합니다.",
+        "en": "Use reproducibility and open tooling as R&D evaluation criteria."
+      },
+      "metrics": {
+        "points": 971,
+        "comments": 198
+      },
+      "highlights": {
+        "ko": [
+          "CNRS·INRIA·CERN 등과 협력"
+        ],
+        "en": [
+          "CNRS, INRIA and CERN"
+        ]
+      },
+      "related": [
+        {
+          "source": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39514&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "eac6358bcb59",
+      "source": "Hacker News",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "publishedAt": "2026-12-21T00:41:17.000Z",
+      "section": "pulse",
+      "region": "US",
+      "title": {
+        "ko": "\"Anthropic의 최종 목표는 법과 암호로 강제하는 AI 가드레일\"",
+        "en": "Anthropic's Endgame: AI guardrails enforced by law, verified by cryptography"
+      },
+      "summary": {
+        "ko": "한 필자가 지난 여름 이후 Anthropic의 연구 논문, 정책 글, 로비 문서, Dario Amodei의 에세이, 17일 공개된 FlashProve를 묶어 읽은 분석 글입니다. 개별로는 평범한 안전 발표지만 함께 보면 법·감사·암호기술로 첨단 AI 개발 자격을 정하는 계획이라는 주장입니다.",
+        "en": "A writer reads Anthropic's recent papers, policy posts, filings, essays and FlashProve together and argues they form a plan for laws, auditors and cryptography to decide who builds advanced AI."
+      },
+      "takeaway": {
+        "ko": "개인 해석이므로 규제 대응 계획에는 Anthropic의 공식 문서로 사실 여부부터 확인해야 합니다.",
+        "en": "This is one author's reading; verify against official documents."
+      },
+      "metrics": {
+        "points": 604,
+        "comments": 220
+      },
+      "highlights": {
+        "ko": [
+          "법·감사·암호기술로 첨단 AI 개발 자격을 정하는 계획"
+        ],
+        "en": [
+          "laws, auditors and cryptography"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "bbec445fdb07",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=39517&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-22T18:31:55.000Z",
+      "section": "pulse",
+      "region": "US",
+      "title": {
+        "ko": "Claude Opus 5.6, 예외 아니면 데이터 보관 필수",
+        "en": "Claude Opus 5.6 requires data retention unless exempt"
+      },
+      "summary": {
+        "ko": "Anthropic이 Claude Opus 5.6을 쓰려면 API와 클라우드 모두 데이터 보관이 기본 요건이라고 밝혔습니다. 데이터 미보관(ZDR) 설정을 쓰던 곳도 자격 여부를 전환 전에 확인해야 하며, 자격이 없으면 보관을 켤 때까지 요청에 오류가 납니다. Opus 5.6과 Sonnet 5.6은 구조화된 출력의 스키마 일치 보장도 사라졌습니다.",
+        "en": "Opus 5.6 requires data retention on Anthropic's API and clouds; non-exempt ZDR users get errors until enabled. Opus and Sonnet 5.6 also drop schema-conformance guarantees for structured output."
+      },
+      "takeaway": {
+        "ko": "보안 정책상 데이터 미보관이 필요한 업무라면 Opus 5.6 전환 전에 ZDR 자격부터 확인해야 합니다.",
+        "en": "Confirm ZDR eligibility before moving zero-retention workloads."
+      },
+      "highlights": {
+        "ko": [
+          "전환 전에 확인해야 하며",
+          "보관을 켤 때까지 요청에 오류"
+        ],
+        "en": [
+          "errors until enabled"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 333
+      }
+    },
+    {
+      "id": "b24e11b22363",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218746",
+      "publishedAt": "2026-12-22T18:08:06.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "앤트로픽에 개발자 반발…코드 삭제 제안 깃허브 역대 최다 반응",
+        "en": "Developer backlash hits Anthropic as code-deletion PR draws record reactions"
+      },
+      "summary": {
+        "ko": "Anthropic이 17일 공개한 프로그래밍 언어 Rattle 저장소에 코드 1327만 줄을 모두 삭제하자는 풍자성 제안이 올라와, 이모지 반응 1만4000건과 댓글 1400건 이상으로 깃허브 역대 최다 반응을 기록했습니다. AI 연구 제한 정책에 대한 개발자 반발로 읽힙니다.",
+        "en": "A satirical PR to delete all 13.27M lines of Anthropic's Rattle language repo drew over 14,000 reactions and 1,400 comments, a GitHub record, amid backlash over AI research limits."
+      },
+      "takeaway": {
+        "ko": "Anthropic 소프트웨어 사용을 제한하는 라이선스까지 등장했으니 도입 전 라이선스 조건을 확인해야 합니다.",
+        "en": "Review licensing terms before adopting Anthropic-related tools."
+      },
+      "highlights": {
+        "ko": [
+          "1만4000건",
+          "깃허브 역대 최다 반응"
+        ],
+        "en": [
+          "over 14,000 reactions"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "다크 팩토리",
+      "desc": {
+        "ko": "사람 없이 자동화만으로 돌아가는 무인 공장 방식입니다.",
+        "en": "A fully automated, human-free factory approach."
+      }
+    },
+    {
+      "term": "벤치마크",
+      "desc": {
+        "ko": "모델의 성능을 같은 기준으로 비교하는 시험 도구입니다.",
+        "en": "A standard test for comparing model performance."
+      }
+    },
+    {
+      "term": "에이전틱 AI",
+      "desc": {
+        "ko": "스스로 판단하고 여러 단계의 업무를 수행하는 AI입니다.",
+        "en": "AI that decides and carries out multi-step tasks on its own."
+      }
+    },
+    {
+      "term": "피지컬 AI",
+      "desc": {
+        "ko": "로봇이나 설비 같은 실제 장비를 움직이는 AI입니다.",
+        "en": "AI that controls physical equipment such as robots."
+      }
+    },
+    {
+      "term": "전문가 혼합(MoE)",
+      "desc": {
+        "ko": "여러 전문 모듈 중 일부만 골라 쓰는 효율적인 모델 구조입니다.",
+        "en": "A model design that activates only some specialist modules per request."
+      }
+    },
+    {
+      "term": "ZDR",
+      "desc": {
+        "ko": "AI 업체가 입력한 데이터를 저장하지 않도록 하는 설정입니다.",
+        "en": "A setting where the AI provider does not store your data."
+      }
+    },
+    {
+      "term": "Rattle",
+      "desc": {
+        "ko": "Anthropic이 17일 공개한 새 프로그래밍 언어입니다.",
+        "en": "A new programming language Anthropic released on the 17th."
+      }
+    },
+    {
+      "term": "ABAP",
+      "desc": {
+        "ko": "SAP 시스템에서 쓰는 전용 프로그래밍 언어입니다.",
+        "en": "SAP's proprietary programming language."
+      }
+    }
+  ]
+}
