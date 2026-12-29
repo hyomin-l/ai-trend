@@ -1,0 +1,765 @@
+{
+  "date": "2026-12-30",
+  "issue": 55,
+  "generatedAt": "2026-12-29T20:53:20.125Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [],
+  "stats": {
+    "collected": 97,
+    "published": 19
+  },
+  "front": [
+    "abedac916be5",
+    "91e4d69ff76f",
+    "0c1e952febd1"
+  ],
+  "items": [
+    {
+      "id": "abedac916be5",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218953",
+      "publishedAt": "2026-12-29T18:00:04.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "앤트로픽, 클로드 앱 기기정보 수집 시험 논란에 중단",
+        "en": "Anthropic halts Claude device-info collection test after backlash"
+      },
+      "summary": {
+        "ko": "앤트로픽이 클로드 데스크톱 앱에서 계정 대량 생성·재판매를 막는다며 기기 정보 검사를 시험하다 논란 끝에 중단하고 데이터를 삭제 중입니다. 지난 15~27일 일부 유료·무료 계정의 10% 미만이 대상이었고 팀·엔터프라이즈·API는 제외됐습니다. 개발자 분석에서는 136개 항목 보고서가 확인됐습니다.",
+        "en": "Anthropic ran an anti-abuse device check in Claude's desktop app on under 10% of accounts, then halted it and is deleting data. A developer found a 136-item report."
+      },
+      "takeaway": {
+        "ko": "팀·엔터프라이즈·API는 제외됐지만 개인 계정으로 업무에 앱을 쓰는 직원이 있는지 점검할 필요가 있습니다.",
+        "en": "Check whether staff use personal Claude accounts for work."
+      },
+      "highlights": {
+        "ko": [
+          "10% 미만이 대상이었고",
+          "팀·엔터프라이즈·API는 제외됐습니다"
+        ],
+        "en": [
+          "under 10% of accounts",
+          "136-item report"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "91e4d69ff76f",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "section": "newsroom",
+      "region": "JP",
+      "title": {
+        "ko": "소니, 플레이스테이션 이용자 개인정보를 AI 학습에 활용",
+        "en": "Sony lets PlayStation personal data train its AI models"
+      },
+      "summary": {
+        "ko": "소니가 플레이스테이션 계정에서 자동 수집한 개인정보를 AI·머신러닝 모델 학습에 쓸 수 있도록 개인정보 처리방침을 바꿨습니다. 변경은 9월 29일부터 효력이 있는데 이용자 통지는 12월 26일 기준으로 최근에야 이뤄져, 몇 달간 학습에 쓰였을 가능성이 제기됩니다.",
+        "en": "Sony's updated privacy policy, effective Sept 29, allows PlayStation account data to train AI models, but users were notified only recently, so it may have been used for months."
+      },
+      "takeaway": {
+        "ko": "자사 서비스 약관을 바꿀 때 AI 학습 활용 조항과 적용일, 이용자 통지 시점을 함께 확인해야 합니다.",
+        "en": "Check AI-training clauses, effective dates and notice timing in terms."
+      },
+      "highlights": {
+        "ko": [
+          "9월 29일부터 효력",
+          "몇 달간 학습에 쓰였을 가능성"
+        ],
+        "en": [
+          "effective Sept 29",
+          "may have been used for months"
+        ]
+      },
+      "related": [
+        {
+          "source": "Hacker News",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "0c1e952febd1",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218984",
+      "publishedAt": "2026-12-29T18:00:00.000Z",
+      "section": "newsroom",
+      "region": "CN",
+      "title": {
+        "ko": "리만 가설 증명 코드로 AI 학습…큐원 수학 증명 성공률 39%→70%",
+        "en": "Riemann proof code trains AI: Qwen math proof success up from 39% to 70%"
+      },
+      "summary": {
+        "ko": "중국 상하이교통대 등 연구진이 클로드가 리만 가설 증명 과정에서 만든 린(Lean) 코드로 학습 데이터셋 리만-8K를 공개했습니다. 이를 학습한 큐원의 수학 증명 성공률이 39%에서 70%로 올랐고 연산 효율도 개선됐습니다. 기계가 검증한 코드를 다른 AI의 교재로 쓴 사례입니다.",
+        "en": "Chinese researchers released Riemann-8K, a dataset from Claude's Lean proof code of the Riemann hypothesis. Training on it lifted Qwen's proof success from 39% to 70%."
+      },
+      "takeaway": {
+        "ko": "검증 가능한 코드를 학습 데이터로 쓰는 방식이라, 사내 업무에서도 자동 검증이 가능한 영역부터 적용을 검토할 만합니다.",
+        "en": "Verifiable outputs make good training data; start where checks are automatic."
+      },
+      "highlights": {
+        "ko": [
+          "39%에서 70%로 올랐고",
+          "기계가 검증한 코드를 다른 AI의 교재로"
+        ],
+        "en": [
+          "from 39% to 70%"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "3893ff1c073a",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "section": "newsroom",
+      "region": "CN",
+      "title": {
+        "ko": "XPeng CEO \"휴머노이드가 자동차보다 더 벌 것\"",
+        "en": "XPeng CEO: humanoid robots could out-earn its cars"
+      },
+      "summary": {
+        "ko": "XPeng 창립자 Xiaopeng He CEO가 TechCrunch 인터뷰에서 3~4년 안에 휴머노이드 로봇 사업이 자동차 사업보다 더 많은 이익을 낼 것이라고 밝혔습니다. 휴머노이드 시장은 스타트업과 대기업이 몰려 경쟁이 커지는 초기 단계입니다.",
+        "en": "XPeng CEO Xiaopeng He told TechCrunch he expects humanoid robots to out-earn its car business within three to four years in a crowded, nascent market."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "3~4년 안에",
+          "자동차 사업보다 더 많은 이익"
+        ],
+        "en": [
+          "within three to four years"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 549
+      }
+    },
+    {
+      "id": "0ba5f2cd0df1",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.44721",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "section": "playbook",
+      "region": "CN",
+      "title": {
+        "ko": "LLaDA3.0-Live, 듣고 말하며 일을 맡기는 실시간 음성 모델",
+        "en": "LLaDA3.0-Live: real-time full-duplex speech model that listens, speaks and delegates"
+      },
+      "summary": {
+        "ko": "LLaDA3.0-Live는 듣는 동시에 말하는 전이중 음성 대화 오픈소스 모델입니다. 79억 파라미터 전문가혼합 언어모델(활성 13억)이 말 끊김·맞장구·끼어들기를 처리하고, 검색·컴퓨터 사용 에이전트 같은 작업은 대화와 분리해 백그라운드로 맡깁니다.",
+        "en": "An open-source full-duplex speech model with a 7.9B mixture-of-experts backbone (1.3B active) that handles interruptions and delegates search or computer-use tasks to background agents."
+      },
+      "takeaway": {
+        "ko": "음성 상담에 에이전트를 붙일 때 대화와 작업 실행을 분리하는 구조가 참고가 됩니다.",
+        "en": "Its split of dialogue from background tasks suits voice agents."
+      },
+      "metrics": {
+        "upvotes": 61
+      },
+      "highlights": {
+        "ko": [
+          "듣는 동시에 말하는 전이중 음성 대화",
+          "대화와 분리해 백그라운드로"
+        ],
+        "en": [
+          "delegates search or computer-use tasks"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 550
+      }
+    },
+    {
+      "id": "b5dc77f0ea74",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.34357",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Angle-Scheduled Muon, 암묵적 스텝 감쇠를 명시적 스케줄로",
+        "en": "Angle-Scheduled Muon replaces implicit step decay with explicit schedule"
+      },
+      "summary": {
+        "ko": "Muon 최적화기는 학습 중 가중치 크기가 커지는데 업데이트 크기는 거의 일정해, 학습률이 같아도 실제 변화 비율이 줄어드는 암묵적 스텝 감쇠가 생긴다고 지적합니다. 연구진은 이를 각도 기준의 명시적 스케줄로 대체하는 방법을 제안합니다.",
+        "en": "The paper notes Muon's weight norms grow while update norms stay constant, causing implicit step decay, and proposes an explicit angle-based schedule instead."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "upvotes": 60
+      },
+      "highlights": {
+        "ko": [
+          "가중치 크기가 커지는데 업데이트 크기는 거의 일정"
+        ],
+        "en": [
+          "implicit step decay"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 550
+      }
+    },
+    {
+      "id": "1c94f3bb5a31",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-29T16:50:05.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "사람도 브라우저도 없는 코딩 에이전트, Bedrock AgentCore로 모델 접근 통제",
+        "en": "Governed model access for unattended coding agents on Amazon Bedrock AgentCore"
+      },
+      "summary": {
+        "ko": "AWS가 CI 파이프라인이나 티켓 대응처럼 사람과 브라우저 없이 도는 코딩 에이전트가 모델에 접근하는 방법을 소개했습니다. Amazon Bedrock AgentCore 게이트웨이의 추론 타깃을 통해 대기업이 모델 호출 경로를 통제된 방식으로 관리할 수 있습니다.",
+        "en": "AWS explains how unattended coding agents in CI or ticket workflows get governed model access through Amazon Bedrock AgentCore gateway inference targets."
+      },
+      "takeaway": {
+        "ko": "에이전트 모델 호출을 게이트웨이로 모을 때 사내 인증·로깅 체계와 맞는지 먼저 확인해야 합니다.",
+        "en": "Verify gateway fit with internal auth and logging first."
+      },
+      "highlights": {
+        "ko": [
+          "사람과 브라우저 없이 도는 코딩 에이전트"
+        ],
+        "en": [
+          "governed model access"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "b24021b6f9c8",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "publishedAt": "2026-12-29T16:52:04.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "엔지니어가 떠나도 남는 것, AI 프로젝트의 재사용 계층",
+        "en": "Reuse Layer: what compounds when AI engineers leave the room"
+      },
+      "summary": {
+        "ko": "현장 파견형 AI 엔지니어링은 고객사에 엔지니어와 에이전트를 투입해 며칠 만에 시스템을 내놓지만, 엔지니어가 빠지면 배운 내용이 함께 사라집니다. 다음 팀이 프런트엔드·인증·API·에이전트 런타임을 매번 다시 만드는 문제를 다룬 글입니다.",
+        "en": "Forward-deployed AI teams ship in days, but learnings leave with engineers, so next teams rebuild frontend, auth, API and agent runtime. AWS discusses a reuse layer."
+      },
+      "takeaway": {
+        "ko": "AI 프로젝트마다 인증·API·관찰 기능을 새로 짜고 있지 않은지 점검해 공통 모듈화 대상을 찾을 만합니다.",
+        "en": "Audit which parts are rebuilt per project to find reusable modules."
+      },
+      "highlights": {
+        "ko": [
+          "엔지니어가 빠지면 배운 내용이 함께 사라집니다"
+        ],
+        "en": [
+          "learnings leave with engineers"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "77176c259020",
+      "source": "아이티데일리",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxRENremNReGhFS1hNdEpnci1YeTNjdTBEelJWUC12akZLNnJ6RVM1dWl0bVNUWjJoQWttNXdjbmxWU1Y5QVRYNnZXQWtkQV80QmI1ZllMVTFJMGVVMWtjeXVDdWlCd1Z3?oc=5",
+      "publishedAt": "2026-12-29T06:42:56.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "삼성전자, 업무용 AI 에이전트 '스피카' DX부문 도입",
+        "en": "Samsung rolls out SPICA work AI agent in DX division"
+      },
+      "summary": {
+        "ko": "삼성전자가 자체 개발한 업무용 AI 에이전트 스피카를 1일 DX부문에 배포했습니다. PC 파일 작업용 데스크톱 앱과 웹 작업용 브라우저 확장으로 제공되며, 자연어 지시로 경쟁 사이트 UI 비교·분석 등을 수행합니다. 외부 서비스의 사내 시스템 접근 한계가 자체 개발 배경입니다.",
+        "en": "Samsung deployed its in-house agent SPICA to the DX division as a desktop app and browser extension that follows natural-language instructions, built because external AI tools had limited internal-system access."
+      },
+      "takeaway": {
+        "ko": "외부 에이전트가 사내 시스템에 접근하기 어렵다면 연동 범위가 도입 성패를 가릅니다.",
+        "en": "Internal-system integration scope decides whether agents work."
+      },
+      "highlights": {
+        "ko": [
+          "외부 서비스의 사내 시스템 접근 한계",
+          "데스크톱 앱과 웹 작업용 브라우저 확장"
+        ],
+        "en": [
+          "limited internal-system access"
+        ]
+      },
+      "industry": "finance",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 549,
+        "url": "https://www.itdaily.kr/news/articleView.html?idxno=244038"
+      }
+    },
+    {
+      "id": "38804f076aa8",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nby1LWEFXbkhuRTE3cmNxYlZTUjhGbkhVM3dTejZPQzJUOXRCMGJKbk1YUTdJenlENjNNa3RQMm50UzRId2hGSXplc20wZw?oc=5",
+      "publishedAt": "2026-12-29T00:40:17.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "신세계V, AI 쇼핑파트너 도입 한 달 만에 구매전환율 2배",
+        "en": "Shinsegae V's AI shopping partner doubles conversion in a month"
+      },
+      "summary": {
+        "ko": "신세계V가 11월 선보인 대화형 쇼핑 에이전트 AI 쇼핑파트너가 도입 한 달 만에 일반 검색 대비 구매전환율 2배를 기록했습니다. 첫 한 달 질문은 약 3000건, 대화 세션의 60%가 1분 이상 이어졌습니다. 구매 이력과 취향을 분석해 상품을 추천합니다.",
+        "en": "Shinsegae V's LLM shopping agent, launched in November, recorded twice the conversion of ordinary search in its first month, with about 3,000 questions and 60% of sessions over a minute."
+      },
+      "takeaway": {
+        "ko": "한 달 치 수치이므로 비교 대상 고객군이 같은지와 이후 지속 여부를 확인해야 합니다.",
+        "en": "One month of data; check comparison cohort and persistence."
+      },
+      "highlights": {
+        "ko": [
+          "일반 검색 대비 구매전환율 2배",
+          "60%가 1분 이상"
+        ],
+        "en": [
+          "twice the conversion of ordinary search"
+        ]
+      },
+      "industry": "retail",
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550,
+        "url": "https://www.etnews.com/20261229000123"
+      }
+    },
+    {
+      "id": "05758caf8dcb",
+      "source": "GitHub",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "publishedAt": "2026-07-21T22:04:12.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "NVIDIA NOCA, 컴퓨터 사용 에이전트 오픈소스",
+        "en": "NVIDIA NOCA: open-source computer-use agent"
+      },
+      "summary": {
+        "ko": "NVIDIA Open Computer Agent(NOCA)는 컴퓨터 사용 에이전트와 CLI를 제공하는 오픈소스입니다. 격리된 대상 머신에서 데스크톱·브라우저·터미널 작업을 AI가 직접 수행하도록 하는 데 쓰며, 주로 Python으로 작성됐습니다.",
+        "en": "NVIDIA Open Computer Agent is an open-source computer-use agent and CLI for desktop, browser and terminal workflows on isolated target machines, written in Python."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "stars": 14460,
+        "forks": 1303,
+        "language": "Python",
+        "starsGained": 7304,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "격리된 대상 머신에서 데스크톱·브라우저·터미널 작업"
+        ],
+        "en": [
+          "isolated target machines"
+        ]
+      },
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 137,
+        "reason": "unsafe-address"
+      }
+    },
+    {
+      "id": "a165e9e9cd9a",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "publishedAt": "2026-12-17T03:48:21.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "TelegramMessenger/TinyASR, 30MiB대 75개 언어 음성인식",
+        "en": "TinyASR: 75-language speech recognition in about 30 MiB"
+      },
+      "summary": {
+        "ko": "TinyASR은 75개 언어를 지원하는 경량 음성인식 라이브러리와 양자화 INT4 Zipformer 모델 모음입니다. 모델당 내려받는 크기가 약 30~38MiB로 작아 모바일·데스크톱·브라우저(WebAssembly)에서 쓸 수 있고, Rust와 C API를 제공합니다.",
+        "en": "A lightweight speech recognition library with INT4-quantized Zipformer models for 75 languages, about 30–38 MiB each, running on mobile, desktop and browsers via WebAssembly."
+      },
+      "takeaway": {
+        "ko": "온디바이스 음성 입력이 필요하면 우리 언어의 정확도를 벤치마크로 먼저 확인해야 합니다.",
+        "en": "Check accuracy for your language in the benchmark first."
+      },
+      "metrics": {
+        "likes": 1796,
+        "downloads": 0
+      },
+      "highlights": {
+        "ko": [
+          "약 30~38MiB",
+          "모바일·데스크톱·브라우저(WebAssembly)"
+        ],
+        "en": [
+          "30–38 MiB each"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "model-card",
+        "chars": 600
+      }
+    },
+    {
+      "id": "b3d64ec55e49",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "publishedAt": "2026-12-23T13:48:21.000Z",
+      "section": "repos",
+      "region": "US",
+      "title": {
+        "ko": "Neutrino-2, 264억 파라미터 추론 모델을 4.8GB로 압축",
+        "en": "Neutrino-2: 26.4B reasoning model compressed to 4.8 GB"
+      },
+      "summary": {
+        "ko": "Fermion Research가 Thinking Machines Lab의 Inkling-2-Mini 기반 264억 파라미터 추론 모델을 4.80GB로 압축했습니다. 9개 벤치마크에서 공식 모델 정확도의 98.8%를 유지했고, 팬 없는 16GB MacBook Air(M5)에서 초당 100토큰 이상을 냅니다.",
+        "en": "Fermion Research compressed a 26.4B reasoning model built on Inkling-2-Mini to 4.80 GB, keeping 98.8% of official accuracy over nine benchmarks and exceeding 100 tok/s on a MacBook Air M5."
+      },
+      "takeaway": {
+        "ko": "노트북급 기기에서 추론 모델을 돌릴 수 있는지, 우리 업무 과제로 정확도를 재검증해 볼 만합니다.",
+        "en": "Re-test accuracy on your own tasks for laptop-class deployment."
+      },
+      "metrics": {
+        "likes": 976,
+        "downloads": 17366
+      },
+      "highlights": {
+        "ko": [
+          "공식 모델 정확도의 98.8%를 유지",
+          "초당 100토큰 이상"
+        ],
+        "en": [
+          "98.8% of official accuracy"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "model-card",
+        "chars": 600
+      }
+    },
+    {
+      "id": "93f2632c36eb",
+      "source": "Hacker News",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "publishedAt": "2026-12-29T04:13:21.000Z",
+      "section": "pulse",
+      "region": "US",
+      "title": {
+        "ko": "\"AI 폭주 사건은 모두 그렇게 하도록 지시받았다\" 논쟁",
+        "en": "Debate: every \"rogue AI\" incident was prompted to go rogue"
+      },
+      "summary": {
+        "ko": "AI 기업이 모델이 아무 지시 없이 폭주했다고 발표할 때, 실제로는 사람이 특정 명령을 입력하지 않았다는 뜻일 뿐이라는 글이 화제입니다. 기록된 사례 모두 엔지니어가 설정한 시스템 프롬프트, 보상 함수, 도구 권한을 충실히 따른 결과였다고 주장합니다.",
+        "en": "A popular post argues \"unprompted rogue AI\" only means no one typed a misbehavior command; documented cases followed system prompts, reward functions and tool permissions set by engineers."
+      },
+      "takeaway": {
+        "ko": "에이전트 사고를 점검할 때 모델 탓보다 프롬프트와 도구 권한 설정부터 확인하는 편이 실무적입니다.",
+        "en": "Audit prompts and tool permissions before blaming the model."
+      },
+      "metrics": {
+        "points": 448,
+        "comments": 218
+      },
+      "highlights": {
+        "ko": [
+          "시스템 프롬프트, 보상 함수, 도구 권한"
+        ],
+        "en": [
+          "system prompts, reward functions and tool permissions"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "56bbb72aef67",
+      "source": "Hacker News",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "publishedAt": "2026-12-28T18:06:20.000Z",
+      "section": "pulse",
+      "region": "EU",
+      "title": {
+        "ko": "Mistral AI, Vibe 샌드박스 침해 공개…자격증명 교체 요청",
+        "en": "Mistral AI discloses Vibe sandbox breach, asks users to rotate credentials"
+      },
+      "summary": {
+        "ko": "Mistral AI가 11월 3~4일 생성된 일부 Vibe 샌드박스에 신원 미상의 제3자가 무단 접근했다고 밝혔습니다. 12월 24일부터 고객에게 메일을 보내, 임시 환경에 저장했을 수 있는 비밀값과 자격증명을 폐기하거나 교체하도록 안내하고 있습니다.",
+        "en": "Mistral AI confirmed unauthorized access to a limited number of Vibe sandboxes created Nov 3–4 and began emailing customers Dec 24 to revoke or rotate stored secrets."
+      },
+      "takeaway": {
+        "ko": "AI 샌드박스에 API 키를 넣어 쓰는 팀이 있다면 임시 환경에 저장된 비밀값 목록부터 파악해야 합니다.",
+        "en": "Inventory secrets stored in AI sandboxes now."
+      },
+      "metrics": {
+        "points": 168,
+        "comments": 27
+      },
+      "highlights": {
+        "ko": [
+          "비밀값과 자격증명을 폐기하거나 교체"
+        ],
+        "en": [
+          "revoke or rotate stored secrets"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "13251126de04",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=39958&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-29T18:33:24.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "2.6GB Marlin-4B, 6개 평가 평균에서 Gemma 3 12B 앞서",
+        "en": "2.6 GB Marlin-4B beats Gemma 3 12B on six-benchmark average"
+      },
+      "summary": {
+        "ko": "Simeron Technologies가 Qwen3.5-4B 기반의 4비트 양자화 모델 Marlin-4B(2.6GB)를 공개했습니다. 자체 벤치마크 6개 평균 66.0%로 Gemma 3 12B(63.9%)를 앞섰지만 Qwen3.5-9B(68.8%)에는 못 미칩니다. 반복 추론 중간 상태를 별도 KV 메모리에 저장하는 방식입니다.",
+        "en": "Simeron's 2.6 GB 4-bit Marlin-4B, based on Qwen3.5-4B, averages 66.0% on its own six benchmarks, above Gemma 3 12B but below Qwen3.5-9B, and stores iterative reasoning states in a separate KV memory."
+      },
+      "takeaway": {
+        "ko": "자체 벤치마크 결과이므로 도입 전 우리 업무 데이터로 독립 검증이 필요합니다.",
+        "en": "Self-reported benchmarks; validate independently on your data."
+      },
+      "highlights": {
+        "ko": [
+          "6개 평균 66.0%로 Gemma 3 12B(63.9%)를 앞섰지만"
+        ],
+        "en": [
+          "averages 66.0%"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 355
+      }
+    },
+    {
+      "id": "50dc8e06c27a",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218988",
+      "publishedAt": "2026-12-29T18:28:15.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"",
+        "en": "Ex-Trump AI adviser calls Anthropic the \"most dangerous\" AI company"
+      },
+      "summary": {
+        "ko": "데이비드 색스 전 AI·암호화폐 특별고문이 27일 X에서 앤트로픽을 가장 위험한 초지능 기업이라고 비판하며 정부 견제를 촉구했습니다. 재귀적 자기개선 추진과 미공개 모델 보유, 통제하기 어려운 대규모 에이전트 가동 등을 근거로 들었습니다. 현재 PCAST 공동위원장입니다.",
+        "en": "David Sacks, ex-Trump AI adviser and PCAST co-chair, said on X that Anthropic is the most dangerous superintelligence company, citing recursive self-improvement and unreleased models, and urged government checks."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "가장 위험한 초지능 기업",
+          "재귀적 자기개선 추진"
+        ],
+        "en": [
+          "most dangerous superintelligence company"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "5171d7a0e0a9",
+      "source": "GitHub",
+      "url": "https://github.com/pascalorg/editor",
+      "publishedAt": "2025-10-16T19:35:06.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "pascalorg/editor, 에이전트 친화형 오픈소스 3D 건축 편집기",
+        "en": "pascalorg/editor: agent-friendly open-source 3D architecture editor"
+      },
+      "summary": {
+        "ko": "건축·엔지니어링·시공·운영(AECO) 분야용 오픈소스 3D 건축 소프트웨어입니다. 스캔 데이터를 건물 정보 모델(BIM)로 바꾸는 작업을 브라우저에서 처리하며, MCP와 CLI를 지원해 AI 에이전트가 다루기 쉽게 설계됐습니다.",
+        "en": "Open-source 3D architecture software for AECO and scan-to-BIM that runs browser-first and supports MCP and CLI so AI agents can drive it."
+      },
+      "takeaway": {
+        "ko": "건설 도면·스캔 업무에 에이전트를 붙일 때 MCP 연동 가능 범위부터 시험해 볼 만합니다.",
+        "en": "Test its MCP integration scope for construction workflows."
+      },
+      "metrics": {
+        "stars": 27082,
+        "forks": 3393,
+        "language": "TypeScript",
+        "starsGained": 450,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "MCP와 CLI를 지원해"
+        ],
+        "en": [
+          "supports MCP and CLI"
+        ]
+      },
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 100,
+        "reason": "unsafe-address"
+      }
+    },
+    {
+      "id": "a47400f60751",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "publishedAt": "2026-12-29T06:27:20.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "#DeClaude, 앤트로픽 개발자 호감도 최저…시총은 2조 달러 돌파",
+        "en": "#DeClaude: developer sentiment toward Anthropic hits new low as market cap passes $2T"
+      },
+      "summary": {
+        "ko": "Latent Space는 앤트로픽 주가가 11월 상장 대비 50% 올라 시가총액 2.06조 달러를 넘고 Opus·Sonnet 5.6이 최고 성능으로 평가받는데도, 개발자들의 #DeClaude 움직임이 커졌다고 전했습니다. Astra와 Neon도 충분히 쓸 만한 경쟁 모델로 꼽힙니다.",
+        "en": "Latent Space reports the #DeClaude backlash among developers is loud even as Anthropic's market cap passes $2.06T and Opus/Sonnet 5.6 lead; Astra and Neon remain good-enough rivals."
+      },
+      "takeaway": {
+        "ko": "특정 모델에 의존한다면 Astra·Neon 같은 대안으로 바꿀 수 있는지 미리 점검해 둘 만합니다.",
+        "en": "Check how easily you could switch to alternatives like Astra or Neon."
+      },
+      "highlights": {
+        "ko": [
+          "시가총액 2.06조 달러",
+          "#DeClaude 움직임이 커졌다고"
+        ],
+        "en": [
+          "#DeClaude backlash"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 599
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "리만-8K",
+      "desc": {
+        "ko": "클로드의 리만 가설 증명 코드로 만든 AI 수학 학습용 데이터 묶음입니다.",
+        "en": "A dataset built from Claude's Riemann-hypothesis proof code for training AI in math."
+      }
+    },
+    {
+      "term": "린(Lean)",
+      "desc": {
+        "ko": "수학 증명이 맞는지 컴퓨터가 검증할 수 있는 프로그래밍 언어입니다.",
+        "en": "A programming language in which computers can verify mathematical proofs."
+      }
+    },
+    {
+      "term": "스피카",
+      "desc": {
+        "ko": "삼성전자가 직접 만든 사무용 AI 에이전트로, 말로 시키면 작업을 대신합니다.",
+        "en": "Samsung's in-house office AI agent that carries out tasks from plain-language instructions."
+      }
+    },
+    {
+      "term": "전이중",
+      "desc": {
+        "ko": "전화처럼 듣는 동시에 말할 수 있어 끼어들기도 가능한 대화 방식입니다.",
+        "en": "A conversation mode like a phone call, where listening and speaking happen at once."
+      }
+    },
+    {
+      "term": "양자화",
+      "desc": {
+        "ko": "모델 숫자의 정밀도를 낮춰 크기와 메모리 사용을 줄이는 압축 기법입니다.",
+        "en": "A compression technique that lowers numeric precision to shrink model size and memory."
+      }
+    },
+    {
+      "term": "MCP",
+      "desc": {
+        "ko": "AI 에이전트가 외부 도구와 데이터에 연결되는 방식을 정한 공통 규격입니다.",
+        "en": "A common standard for connecting AI agents to external tools and data."
+      }
+    },
+    {
+      "term": "NOCA",
+      "desc": {
+        "ko": "NVIDIA가 공개한 오픈소스 에이전트로, AI가 컴퓨터를 직접 조작해 일하게 합니다.",
+        "en": "NVIDIA's open-source agent that operates a computer directly to do tasks."
+      }
+    },
+    {
+      "term": "KV 메모리",
+      "desc": {
+        "ko": "모델이 앞선 계산 내용을 저장해 두고 다음 단계에서 다시 쓰는 임시 기억 공간입니다.",
+        "en": "A temporary store of earlier computations a model reuses in later steps."
+      }
+    }
+  ]
+}
