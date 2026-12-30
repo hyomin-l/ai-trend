@@ -1,0 +1,810 @@
+{
+  "date": "2026-12-31",
+  "issue": 56,
+  "generatedAt": "2026-12-30T21:00:32.584Z",
+  "model": "sonnet",
+  "curated": true,
+  "failedSources": [],
+  "stats": {
+    "collected": 101,
+    "published": 20
+  },
+  "front": [
+    "cbb9f8e25f6f",
+    "08fc45665a3c",
+    "14b2d5809146"
+  ],
+  "items": [
+    {
+      "id": "cbb9f8e25f6f",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "구글 Gemini 코드 해킹, FBI 수사 착수",
+        "en": "FBI Investigates Hack That Stole Google Gemini Code"
+      },
+      "summary": {
+        "ko": "미국 연방수사국(FBI)이 구글 해킹 사건을 수사 중이라고 파이낸셜타임스가 보도했습니다. 해커가 최근 출시된 Gemini 4 Hydrogen·Carbon 모델의 코드를 훔친 것으로 알려졌지만 유출 범위는 확인되지 않았습니다. X와 Reddit에서는 모델 가중치 유출만큼 심각하다는 추측이 나옵니다.",
+        "en": "The FBI is reportedly investigating a cyberattack that let hackers steal code from Google's Gemini 4 Hydrogen and Carbon models. What was taken is unconfirmed, fueling online speculation."
+      },
+      "takeaway": {
+        "ko": "구글이 유출 범위를 공식 확인하기 전까지 Gemini 연동 업무의 보안 공지를 주시해야 합니다.",
+        "en": "Watch Google's security notices on Gemini-linked workflows."
+      },
+      "highlights": {
+        "ko": [
+          "유출 범위는 확인되지 않았습니다",
+          "Gemini 4 Hydrogen·Carbon 모델의 코드를 훔친"
+        ],
+        "en": [
+          "FBI is reportedly investigating"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "08fc45665a3c",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219007",
+      "publishedAt": "2026-12-30T18:37:07.000Z",
+      "section": "newsroom",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AI 에이전트가 토큰 사용량의 79% 차지…오픈 모델 비중도 78%",
+        "en": "AI Agents Now Use 79% of Tokens as Open Models Hit 78%"
+      },
+      "summary": {
+        "ko": "오픈라우터의 '2026년 AI 현황' 보고서에 따르면 1년 새 AI 에이전트의 토큰 사용 비중은 19%에서 79%로, 오픈 웨이트 모델 비중은 31%에서 78%로 늘었습니다. 에이전트는 대화당 평균 112번 요청하고 80%에서 도구를 호출해, 요청당 토큰이 사람의 약 24배였습니다.",
+        "en": "OpenRouter's State of AI 2026 report shows agents' token share rose from 19% to 79% in a year, and open-weight models from 31% to 78%. Agents averaged 112 requests per conversation."
+      },
+      "takeaway": {
+        "ko": "에이전트는 요청당 토큰이 사람의 24배라 비용 산정을 대화 수가 아닌 호출 단위로 해야 합니다.",
+        "en": "Budget agent costs per call, not per conversation."
+      },
+      "highlights": {
+        "ko": [
+          "토큰 사용 비중은 19%에서 79%로",
+          "요청당 토큰이 사람의 약 24배"
+        ],
+        "en": [
+          "agents' token share rose from 19% to 79%"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550
+      }
+    },
+    {
+      "id": "14b2d5809146",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "엔비디아가 키운 네오클라우드, 2027년 지원 끊기면 흔들리나",
+        "en": "Nvidia Funded the Neocloud Boom — Now It May Leave Them Hanging"
+      },
+      "summary": {
+        "ko": "엔비디아 칩을 사서 컴퓨팅 자원을 빌려주는 네오클라우드 업체들이 2027년 격동기를 맞을 전망입니다. CoreWeave, Crusoe, Lambda, Nebius 등은 엔비디아의 투자를 받아 성장했고, 엔비디아는 CoreWeave의 투자자이면서 주요 고객이기도 합니다.",
+        "en": "Neoclouds, which buy Nvidia chips and rent out compute, face a turbulent 2027. Firms like CoreWeave, Crusoe and Lambda grew on Nvidia's backing, and Nvidia is both investor and major customer of CoreWeave."
+      },
+      "takeaway": {
+        "ko": "GPU 임대 계약 시 네오클라우드 업체의 엔비디아 의존도와 자금 안정성을 함께 점검해야 합니다.",
+        "en": "Check a neocloud's Nvidia dependence before signing GPU leases."
+      },
+      "highlights": {
+        "ko": [
+          "2027년 격동기를 맞을 전망",
+          "엔비디아는 CoreWeave의 투자자이면서 주요 고객"
+        ],
+        "en": [
+          "face a turbulent 2027"
+        ]
+      },
+      "related": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "674dbfc108e9",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "section": "newsroom",
+      "region": "US",
+      "title": {
+        "ko": "메타 AI 총괄 왕, 비공개 자리서 공개 입장과 다른 AI 전망",
+        "en": "Meta's AI Chief Privately Offered a Darker AI Outlook"
+      },
+      "summary": {
+        "ko": "뉴욕타임스는 메타 최고AI책임자 알렉산드르 왕이 지난여름 스타트업 창업자 행사에서 한 비공개 발언을 보도했습니다. 왕은 AI가 사업 운영에서 사람보다 낫고 빅테크가 경제를 속 빈 상태로 만들 수 있다고 말해, AI가 노동자를 돕는다는 저커버그의 공개 입장과 다릅니다.",
+        "en": "The NYT reported Meta AI chief Alexandr Wang told startup founders AI will outdo people at building businesses and big tech could hollow out the economy, contrasting with Zuckerberg's public stance."
+      },
+      "takeaway": {
+        "ko": "AI 도입 계획은 업체의 홍보 메시지가 아니라 직무별 대체·보완 범위를 자체 검증해 세워야 합니다.",
+        "en": "Plan AI adoption on your own job-level impact analysis."
+      },
+      "highlights": {
+        "ko": [
+          "AI가 사업 운영에서 사람보다 낫고",
+          "저커버그의 공개 입장과 다릅니다"
+        ],
+        "en": [
+          "AI will outdo people at building businesses"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 549
+      }
+    },
+    {
+      "id": "d2dd79a7bffb",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218999",
+      "publishedAt": "2026-12-30T18:20:37.000Z",
+      "section": "newsroom",
+      "region": "JP",
+      "title": {
+        "ko": "AI로 닷새 만에 만든 103분 '귀멸의 칼날' 팬 영상, 저작권 신고로 삭제",
+        "en": "103-Minute AI 'Demon Slayer' Fan Film Made in Five Days Removed After Sony Copyright Claim"
+      },
+      "summary": {
+        "ko": "개인 창작자가 AI 도구로 닷새, 약 2000달러를 들여 만든 103분 분량의 '귀멸의 칼날' 팬 영상이 X에서 1700만 회 넘게 조회된 뒤 소니뮤직엔터테인먼트재팬의 저작권 신고로 삭제됐습니다. 클링 4.5와 클로드 등을 쓰고 영상 클립 1519개를 생성했습니다.",
+        "en": "A solo creator made a 103-minute Demon Slayer fan film in five days for about $2,000 using Kling 4.5, Claude and others. After 17M+ views on X, it was removed over a Sony Music Japan copyright claim."
+      },
+      "takeaway": {
+        "ko": "생성형 AI로 장편 영상 제작은 가능해졌지만 기존 IP를 쓰면 삭제 위험이 크므로 자체 IP나 허가된 소재로 써야 합니다.",
+        "en": "AI video works at length, but use owned or licensed IP only."
+      },
+      "highlights": {
+        "ko": [
+          "닷새, 약 2000달러",
+          "소니뮤직엔터테인먼트재팬의 저작권 신고로 삭제"
+        ],
+        "en": [
+          "made a 103-minute Demon Slayer fan film in five days"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "96151579d031",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.45408",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "GWM-Elysium-v1, 에이전트가 이끄는 실시간 상호작용 월드 모델",
+        "en": "GWM-Elysium-v1: Agent-Driven World Model for Real-Time Interaction"
+      },
+      "summary": {
+        "ko": "GWM-Elysium-v1은 에이전트의 계획 능력과 실시간 영상·음성 생성을 하나로 묶은 상호작용형 월드 모델입니다. 기존 생성 모델이 오프라인 합성 위주인 한계를 넘어, 사용자와 상호작용하며 변하는 세계를 일관성 있게 실시간으로 그려내는 것을 목표로 합니다.",
+        "en": "GWM-Elysium-v1 is a world model that unifies agent-based planning with real-time audiovisual generation, aiming to render a changing world consistently during interaction, beyond offline-oriented generative models."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "upvotes": 124
+      },
+      "highlights": {
+        "ko": [
+          "에이전트의 계획 능력과 실시간 영상·음성 생성을 하나로 묶은",
+          "오프라인 합성 위주인 한계"
+        ],
+        "en": []
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 550
+      }
+    },
+    {
+      "id": "cc6504d04dd5",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "YiMu, 실시간으로 아바타를 연출하는 영상 생성 모델",
+        "en": "YiMu: Directing an Avatar in Real Time"
+      },
+      "summary": {
+        "ko": "YiMu v1은 기준 이미지, 목소리 샘플, 텍스트 지시 스트림을 받아 실시간으로 음성·영상 아바타를 생성하는 모델 계열의 첫 모델입니다. 연속된 제어 신호에 반응하면서도 시간적 일관성을 유지하는 상호작용형 영상 생성을 겨냥하며 디지털 휴먼, 영상 편집 등에 쓸 수 있습니다.",
+        "en": "YiMu v1 is the first model in a family for interactive video generation, producing real-time audiovisual avatars from a reference image, voice reference and a stream of text instructions."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "upvotes": 87
+      },
+      "highlights": {
+        "ko": [
+          "기준 이미지, 목소리 샘플, 텍스트 지시 스트림을 받아",
+          "시간적 일관성을 유지하는 상호작용형 영상 생성"
+        ],
+        "en": [
+          "real-time audiovisual avatars"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "abstract",
+        "chars": 550
+      }
+    },
+    {
+      "id": "58bff79232dc",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-30T19:26:23.000Z",
+      "section": "ax",
+      "region": "US",
+      "title": {
+        "ko": "Senpex, Amazon Bedrock AgentCore로 물류 MCP 서버 구축",
+        "en": "Senpex Builds Logistics MCP Server on Amazon Bedrock AgentCore"
+      },
+      "summary": {
+        "ko": "미국·캐나다 라스트마일 배송 플랫폼 Senpex가 Amazon Bedrock AgentCore 위에 물류 MCP 서버를 만들어, 배차 담당자가 실시간 운영 데이터를 일상 언어로 묻고 대개 60초 안에 답을 얻게 했습니다. 이전에는 SLA 위반 위험 주문을 알려면 개발자의 작업을 기다려야 했습니다.",
+        "en": "Last-mile delivery platform Senpex built a self-serve agent on Amazon Bedrock AgentCore so dispatchers can query live operational data in plain language, often getting answers in under 60 seconds."
+      },
+      "takeaway": {
+        "ko": "현업이 개발자 없이 운영 데이터를 조회하게 하려면 권한 범위와 답변 정확도를 먼저 검증해야 합니다.",
+        "en": "Validate access scope and answer accuracy before self-serve data agents."
+      },
+      "highlights": {
+        "ko": [
+          "대개 60초 안에 답을 얻게",
+          "SLA 위반 위험 주문을 알려면 개발자의 작업을 기다려야"
+        ],
+        "en": [
+          "often getting answers in under 60 seconds"
+        ]
+      },
+      "industry": "logistics",
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "eaefe5acd51a",
+      "source": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "publishedAt": "2026-12-30T16:32:47.000Z",
+      "section": "playbook",
+      "region": "US",
+      "title": {
+        "ko": "Dropbox, AWS Quick으로 제품 출시 준비 방식 바꿨다",
+        "en": "Dropbox Transforms Product Launch Process with AWS Quick"
+      },
+      "summary": {
+        "ko": "등록 사용자 7억 명 이상인 Dropbox가 AWS Quick으로 제품 출시 준비 과정을 바꿨습니다. 출시마다 JIRA, Confluence, Figma, Slack 등 20개 넘는 시스템에 흩어진 자료로 릴리스 노트·FAQ·지원 가이드를 만드느라 수시간의 공동 작업이 들었습니다.",
+        "en": "Dropbox, with 700M+ registered users, used AWS Quick to reshape product launches. Each launch drew on 20+ systems, and producing release notes, FAQs and guides took hours of collective effort."
+      },
+      "takeaway": {
+        "ko": "여러 시스템의 자료를 모으는 문서 업무는 적용 후보지만 연결할 시스템 수와 접근 권한부터 확인해야 합니다.",
+        "en": "Check how many systems and what permissions must be connected."
+      },
+      "highlights": {
+        "ko": [
+          "20개 넘는 시스템에 흩어진 자료",
+          "수시간의 공동 작업"
+        ],
+        "en": [
+          "Each launch drew on 20+ systems"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 550
+      }
+    },
+    {
+      "id": "443be0835048",
+      "source": "경북일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtOElUT05wR203b0I3WUVBTGFyeE5KMXBLOERfa2l6LUZWMENwSUtOdkpCNXk5N0NFMWR3d3BZWXBUY1VMY3hGRjZGcHRSc0N4WjZtWERrYkI2SzdQbDYtZ0Zac3NWb2FEMXBTejRQaw?oc=5",
+      "publishedAt": "2026-12-30T07:19:37.000Z",
+      "section": "ax",
+      "region": "KR",
+      "title": {
+        "ko": "경북 제조업 AI 시범사업서 하루 업무 92분 단축…물류·설비로 확대",
+        "en": "Gyeongbuk Manufacturing AI Pilot Cuts 92 Minutes a Day, Expands to Logistics and Equipment"
+      },
+      "summary": {
+        "ko": "경북도가 현대성우캐스팅·아진산업 등 앵커기업 2곳과 협력기업 15곳 등 29곳이 참여하는 'K-AI 경북형 동반성장 협의체' 협약을 맺었습니다. 시범사업에서 하루 평균 업무 시간을 92분 줄였고, 공동물류 관리와 설비 고장 예방으로 확대합니다. 제조 AI 활용률은 대기업 49%, 중소기업 4%입니다.",
+        "en": "Gyeongbuk signed a 29-party pact led by anchor firms Hyundai Sungwoo Casting and Ajin to spread AI to suppliers. A pilot cut 92 minutes of daily work; AI use is 49% at large firms vs 4% at SMEs."
+      },
+      "takeaway": {
+        "ko": "중소 협력사의 AI 활용률이 4%에 그치므로 대기업이 공동 플랫폼을 제공하는 방식은 그룹 협력사 확산에 참고가 됩니다.",
+        "en": "Anchor-led shared AI platforms may suit supplier rollouts."
+      },
+      "highlights": {
+        "ko": [
+          "하루 평균 업무 시간을 92분 줄였고",
+          "대기업 49%, 중소기업 4%"
+        ],
+        "en": [
+          "A pilot cut 92 minutes of daily work"
+        ]
+      },
+      "industry": "logistics",
+      "related": [
+        {
+          "source": "영남경제",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wM3pzS0wzRkJ2V3dJSno0SjgtSk9HWGY2eWFuemdlN25JU255V3NvY0ZkZUJ6VmF3eTdKUHFFVVBHZEp1UXJvNF9WRENCV0lkbGlxWFJPQ1o5UG00TjY4WUZ2ejIxWEU?oc=5"
+        },
+        {
+          "source": "대구신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZX1dtOWtMSDhURnRzeGgtRHJMWTdvekpQUGtZRnpQVU5EOHJ0NXdDenJJTEktaXlpVmYyLXB1ZFo2dEZlMUl2Q19pRW9jN3dGbjdKQW5XSTNmMHlGbHVOSVNkeTJsUUV4d1pJ?oc=5"
+        },
+        {
+          "source": "BBS불교방송",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xbzJoUTlaN1FZSk1JWXFlbHNmX0hDQ2ZxTzFVLXlhSTBtbFR6OW56S3VPYi1GWmpCRnU5d0Z2UnhDMExScVNlLVJQRWhuTWt4WGFuM29qdnVnNzlSazMtOFRoQTBDOWdTZHFz?oc=5"
+        }
+      ],
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 550,
+        "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096113"
+      }
+    },
+    {
+      "id": "3f3b3194cc9f",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONTdKdUNZNjFjc2YyYnhuMXllUzljQ1VmZUk1NDNVbi05WnVFOHJaNFliNFFPeHFtTzQyNnpGREtzX0hYYTdpZy1IQmRSZkh4V2F4NVJXUDhBU2xlOS1sY0ZRNDBCaGpLbDFfcHdxN3JibTk0S3FpV042UU9ROEs1ZkwwY2paVS1pelEzY0dFR291d01WRnFqeGhDVW5aUXFaX0VjUkNyU011c240ZlN2LXRmWUhQOHdNTUxRcWNNc2hNeUplTzN6cEd3VlB4NDlKc0VxY0x2R1RZWGQyTV9J0gHkAUFVX3lxTFA2NzNUWkpfTmJ0a0ljZGptX2hqM0ZzMXlHNjJQUTdSbUVMS1RVcGZjUlE0dmVTTzNoNGl2blBscW04SWx5QjZ5U1hQbjZDM01YeXN6QkRVMzdZdklQbGFOTmxDYnp0Z3JNWDkxbXpHSnctaHdZc1VXWGNSN2Z6dzJJbU5wRGpYb2xNeXZIdFVRNk1VNXprelBHc3h1ZDVVc2JhcFVGOEwxRVVzbDlJdXpWT3lnb3Z6T1hNeW1URENNMk9paGtWdjdzQ0Q4OWFpYmdqUEdlbm9PRkFqMVY4dlBtYS1neg?oc=5",
+      "publishedAt": "2026-12-30T12:29:53.000Z",
+      "section": "ax",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "인도중앙은행 \"AI가 글로벌 빅테크 3곳에 쏠리면 집중·보안 위험\"",
+        "en": "RBI Warns AI Reliance on Three Global Tech Firms Raises Concentration and Data Security Risks"
+      },
+      "summary": {
+        "ko": "인도중앙은행(RBI)이 AI 의존이 글로벌 기술기업 세 곳에 쏠리면 집중 위험과 데이터 보안 위험이 커진다고 경고했다는 제목의 기사입니다. 본문은 확인되지 않아 세부 내용은 알 수 없습니다.",
+        "en": "A headline says the RBI warned that AI dependence on three global tech firms raises concentration and data security risks. Only the headline was available, so details are unconfirmed."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "집중 위험과 데이터 보안 위험이 커진다고 경고"
+        ],
+        "en": [
+          "raises concentration and data security risks"
+        ]
+      },
+      "industry": "finance",
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 121,
+        "reason": "google-news-no-public-link"
+      }
+    },
+    {
+      "id": "d00d272b2b99",
+      "source": "GitHub",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "publishedAt": "2026-02-24T02:10:24.000Z",
+      "section": "repos",
+      "region": "CN",
+      "title": {
+        "ko": "Agent-Reach, AI 에이전트에 인터넷 읽는 눈을 달아주는 CLI",
+        "en": "Agent-Reach: One CLI That Lets AI Agents Read the Internet"
+      },
+      "summary": {
+        "ko": "AI 에이전트가 Twitter, Reddit, YouTube, GitHub, Bilibili, 샤오홍슈의 내용을 읽고 검색하게 해 주는 명령줄 도구입니다. API 비용 없이 CLI 하나로 쓸 수 있다고 소개하며 Python으로 작성됐습니다. 에이전트의 웹 조사 기능을 보강하는 데 쓸 수 있습니다.",
+        "en": "A Python command-line tool that lets AI agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and XiaoHongShu through one CLI, advertised as requiring zero API fees."
+      },
+      "takeaway": {
+        "ko": "외부 플랫폼 수집은 각 서비스의 이용약관 준수 여부를 먼저 확인해야 합니다.",
+        "en": "Check each platform's terms before scraping at work."
+      },
+      "metrics": {
+        "stars": 131194,
+        "forks": 11761,
+        "language": "Python",
+        "starsGained": 6938,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "API 비용 없이 CLI 하나로 쓸 수 있다고"
+        ],
+        "en": [
+          "zero API fees"
+        ]
+      },
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 147,
+        "reason": "robots-http-403"
+      }
+    },
+    {
+      "id": "e80c92601a0b",
+      "source": "GitHub",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "publishedAt": "2026-02-13T12:38:31.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "OmniRoute, 무료 모델 311개를 엔드포인트 하나로 묶는 라우터",
+        "en": "OmniRoute: One Endpoint Routing 311 Free Models"
+      },
+      "summary": {
+        "ko": "AI 제공업체 541곳을 OpenAI 호환 주소 하나로 묶어 주는 라우팅 도구입니다. 무료 모델 311개를 쓰며 한도에 따라 대체 모델로 전환하고 캐싱·토큰 압축을 지원하며, Claude Code, Codex, Cursor 등과 연동됩니다. MIT 라이선스 오픈소스입니다.",
+        "en": "An open-source (MIT) router unifying 541 AI providers behind one OpenAI-compatible endpoint, with 311 free models, quota-aware fallback, caching and token compression. Works with Claude Code, Codex and Cursor."
+      },
+      "takeaway": {
+        "ko": "무료 모델을 거치면 사내 데이터가 외부 제공업체로 나가므로 보안 정책부터 확인해야 합니다.",
+        "en": "Free routes send data to outside providers; check policy first."
+      },
+      "metrics": {
+        "stars": 98053,
+        "forks": 15762,
+        "language": "TypeScript",
+        "starsGained": 2233,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "OpenAI 호환 주소 하나로 묶어 주는 라우팅 도구",
+          "한도에 따라 대체 모델로 전환"
+        ],
+        "en": [
+          "one OpenAI-compatible endpoint"
+        ]
+      },
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 279,
+        "reason": "robots-http-403"
+      }
+    },
+    {
+      "id": "e855b228c703",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "publishedAt": "2026-12-28T07:14:29.000Z",
+      "section": "repos",
+      "region": "CN",
+      "title": {
+        "ko": "openbmb MiniCPM-o 5.5, 보고 듣고 말하며 도구까지 쓰는 옴니모달 모델",
+        "en": "openbmb MiniCPM-o 5.5: Omni-Modal Agent Model That Sees, Listens, Speaks and Acts"
+      },
+      "summary": {
+        "ko": "OpenBMB의 MiniCPM-o 5.5는 영상·음성을 계속 받아들이면서 동시에 말하고 추론하고 도구를 실행하는 풀듀플렉스 옴니모달 에이전트 모델입니다. 전체 350억 규모에 활성 30억인 MoE 구조(35B-A3B)로, 실시간 음성·영상 비서나 도구 호출형 에이전트에 쓸 수 있습니다.",
+        "en": "MiniCPM-o 5.5 is a native full-duplex omni-modal agent model on a 35B-A3B MoE architecture. It processes live video and audio while speaking, reasoning and calling tools."
+      },
+      "takeaway": {
+        "ko": "실시간 음성·영상 에이전트에 시험할 때는 응답 지연과 도구 호출 정확도를 검증해야 합니다.",
+        "en": "Test latency and tool-call accuracy for live agents."
+      },
+      "metrics": {
+        "likes": 685,
+        "downloads": 702
+      },
+      "highlights": {
+        "ko": [
+          "영상·음성을 계속 받아들이면서 동시에 말하고 추론하고 도구를 실행"
+        ],
+        "en": []
+      },
+      "reading": {
+        "status": "body",
+        "via": "model-card",
+        "chars": 599
+      }
+    },
+    {
+      "id": "8b9c66e00bd0",
+      "source": "GitHub",
+      "url": "https://github.com/shinyobjectz/raea",
+      "publishedAt": "2026-10-18T18:08:48.000Z",
+      "section": "repos",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "raea, 말로 시키면 영상·3D·게임을 만드는 렌더링 엔진",
+        "en": "raea: Render Anything Engine for Video, 3D and Games"
+      },
+      "summary": {
+        "ko": "TypeScript로 영상, 모션 그래픽, 3D, 게임을 만드는 엔진입니다. AI에게 만들고 싶은 것을 말하면 Solid와 Three.js 기반으로 구현하고, 결과물을 자신의 GPU에서 렌더링합니다. macOS, Linux, Windows를 지원합니다.",
+        "en": "A TypeScript engine where you tell your AI what to make: videos, motion graphics, 3D and games built with Solid and Three.js and rendered on your own GPU, on macOS, Linux and Windows."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "metrics": {
+        "stars": 8740,
+        "forks": 644,
+        "language": "TypeScript",
+        "starsGained": 2113,
+        "period": "week"
+      },
+      "highlights": {
+        "ko": [
+          "결과물을 자신의 GPU에서 렌더링"
+        ],
+        "en": [
+          "rendered on your own GPU"
+        ]
+      },
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 180,
+        "reason": "robots-http-403"
+      }
+    },
+    {
+      "id": "d8594671a971",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=40025&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-30T19:32:44.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "AI에 코딩을 맡긴 개발자들의 실력이 녹슬고 있다",
+        "en": "Developers Who Delegate Coding to AI Are Losing Their Skills"
+      },
+      "summary": {
+        "ko": "AI 에이전트에 코딩을 맡기면 개발은 빨라지지만 직접 구현하며 쌓은 실력과 코드 이해는 잃을 수 있다는 글입니다. 1년간 에이전트에 의존한 한 개발자는 Go와 Rust 실력이 녹슬어 AI 없이 옛 프로젝트를 다시 만들 자신이 없어졌고, 오픈소스 PR만으로 기여자의 노력을 가늠하기도 어려워졌다고 합니다.",
+        "en": "An essay argues AI agents speed up development but erode hands-on skill and code understanding. One developer says a year of reliance left his Go and Rust rusty, and PRs no longer show contributor effort."
+      },
+      "takeaway": {
+        "ko": "에이전트가 쓴 코드는 담당자가 직접 설명하고 수정할 수 있는지를 리뷰 기준으로 두어야 합니다.",
+        "en": "Require reviewers to be able to explain agent-written code."
+      },
+      "highlights": {
+        "ko": [
+          "직접 구현하며 쌓은 실력과 코드 이해는 잃을 수 있다",
+          "Go와 Rust 실력이 녹슬어"
+        ],
+        "en": [
+          "erode hands-on skill and code understanding"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 301
+      }
+    },
+    {
+      "id": "677072b70fbe",
+      "source": "Hacker News",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "publishedAt": "2026-12-30T02:47:06.000Z",
+      "section": "pulse",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "Spotify 대형 AI 아티스트, 6개월 새 청취자 3분의 2 잃었다",
+        "en": "Spotify's Biggest AI Acts Lose Two-Thirds of Listeners in Six Months"
+      },
+      "summary": {
+        "ko": "AI 아티스트를 추적한 집계에서 Spotify의 대형 AI 아티스트 18팀의 월간 청취자가 6월 1430만 명에서 12월 490만 명으로 줄었습니다. 2026년 말 차트에서 주목받던 시기에 오히려 청취자 대부분을 잃은 셈입니다. 월간 청취자는 최근 28일간 재생한 사람을 셉니다.",
+        "en": "A tracker found the 18 biggest AI artists on Spotify fell from 14.3M monthly listeners in June to 4.9M in December, even as they hit late-2026 charts. Monthly listeners count plays in the last 28 days."
+      },
+      "takeaway": {
+        "ko": "AI 생성 콘텐츠의 초기 화제성은 지속 수요와 다를 수 있어 재방문 지표로 검증해야 합니다.",
+        "en": "Validate AI content by repeat engagement, not launch buzz."
+      },
+      "metrics": {
+        "points": 107,
+        "comments": 124
+      },
+      "highlights": {
+        "ko": [
+          "1430만 명에서 12월 490만 명으로 줄었습니다"
+        ],
+        "en": [
+          "fell from 14.3M monthly listeners in June to 4.9M"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "bf35d38de51d",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=40020&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-30T17:32:21.000Z",
+      "section": "pulse",
+      "region": "US",
+      "title": {
+        "ko": "캘리포니아, 챗봇 대신 사람과 상담할 권리 보장",
+        "en": "California to Guarantee Right to Human Customer Service Over Chatbots"
+      },
+      "summary": {
+        "ko": "캘리포니아주가 2027년 1월 1일부터 고객이 사람 상담원과 직접 이야기할 권리를 보장하는 법을 시행합니다. 연 매출 5억 달러 초과 민간 기업이 대상이며, 요청 후 15분 안에 상담원을 연결하거나 상담 일정을 잡아야 합니다. 챗봇을 사람처럼 소개하면 건당 최대 1만 달러 제재금이 가능합니다.",
+        "en": "From Jan 1, 2027, California requires firms with over $500M revenue to connect customers to a human within 15 minutes or schedule a callback, and not pass chatbots off as people. Fines reach $10,000 per violation."
+      },
+      "takeaway": {
+        "ko": "미국 고객 대상 챗봇을 운영하는 그룹사는 사람 연결 경로와 15분 내 대응 체계, 챗봇 고지를 점검해야 합니다.",
+        "en": "Audit human handoff, 15-minute response and bot disclosure."
+      },
+      "highlights": {
+        "ko": [
+          "요청 후 15분 안에 상담원을 연결하거나 상담 일정을 잡아야",
+          "건당 최대 1만 달러 제재금"
+        ],
+        "en": [
+          "connect customers to a human within 15 minutes"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "web",
+        "chars": 600
+      }
+    },
+    {
+      "id": "eeb7c907ebaf",
+      "source": "GeekNews",
+      "url": "https://news.hada.io/topic?id=40023&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "publishedAt": "2026-12-30T18:43:54.000Z",
+      "section": "pulse",
+      "region": "US",
+      "title": {
+        "ko": "Gary Marcus “Anthropic은 완전히 방향을 잃었다”",
+        "en": "Gary Marcus: Anthropic Has Completely Lost the Plot"
+      },
+      "summary": {
+        "ko": "게리 마커스는 Anthropic이 창작자 지식재산을 무단 사용했다는 의혹을 받으면서 자사 권리 보호를 이유로 사용자 감시 기능을 넣은 것은 위선이라고 비판했습니다. Windows용 Claude Desktop에서 키 입력과 인터넷 활동 수집 기능이 발견됐고, Anthropic은 접근 권한 재판매 적발용 테스트였으며 중단했다고 밝혔습니다.",
+        "en": "Gary Marcus calls Anthropic hypocritical for adding user-monitoring to protect its rights while accused of using creators' IP. Claude Desktop for Windows had keystroke and web activity collection; Anthropic says it was a test and has stopped."
+      },
+      "takeaway": {
+        "ko": "업무용 데스크톱 AI 앱은 도입 전 수집 데이터 범위를 보안팀이 점검해야 합니다.",
+        "en": "Have security review data collection of desktop AI apps."
+      },
+      "highlights": {
+        "ko": [
+          "키 입력과 인터넷 활동 수집 기능이 발견됐고"
+        ],
+        "en": [
+          "keystroke and web activity collection"
+        ]
+      },
+      "reading": {
+        "status": "body",
+        "via": "rss",
+        "chars": 326
+      }
+    },
+    {
+      "id": "fc18f52bc97f",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "publishedAt": "2026-12-30T01:28:11.000Z",
+      "section": "playbook",
+      "region": "GLOBAL",
+      "title": {
+        "ko": "말로 3D 모델링하고 출력까지, 'Jarvis' 같은 음성 제어 체험",
+        "en": "Jarvis: Voice-Controlling 3D Printing with OpenAI's Skydive"
+      },
+      "summary": {
+        "ko": "Simon Willison이 OpenAI의 Skydive로 Mac의 Bambu Studio를 음성 제어한 경험을 전했습니다. 만들 3D 물체를 말로 설명하면 모델링해 프린터로 보내는 과정이 영화 속 자비스 같았다고 평가했습니다. 짧은 글이라 구체적 수치는 없습니다.",
+        "en": "Simon Willison used OpenAI's Skydive to voice-control Bambu Studio on his Mac: he describes a 3D object aloud, it models it and sends it to the printer, which he called the most Jarvis-like experience yet."
+      },
+      "takeaway": {
+        "ko": "",
+        "en": ""
+      },
+      "highlights": {
+        "ko": [
+          "말로 설명하면 모델링해 프린터로 보내는 과정"
+        ],
+        "en": [
+          "describes a 3D object aloud"
+        ]
+      },
+      "reading": {
+        "status": "snippet",
+        "via": "snippet",
+        "chars": 261,
+        "reason": "extraction-failed"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "오픈 웨이트 모델",
+      "desc": {
+        "ko": "학습된 모델의 내부 값을 공개해 누구나 내려받아 쓸 수 있게 한 AI 모델입니다.",
+        "en": "An AI model whose trained parameters are public so anyone can download and use it."
+      }
+    },
+    {
+      "term": "네오클라우드",
+      "desc": {
+        "ko": "AI용 반도체를 대량 구매해 AI 기업에 컴퓨팅 자원을 빌려주는 신생 클라우드 업체입니다.",
+        "en": "A newer cloud provider that buys AI chips in bulk and rents computing power to AI companies."
+      }
+    },
+    {
+      "term": "MCP",
+      "desc": {
+        "ko": "AI가 외부 데이터와 도구에 같은 방식으로 접속하게 해 주는 표준 규격입니다.",
+        "en": "A standard that lets AI connect to external data and tools in a uniform way."
+      }
+    },
+    {
+      "term": "월드 모델",
+      "desc": {
+        "ko": "세계가 어떻게 변하는지 예측하고 그 모습을 만들어 내는 AI 모델입니다.",
+        "en": "An AI model that predicts how the world changes and generates it."
+      }
+    },
+    {
+      "term": "앵커기업",
+      "desc": {
+        "ko": "지역이나 협력망의 중심에서 협력사를 이끄는 핵심 대기업입니다.",
+        "en": "A core large company that leads partner firms in a regional or supply network."
+      }
+    },
+    {
+      "term": "풀듀플렉스",
+      "desc": {
+        "ko": "듣는 동시에 말할 수 있어 끼어들기도 가능한 양방향 실시간 대화 방식입니다.",
+        "en": "Two-way real-time interaction where the model can listen and speak at once."
+      }
+    },
+    {
+      "term": "MoE",
+      "desc": {
+        "ko": "여러 전문 모듈 중 일부만 골라 작동시켜 계산량을 줄이는 모델 구조입니다.",
+        "en": "A model design that activates only some expert modules per input to save computation."
+      }
+    },
+    {
+      "term": "오픈라우터",
+      "desc": {
+        "ko": "여러 AI 모델을 한곳에서 골라 쓰게 해 주는 중개 플랫폼입니다.",
+        "en": "A platform that brokers access to many AI models in one place."
+      }
+    }
+  ]
+}
